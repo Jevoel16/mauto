@@ -1,0 +1,9 @@
+title: Mauto
+description: Player guides for Mauto's Minecraft packs
+theme: jekyll-theme-primer
+# Only the player guides are meant for the website.
+exclude:
+  - decisions.md
+  - mauto-skill.md
+  - security.md
+  - setup.md
