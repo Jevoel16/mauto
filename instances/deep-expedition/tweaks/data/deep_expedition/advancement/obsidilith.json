@@ -1,5 +1,5 @@
 {
-  "parent": "deep_expedition:gauntlet",
+  "parent": "deep_expedition:dragon",
   "display": {
     "icon": {
       "id": "bosses_of_mass_destruction:obsidilith_rune"

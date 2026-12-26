@@ -5,7 +5,7 @@
       "id": "bosses_of_mass_destruction:soul_star"
     },
     "title": "Lights Out",
-    "description": "Follow soul stars to a tower in the cold and defeat the Night Lich",
+    "description": "Light four altars with soul stars in a tower in the cold and defeat the Night Lich",
     "frame": "goal"
   },
   "criteria": {

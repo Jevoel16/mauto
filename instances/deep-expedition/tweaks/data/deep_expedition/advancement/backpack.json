@@ -1,0 +1,28 @@
+{
+  "parent": "deep_expedition:first_dungeon",
+  "display": {
+    "icon": {
+      "id": "travelersbackpack:standard"
+    },
+    "title": "Room for One More",
+    "description": "Upgrade a backpack all the way to netherite",
+    "frame": "goal"
+  },
+  "criteria": {
+    "upgraded": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "travelersbackpack:tier": 4
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 300
+  }
+}

@@ -2,7 +2,7 @@
 
 **The game in one line:** cross a wild new world, clear its dungeons and beat four bosses.
 
-**First ten minutes:** you start with a backpack, a compass that finds structures, a stone sword, food and torches. Pick a dungeon on the compass, walk there and go in.
+**First ten minutes:** you start with a guidebook, a backpack, a compass that finds structures, a stone sword, food and torches. Pick a dungeon on the compass, walk there and go in.
 
 **Main loop:** find a dungeon, clear it, take its loot, upgrade, go to a harder one.
 
@@ -22,7 +22,10 @@
 | Sound               | AmbientSounds                                                                    | Wind, caves and forests                               |
 | Recipes             | EMI                                                                              | Look up any recipe                                    |
 | Speed               | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling                          | Runs better on 8 GB of memory                         |
-| Goals and rewards   | Tweak: 9 advancements, 5 rewards                                                 | Ties the mods into one adventure                      |
+| Goals and rewards   | Tweak: 13 advancements, 8 rewards                                                | Ties the mods into one adventure                      |
+| Night Lich          | Tweak: 3 goals give a soul star                                                  | 50 undead kills instead of 200                        |
+| Guidebook           | Tweak: a written book in the start pack                                          | Players know what to do without leaving the game      |
+| Keys                | Override: options.txt                                                            | The backpack and minimap both used B and Z            |
 | Food without a farm | Tweak: food in the start pack and three goals                                    | Farming is optional                                   |
 | Leather             | Tweak: smelt rotten flesh                                                        | Useful drops from zombies                             |
 
