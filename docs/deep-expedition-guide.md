@@ -1,8 +1,8 @@
 # Deep Expedition: player guide
 
-For pack version 1.0.0 on Minecraft 1.21.1. You explore, clear dungeons for better gear, and beat four bosses. The fourth kill completes the expedition.
+For pack version 1.1.0 on Minecraft 1.21.1. You explore, clear dungeons for better gear, and beat four bosses. The fourth kill completes the expedition.
 
-**Contents:** [Install](#install) · [Fix two keys first](#fix-two-keys-first) · [Controls](#controls) · [First ten minutes](#first-ten-minutes) · [Goals and rewards](#goals-and-rewards) · [Finding places](#finding-places) · [Fighting](#fighting) · [Gear, food and backpack](#gear-food-and-backpack) · [Dungeons](#dungeons) · [The Nether](#the-nether) · [Bosses](#bosses) · [When you die](#when-you-die) · [Playing with friends](#playing-with-friends) · [Common problems](#common-problems)
+**Contents:** [Install](#install) · [Controls](#controls) · [First ten minutes](#first-ten-minutes) · [Goals and rewards](#goals-and-rewards) · [Finding places](#finding-places) · [Fighting](#fighting) · [Gear, food and backpack](#gear-food-and-backpack) · [Dungeons](#dungeons) · [The Nether](#the-nether) · [Bosses](#bosses) · [When you die](#when-you-die) · [Playing with friends](#playing-with-friends) · [Common problems](#common-problems)
 
 ## Install
 
@@ -11,20 +11,9 @@ For pack version 1.0.0 on Minecraft 1.21.1. You explore, clear dungeons for bett
 3. In the instance's settings, set the memory to 4 GB.
 4. Press Play and make a new Survival world. Easy or Normal is a good first run. Don't use Peaceful: the dungeons would have no monsters.
 
-## Fix two keys first
-
-Two pairs of actions start on the same key. Open **Options > Controls > Key Binds** and change one of each pair.
-
-| Key | Used by both                                      | Suggested change                 |
-| --- | ------------------------------------------------- | -------------------------------- |
-| B   | Open Backpack, and New Waypoint (Xaero's Minimap) | Move New Waypoint to N           |
-| Z   | Swap Tool (backpack), and Enlarge Minimap         | Move Swap Tool to any unused key |
-
-While you're there, look for **Simply Swords**. Its two weapon ability keys start with no key set.
-
 ## Controls
 
-These are the starting keys.
+These are the starting keys. Change them in **Options > Controls > Key Binds**.
 
 | Key                      | What it does                                        |
 | ------------------------ | --------------------------------------------------- |
@@ -33,14 +22,21 @@ These are the starting keys.
 | Hold left click          | Keep attacking                                      |
 | B                        | Open the backpack you're wearing                    |
 | M                        | World map                                           |
+| N                        | New waypoint                                        |
 | U                        | List of waypoints                                   |
+| Z                        | Enlarge the minimap                                 |
+| V                        | Swap the tool held in your backpack                 |
 | Right-click the compass  | Choose a structure to find                          |
 | Sneak + right-click      | Reset the compass                                   |
 | R or U, pointing at item | In your inventory: how to make it, or what it's for |
 
+Simply Swords also has two weapon ability keys. They start with no key set.
+
 ## First ten minutes
 
-You start with a backpack, an Explorer's Compass, a stone sword, 16 bread and 32 torches.
+You start with a guidebook, a backpack, an Explorer's Compass, a stone sword, 16 bread and 32 torches.
+
+The guidebook is a short version of this page to read in the game.
 
 1. Hold the backpack, right-click and press **Equip**. Now it's on your back.
 2. Get wood and stone. Make a pickaxe, a shield and a bed.
@@ -52,18 +48,22 @@ You start with a backpack, an Explorer's Compass, a stone sword, 16 bread and 32
 
 Press L to see them. You get the reward the moment you finish the goal.
 
-| Goal                  | What to do                 | Reward                                                  |
-| --------------------- | -------------------------- | ------------------------------------------------------- |
-| First Descent         | Enter any dungeon          | 16 steak, 12 iron ingots, 50 XP                         |
-| Uninvited Guest       | Enter a great dungeon      | 24 golden carrots, 3 diamonds, 150 XP                   |
-| Lights Out            | Defeat the Night Lich      | 300 XP                                                  |
-| Pulled by the Root    | Defeat the Void Blossom    | 300 XP                                                  |
-| Below the Below       | Enter a Nether stronghold  | 24 golden carrots, 2 golden apples, 150 XP              |
-| Stop Hitting Yourself | Defeat the Nether Gauntlet | 300 XP                                                  |
-| Last Monument         | Defeat the Obsidilith      | 300 XP                                                  |
-| Expedition Complete   | Defeat all four bosses     | 2 enchanted golden apples, 4 netherite ingots, 1,000 XP |
+| Goal                  | What to do                      | Reward                                                  |
+| --------------------- | ------------------------------- | ------------------------------------------------------- |
+| First Descent         | Enter any dungeon               | 16 steak, 12 iron ingots, 50 XP                         |
+| Rest Disturbed        | Enter a crypt                   | 1 soul star, 100 XP                                     |
+| Room for One More     | Upgrade a backpack to netherite | 300 XP                                                  |
+| Uninvited Guest       | Enter a great dungeon           | 24 golden carrots, 3 diamonds, 1 soul star, 150 XP      |
+| Permission to Board   | Climb aboard an airship         | 1 soul star, 150 XP                                     |
+| Lights Out            | Defeat the Night Lich           | 300 XP                                                  |
+| Pulled by the Root    | Defeat the Void Blossom         | 300 XP                                                  |
+| Below the Below       | Enter a Nether stronghold       | 24 golden carrots, 2 golden apples, 150 XP              |
+| Stop Hitting Yourself | Defeat the Nether Gauntlet      | 300 XP                                                  |
+| Clear Skies           | Defeat the Ender Dragon         | 2 eyes of ender, 300 XP                                 |
+| Last Monument         | Defeat the Obsidilith           | 300 XP                                                  |
+| Expedition Complete   | Defeat all four bosses          | 2 enchanted golden apples, 4 netherite ingots, 1,000 XP |
 
-You can do them in any order. This order works well: small dungeons, a great dungeon, the Night Lich or Void Blossom, the Nether, then the End.
+You can do them in any order. This order works well: small dungeons, a crypt, a great dungeon, an airship, the Night Lich or Void Blossom, the Nether, then the End.
 
 ## Finding places
 
@@ -109,6 +109,8 @@ Bring a shield, a stack of torches, food, blocks to climb with, and a water buck
 | Undead Crypt                                     | Underground                  |
 | Badlands Miner Outpost                           | Badlands                     |
 
+Either crypt counts for Rest Disturbed.
+
 **Great dungeons.** Any of these counts for Uninvited Guest. Go in full iron or better, with a bow. They are large, so set a waypoint and clear them in more than one trip.
 
 | Name on the compass                                     | Where                                                   |
@@ -129,7 +131,7 @@ Wear at least one piece of gold armor so piglins leave you alone. Set a waypoint
 
 These count for Below the Below: Fortress, Bastion Remnant, Nether Keep, Piglin Donjon, Mega Fortress, Warped Citadel and Crimson Manor.
 
-Fight blazes in a fortress and keep the rods. You need eyes of ender for the End and one more for the last boss.
+Fight blazes in a fortress and keep the rods. You need eyes of ender to find and open the End portal.
 
 ## Bosses
 
@@ -150,7 +152,7 @@ Each boss has far more health than you do (you have 20). They heal when nobody i
 | You need | 4 soul stars                                              |
 | Drops    | 2 Ancient Anima, 5 to 7 diamonds, 5 enchanted books       |
 
-1. Kill undead monsters such as zombies, skeletons and drowned. Every 50th one you kill drops a soul star. You need 200 kills for four.
+1. Collect four soul stars. You get one each for entering a crypt, a great dungeon and an airship. For the fourth, kill undead monsters such as zombies, skeletons and drowned: every 50th one drops a star.
 2. Go to the tower. You can throw a soul star to see which way it is, then pick it up where it lands. The compass is easier.
 3. Use one soul star on each of the four Chiseled Stone Altars. When the fourth lights up, the Lich appears close by.
 
@@ -199,7 +201,7 @@ Mine the ancient debris afterwards. It's what netherite is made of.
 
 1. Find a stronghold with eyes of ender, open the End portal and defeat the Ender Dragon.
 2. Throw an ender pearl into the small gateway that opens. It takes you to the outer islands.
-3. Use the compass there. In the arena, use an eye of ender on the Obsidian Altar. The boss appears after 5 seconds, so step back.
+3. Use the compass there. In the arena, use an eye of ender on the Obsidian Altar. The Clear Skies goal gives you two. The boss appears after 5 seconds, so step back.
 
 **In the fight:** it sends out bursts, waves and spikes, and it can drop on you from above. When it raises obsidian pillars, **it takes no damage until you break them**. Mine the rune block on top of each one. A pickaxe with Efficiency saves a lot of time here.
 
@@ -233,13 +235,13 @@ Everyone needs the same version of the pack. One player can open their world to 
 
 ## Common problems
 
-| Problem                               | Try this                                                                     |
-| ------------------------------------- | ---------------------------------------------------------------------------- |
-| B or Z does the wrong thing           | See [Fix two keys first](#fix-two-keys-first)                                |
-| The compass says Not Found            | Check that you're in the right dimension, then travel 2,000 blocks and retry |
-| The game is slow                      | Lower render distance to 8 and simulation distance to 5                      |
-| It freezes for a moment in new places | New land is being made. Walk instead of flying or riding                     |
-| No start items                        | Press L. If the Deep Expedition tab is missing, import the pack again        |
-| The game crashes                      | Open an issue with the log from the instance's **Logs** tab                  |
+| Problem                               | Try this                                                                              |
+| ------------------------------------- | ------------------------------------------------------------------------------------- |
+| B or Z does two things                | Your key settings are from an older version. Set New Waypoint to N and Swap Tool to V |
+| The compass says Not Found            | Check that you're in the right dimension, then travel 2,000 blocks and retry          |
+| The game is slow                      | Lower render distance to 8 and simulation distance to 5                               |
+| It freezes for a moment in new places | New land is being made. Walk instead of flying or riding                              |
+| No start items                        | Press L. If the Deep Expedition tab is missing, import the pack again                 |
+| The game crashes                      | Open an issue with the log from the instance's **Logs** tab                           |
 
-The numbers here come from the mods' own files for version 1.0.0. If something in the game is different, open an issue.
+The numbers here come from the mods' own files for version 1.1.0. If something in the game is different, open an issue.
