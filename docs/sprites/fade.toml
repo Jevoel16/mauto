@@ -1,0 +1,33 @@
+size = [32, 24]
+
+[palette]
+"." = "transparent"
+"k" = "#14121c"
+
+[[frames]]
+rows = """
+k...k...k...k...k...k...k...k...
+................................
+..k...k...k...k...k...k...k...k.
+................................
+k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.
+................................
+k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.
+................................
+k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.
+.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k
+k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.
+.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k
+kkk.kkk.kkk.kkk.kkk.kkk.kkk.kkk.
+.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k
+k.kkk.kkk.kkk.kkk.kkk.kkk.kkk.kk
+.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k.k
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+"""
