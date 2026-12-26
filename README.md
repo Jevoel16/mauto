@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Jevoel16/mauto/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Jevoel16/mauto/ci.yml?branch=main&label=CI&style=flat" alt="CI"></a>
-  <img src="https://img.shields.io/badge/version-0.0.0-blue?style=flat" alt="Version 0.0.0">
+  <img src="https://img.shields.io/badge/version-0.1.0-blue?style=flat" alt="Version 0.1.0">
   <img src="https://img.shields.io/badge/platform-Minecraft%20Java-lightgrey?style=flat" alt="Platform: Minecraft Java Edition">
   <img src="https://img.shields.io/badge/TypeScript-6-blue?style=flat" alt="TypeScript 6">
 </p>
