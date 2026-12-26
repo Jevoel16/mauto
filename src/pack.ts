@@ -1,0 +1,79 @@
+import { isDeepStrictEqual } from 'node:util';
+import { strFromU8, strToU8, zipSync, type Zippable } from 'fflate';
+import { AppError } from './errors.ts';
+import type { Instance } from './instance.ts';
+import { requestedFrom, type Lock } from './resolve.ts';
+
+/** File contents by path, with forward slashes. */
+export type Files = Record<string, Uint8Array>;
+
+// A fixed date makes the same input give the same file.
+const ZIP_OPTIONS = { mtime: new Date(2020, 0, 1) };
+const json = (value: unknown): Uint8Array => strToU8(JSON.stringify(value, null, 2) + '\n');
+
+/** Zips tweaks/ into a Fabric mod with no Java code: only data and assets. */
+export function buildTweaks(name: string, instance: Instance, tweaks: Files): Uint8Array {
+  for (const [path, content] of Object.entries(tweaks)) {
+    if (!/^(data|assets)\/[a-z0-9_.-]+\/./.test(path)) {
+      throw new AppError(
+        `tweaks/${path}: put it in data/<namespace>/ or assets/<namespace>/, in lowercase.`,
+      );
+    }
+    if (!/\.(json|mcmeta)$/.test(path)) continue;
+    try {
+      JSON.parse(strFromU8(content));
+    } catch (error) {
+      throw new AppError(`tweaks/${path} is not valid JSON: ${(error as Error).message}`);
+    }
+  }
+  const mod = {
+    schemaVersion: 1,
+    id: `${name}-tweaks`,
+    version: instance.version,
+    name: `${instance.title} tweaks`,
+    environment: '*',
+    depends: { minecraft: instance.minecraft, 'fabric-api': '*' },
+  };
+  return zipSync({ 'fabric.mod.json': json(mod), ...tweaks }, ZIP_OPTIONS);
+}
+
+/** Builds the .mrpack: links to the Modrinth files, plus our own files under overrides/. */
+export function buildPack(
+  name: string,
+  instance: Instance,
+  lock: Lock,
+  overrides: Files,
+  tweaks: Files,
+): Uint8Array {
+  if (
+    lock.minecraft !== instance.minecraft ||
+    !isDeepStrictEqual(lock.requested, requestedFrom(instance))
+  ) {
+    throw new AppError(`instance.json changed since the last lock. Run: lock ${name}`);
+  }
+
+  const zip: Zippable = {
+    'modrinth.index.json': json({
+      formatVersion: 1,
+      game: 'minecraft',
+      versionId: instance.version,
+      name: instance.title,
+      summary: instance.summary,
+      files: lock.files.map((file) => ({
+        path: file.path,
+        hashes: { sha1: file.sha1, sha512: file.sha512 },
+        downloads: [file.url],
+        fileSize: file.size,
+      })),
+      dependencies: { minecraft: lock.minecraft, 'fabric-loader': lock.fabricLoader },
+    }),
+  };
+  for (const [path, content] of Object.entries(overrides)) zip[`overrides/${path}`] = content;
+  if (Object.keys(tweaks).length > 0) {
+    if (!lock.files.some((file) => file.slug === 'fabric-api')) {
+      throw new AppError('tweaks/ needs Fabric API. Add "fabric-api" to mods in instance.json.');
+    }
+    zip[`overrides/mods/${name}-tweaks.jar`] = buildTweaks(name, instance, tweaks);
+  }
+  return zipSync(zip, ZIP_OPTIONS);
+}

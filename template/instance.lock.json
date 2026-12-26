@@ -1,0 +1,72 @@
+{
+  "minecraft": "1.21.1",
+  "fabricLoader": "0.20.1",
+  "requested": {
+    "mods": [
+      "fabric-api",
+      "sodium",
+      "lithium",
+      "ferrite-core",
+      "modmenu"
+    ],
+    "resourcePacks": [],
+    "shaderPacks": []
+  },
+  "files": [
+    {
+      "slug": "fabric-api",
+      "version": "0.116.19+1.21.1",
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "size": 2453994,
+      "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+      "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82"
+    },
+    {
+      "slug": "ferrite-core",
+      "version": "7.0.3-fabric",
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+      "size": 123450,
+      "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+      "sha512": "3ad31620fac4ff44327dc7dedbe162b2d978f3f246dc16255a6e400ce9592a0d326fe36a626f3c1bf30a11f813093cbb4dcc107af039cff724d0cdf648541fdf"
+    },
+    {
+      "slug": "lithium",
+      "version": "mc1.21.1-0.15.4-fabric",
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "size": 797454,
+      "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
+      "sha512": "182064b00e6315e2255b857eaab8eb759e6b042ebd4cc8b855ff0d93f875a5a7188fac49f878d7b29d4ef7e6b6341190ad7f6f6f39f4a6d2c62003468b08e4c6"
+    },
+    {
+      "slug": "modmenu",
+      "version": "11.0.5",
+      "path": "mods/modmenu-11.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+      "size": 975846,
+      "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
+      "sha512": "92e8e96267ff18d320903090f2ad9b32408a218919f5a0d578e232ad774c89d49a34a8271806652be7d6283f24e98432bc4af7f95855e78b843f9100d68696c7"
+    },
+    {
+      "slug": "placeholder-api",
+      "version": "2.4.2+1.21",
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
+      "size": 232325,
+      "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
+      "sha512": "fc13d3a5c048dbaab86318edaf8b6c6b46ef9f1d367e8f063d19f5a9b0da66c5ae419d92c8c4608edc89a01eb44d91ffcf017fea73f39b222cbd85e82f70a233",
+      "neededBy": "modmenu"
+    },
+    {
+      "slug": "sodium",
+      "version": "mc1.21.1-0.8.15-fabric",
+      "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+      "size": 1578370,
+      "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
+      "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0"
+    }
+  ]
+}

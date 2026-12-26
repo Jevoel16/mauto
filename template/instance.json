@@ -1,0 +1,9 @@
+{
+  "title": "Mauto template",
+  "version": "1.0.0",
+  "summary": "The performance mods every mauto instance starts from.",
+  "minecraft": "1.21.1",
+  "mods": ["fabric-api", "sodium", "lithium", "ferrite-core", "modmenu"],
+  "resourcePacks": [],
+  "shaderPacks": []
+}
