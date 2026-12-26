@@ -1,0 +1,24 @@
+{
+  "parent": "deep_expedition:gauntlet",
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:obsidilith_rune"
+    },
+    "title": "Last Monument",
+    "description": "Cross the End and defeat the Obsidilith",
+    "frame": "goal"
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:obsidilith"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 300
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "minecraft": "1.21.1",
+  "fabricLoader": "0.20.1",
+  "requested": {
+    "mods": [
+      "fabric-api",
+      "sodium",
+      "lithium",
+      "ferrite-core",
+      "modernfix",
+      "entityculling",
+      "modmenu",
+      "terralith",
+      "tectonic",
+      "when-dungeons-arise",
+      "dungeons-and-taverns",
+      "yungs-better-dungeons",
+      "yungs-better-mineshafts",
+      "mns-moogs-nether-structures",
+      "bosses-of-mass-destruction",
+      "better-combat",
+      "combat-roll",
+      "simply-swords",
+      "travelersbackpack",
+      "xaeros-minimap",
+      "xaeros-world-map",
+      "explorers-compass",
+      "universal-graves",
+      "ambientsounds",
+      "emi"
+    ],
+    "resourcePacks": [],
+    "shaderPacks": []
+  },
+  "files": [
+    {
+      "slug": "ambientsounds",
+      "version": "6.4.1",
+      "path": "mods/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/TU7GvIBB/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+      "size": 85242600,
+      "sha1": "505642cd6b1544c495efcebf0ec56f24c22379d2",
+      "sha512": "81c9c94f927d5e22df3a7a1ea7a6284820f55969d724cc76cb7435525db19eff630068e68c14c8b2b60b9ce86f8d8b9e88db35278efcc57d3f7ef9cc04e65e26"
+    },
+    {
+      "slug": "bosses-of-mass-destruction",
+      "version": "1.10.2-1.21.1",
+      "path": "mods/BOMD-1.10.2-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/du3UfiLL/versions/aSCbUUL1/BOMD-1.10.2-1.21.1.jar",
+      "size": 2679483,
+      "sha1": "98d20fba57e2ecbf309e15285449cb91eee19bda",
+      "sha512": "64e434b0841d594857191eeed066927f3ade0cd71e39e458fffe3208096398123745de57d1e9fce24842496559cb4614e58f34f85201df093647e20dc41dff8f"
+    },
+    {
+      "slug": "creativecore",
+      "version": "2.13.60",
+      "path": "mods/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/FnfWJFcY/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+      "size": 1265376,
+      "sha1": "aebb774cc06773e20eb42170776703ee8915152c",
+      "sha512": "ac6e93c46bfb05c6ac8bf90675f5d33418921f7c2480c291d90db8c6ef3b599087b1562bbb4b01009c2c1ce23dae5458a1fcbba2d845453187f31285ae0b6c7c",
+      "neededBy": "ambientsounds"
+    },
+    {
+      "slug": "when-dungeons-arise",
+      "version": "2.1.68",
+      "path": "mods/DungeonsArise-1.21.1-2.1.68-fabric-release.jar",
+      "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/g8oglmT0/DungeonsArise-1.21.1-2.1.68-fabric-release.jar",
+      "size": 11864952,
+      "sha1": "67c35d9a55e1f16ae5b7b00d180f61a1578476fb",
+      "sha512": "2485d748ea4595e8735421c0be7249cc8af693d7c091b69e96319f3129c0cce70dec61c037d6687ac0aea502958d1b2eaa2fbcdc982ef3341897b16c76259ac3"
+    },
+    {
+      "slug": "explorers-compass",
+      "version": "1.21.1-2.6.0-fabric",
+      "path": "mods/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/qSRKiE4D/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
+      "size": 177481,
+      "sha1": "cc3cf49a0ddb726e28af58d186145b027ea0adb5",
+      "sha512": "134501d97f0c264e609a67a8416dbae7bb5dc7f8e11f82b8130efd7ea0cedc6f3be153f0f61b2c503e5ea1efd4734a12c6edfa922503a94981565adfca8b2402"
+    },
+    {
+      "slug": "mns-moogs-nether-structures",
+      "version": "3.2.2",
+      "path": "mods/MoogsNetherStructures-universal-1.21-3.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/5J0Tdae7/MoogsNetherStructures-universal-1.21-3.2.2.jar",
+      "size": 5048651,
+      "sha1": "35759ad92b8536ea2bd44d38d2e54211daa3a813",
+      "sha512": "7c8c7beab425d283cd38c79810360bec8e70541ca8f89aab658e9ccbba4759520229a21e1da0aa384561ad150200c3863bd5d9c8c40ba00afb11e8fc7873001d"
+    },
+    {
+      "slug": "moogs-structure-lib",
+      "version": "4.1.1-fabric-1.21.1",
+      "path": "mods/MoogsStructureLib-fabric-1.21.1-4.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/SL9DmVp9/MoogsStructureLib-fabric-1.21.1-4.1.1.jar",
+      "size": 1181877,
+      "sha1": "9cf005f025114f6ac0eea4e2478825fcb4ce2c37",
+      "sha512": "893bb483d3c01331445ed14fcd2df7c4ba725e10c84a8ec139efb8051546e7210b60d94a1f51ae35dbbed3537e6038fa76048c7adb8d8b95a57a319da319f2de",
+      "neededBy": "mns-moogs-nether-structures"
+    },
+    {
+      "slug": "simply-tooltips",
+      "version": "0.1.5",
+      "path": "mods/SimplyTooltips-fabric-0.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/JNwqmYnu/SimplyTooltips-fabric-0.1.5.jar",
+      "size": 5513375,
+      "sha1": "2eb686991b9ca32fc9498bc05a9fd3b42f0b60a0",
+      "sha512": "7784a2a39f0dd23c7a50761ae924bd64c4aedeed714af938f6beea46ada54966d89fb382b8ba379bb0e8672ec288b1e05bfc4c097f93cf34d6d6d05e8b877234",
+      "neededBy": "simply-swords"
+    },
+    {
+      "slug": "terralith",
+      "version": "2.6.2",
+      "path": "mods/Terralith_1.21.x_v2.6.2.jar",
+      "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/eWDLFabb/Terralith_1.21.x_v2.6.2.jar",
+      "size": 2813817,
+      "sha1": "c200e0c01f48aecd7f34c4be337d8ff65b60c2dc",
+      "sha512": "1dcd6d8576b5a664ca39aa530964c3439275c9ec1f83e4a43a35eb1eea125158f18d3a1d1b453db869f3f353555dfe69abc0460221c66f50613b5b30079ac54a"
+    },
+    {
+      "slug": "yungs-api",
+      "version": "1.21.1-Fabric-5.1.9",
+      "path": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/9rzwORd6/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "size": 1284146,
+      "sha1": "28f46d1f21cf5b1ccb2efbccda6ba66ab2168407",
+      "sha512": "5043333d42236c477f7269d4735ec1e0b782ccabf8152adfd2ed2767ebec9d22c5d05b7cb90464934241fc223b3d12ed4d786ac68b4b0dd46dfe5aa69149b4c3",
+      "neededBy": "yungs-better-mineshafts"
+    },
+    {
+      "slug": "yungs-better-dungeons",
+      "version": "1.21.1-Fabric-5.1.4",
+      "path": "mods/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/fQ7EjDPE/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+      "size": 909660,
+      "sha1": "1596a14713ed6c1d9deb5a3a328774e9bfa39de6",
+      "sha512": "4a11b1b1f845ddd1709e6a6cad6c6d5043704afbd4b97cb2afcd316f8fdcf6e398f8dd55480d02e32326ac5b49b6b273ec99cd2b1e311bed24f786e6d176612c"
+    },
+    {
+      "slug": "yungs-better-mineshafts",
+      "version": "1.21.1-Fabric-5.1.1",
+      "path": "mods/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/4ybDuGhA/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+      "size": 615927,
+      "sha1": "109ff2fb19cd42d1731ea4ed17efbd9b5c1187dc",
+      "sha512": "f19c53ecac52866f65e1791f7b46ecc68fff6b1912ac47b42bf64097012262691c7184ea4a95db5e7bfcfda6c9532138dfe29e29af4ab108a407807a8db28074"
+    },
+    {
+      "slug": "architectury-api",
+      "version": "13.0.12+fabric",
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar",
+      "size": 600949,
+      "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278",
+      "sha512": "e436b24aa54f9401bd0c3bfff95fd8df1fe44ebb7ea6e41aca0b337e09413265fbf96761065b8d7ebf3fabe45bd0fad0dee43d302efbf43e7bb8853dc9c821af",
+      "neededBy": "simply-swords"
+    },
+    {
+      "slug": "better-combat",
+      "version": "2.4.0+1.21.1-fabric",
+      "path": "mods/bettercombat-fabric-2.4.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/JJQpBecL/bettercombat-fabric-2.4.0%2B1.21.1.jar",
+      "size": 930023,
+      "sha1": "38d1d1f22e9255092baf85abf93a3b9746fa6ed1",
+      "sha512": "b6cad9d368a4b0647e0b9949106660f33446c3af41d3343b410d82e6288ec50d174f0773c6ac454638ebcb131fbb33ec4372d76a493435a70cb74a3b978bb311"
+    },
+    {
+      "slug": "cardinal-components-api",
+      "version": "6.1.3",
+      "path": "mods/cardinal-components-api-6.1.3.jar",
+      "url": "https://cdn.modrinth.com/data/K01OU20C/versions/nLsCe2VD/cardinal-components-api-6.1.3.jar",
+      "size": 229645,
+      "sha1": "e762f5205c0fd0f9bed1c04432bf9b51ec832882",
+      "sha512": "db52fc8c4f14dda723b69eec5a52a693fcb1db72e97114cb530ac8a306d95c13a4234ea54bc6e632134038cb05ba551b5240b9187562fb775a4c7bacb681eff1",
+      "neededBy": "travelersbackpack"
+    },
+    {
+      "slug": "cloth-config",
+      "version": "15.0.166+fabric",
+      "path": "mods/cloth-config-15.0.166-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar",
+      "size": 1157952,
+      "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
+      "sha512": "f6f45ffb35a534d86cffd04131109c5011843ce910a17599485a9658e0697528e2735e8f2253fd7fc3ec8f46d7e0404275ff1bac2327644ed7219961aeaf9551",
+      "neededBy": "travelersbackpack"
+    },
+    {
+      "slug": "combat-roll",
+      "version": "2.0.6+1.21.1-fabric",
+      "path": "mods/combat_roll-fabric-2.0.6+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/wGKYL7st/versions/UkTSsgGt/combat_roll-fabric-2.0.6%2B1.21.1.jar",
+      "size": 192085,
+      "sha1": "29ab57ff85914dd8dc20a350620c00dc5af9efec",
+      "sha512": "a39ce64716cd33ebe0ef7defd1765b8e512be8fbab10cff039d1abf9f264001fe790fd97a7c944e8ad31b26473db31b3946eec510e5dd6f8ec9c89c29db025a8"
+    },
+    {
+      "slug": "dungeons-and-taverns",
+      "version": "v4.4.4+mod",
+      "path": "mods/dungeons-and-taverns-v4.4.4.jar",
+      "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/EUlNXs9V/dungeons-and-taverns-v4.4.4.jar",
+      "size": 24859360,
+      "sha1": "68c6f0dea960ce94f55f1f05d8893623da207be8",
+      "sha512": "ceeaaa41bafeb23d54abb498a4291b1905a53b6b3d17d14d892e9fa0d81cd56275c5edfdc999910520547939a17c1884d4553543d5aaafcf2295fb818cadba01"
+    },
+    {
+      "slug": "emi",
+      "version": "1.1.24+1.21.1+fabric",
+      "path": "mods/emi-1.1.24+1.21.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/on5GT1qh/emi-1.1.24%2B1.21.1%2Bfabric.jar",
+      "size": 1098223,
+      "sha1": "6abcf2a10a629e401bff73a8fd1ad328a72b1482",
+      "sha512": "2680e7b0a93152d4220afdc30a0452c911dc4b5c9ce1db1b7246c21b777bc2a1945fe97c98c09941d31b7478ae357135a1ef51cd3ba92d08dce35202a830b70d"
+    },
+    {
+      "slug": "entityculling",
+      "version": "1.12.3",
+      "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "size": 1536680,
+      "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528",
+      "sha512": "f08e7df50ca264a45a125df707fa529af95f8bf31f4323a8c7c2c8a739cea93ceabcbcb6c3dc9ffe968a20141a3ca2f6d0cfadc18314cdc165480f231c40b5f0"
+    },
+    {
+      "slug": "fabric-api",
+      "version": "0.116.19+1.21.1",
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "size": 2453994,
+      "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+      "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82"
+    },
+    {
+      "slug": "fabric-language-kotlin",
+      "version": "1.14.4+kotlin.2.5.0",
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "size": 8344584,
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+      "neededBy": "bosses-of-mass-destruction"
+    },
+    {
+      "slug": "ferrite-core",
+      "version": "7.0.3-fabric",
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+      "size": 123450,
+      "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+      "sha512": "3ad31620fac4ff44327dc7dedbe162b2d978f3f246dc16255a6e400ce9592a0d326fe36a626f3c1bf30a11f813093cbb4dcc107af039cff724d0cdf648541fdf"
+    },
+    {
+      "slug": "fzzy-config",
+      "version": "0.7.7+1.21",
+      "path": "mods/fzzy_config-0.7.7+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar",
+      "size": 2387721,
+      "sha1": "5e96a2f5b0a26417c7f10f5bdbeaa62ec4ec4cd9",
+      "sha512": "a194badb7c3ab2f3d3ddbf2b2b101ea086b9d3a494f686ad19ed55622acface8de6568d4077021d4fa3314acf2c9d11df0693e64f2a316307b5c6ae883234e50",
+      "neededBy": "simply-swords"
+    },
+    {
+      "slug": "geckolib",
+      "version": "4.9.6",
+      "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
+      "size": 669054,
+      "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a",
+      "sha512": "5ae4a66aee1e1e1d9d1c03ffd6b5adc81f59c5b572a34c0c9e10ae91032afb0b2f01f8b2af5d45fc700c48c7a3752c06d0b7c7f2132703871fe14332816d91d9",
+      "neededBy": "bosses-of-mass-destruction"
+    },
+    {
+      "slug": "universal-graves",
+      "version": "3.4.4+1.21",
+      "path": "mods/graves-3.4.4+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/yn9u3ypm/versions/Fg64B87Y/graves-3.4.4%2B1.21.jar",
+      "size": 1709158,
+      "sha1": "e289663f13de87ed871fccb8837c5d69cc3bb2e6",
+      "sha512": "a247df6557c4020ea5499a1be54d1b2a90b33fffcb94866bf682b40a6524708360ec4e1e912aa10754722761ccabcf3674bea1f82f5438f225eada983e59989a"
+    },
+    {
+      "slug": "lithium",
+      "version": "mc1.21.1-0.15.4-fabric",
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "size": 797454,
+      "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
+      "sha512": "182064b00e6315e2255b857eaab8eb759e6b042ebd4cc8b855ff0d93f875a5a7188fac49f878d7b29d4ef7e6b6341190ad7f6f6f39f4a6d2c62003468b08e4c6"
+    },
+    {
+      "slug": "lithostitched",
+      "version": "1.8.1-fabric-21.1",
+      "path": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/GZFp8lnS/lithostitched-1.8.1-fabric-21.1.jar",
+      "size": 1015426,
+      "sha1": "f295e89ad7f18a2ba20da2deb33efabfbe63ed43",
+      "sha512": "4854c2bccc969c0a84d9600825d899b391353917e26eb5ce8dc190d666c10b59bdbe1c8a63e900c7473d7f774e71e63a2c0e6f9efa7f5577ed90710295bd2cd7",
+      "neededBy": "tectonic"
+    },
+    {
+      "slug": "modernfix",
+      "version": "5.25.1+mc1.21.1",
+      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
+      "size": 471258,
+      "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872",
+      "sha512": "dc67d6e023e1fcdeaf7837917c477cba212c611dfc2463c6ea021319c644087c79b477e0ea8194e113ddd7332fd5c6d82baa47c291eaac7f4a86252507b4e19f"
+    },
+    {
+      "slug": "modmenu",
+      "version": "11.0.5",
+      "path": "mods/modmenu-11.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+      "size": 975846,
+      "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
+      "sha512": "92e8e96267ff18d320903090f2ad9b32408a218919f5a0d578e232ad774c89d49a34a8271806652be7d6283f24e98432bc4af7f95855e78b843f9100d68696c7"
+    },
+    {
+      "slug": "placeholder-api",
+      "version": "2.4.2+1.21",
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
+      "size": 232325,
+      "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
+      "sha512": "fc13d3a5c048dbaab86318edaf8b6c6b46ef9f1d367e8f063d19f5a9b0da66c5ae419d92c8c4608edc89a01eb44d91ffcf017fea73f39b222cbd85e82f70a233",
+      "neededBy": "modmenu"
+    },
+    {
+      "slug": "playeranimator",
+      "version": "2.0.4+1.21.1-fabric",
+      "path": "mods/player-animation-lib-fabric-2.0.4+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/CkedfDp3/player-animation-lib-fabric-2.0.4%2B1.21.1.jar",
+      "size": 204541,
+      "sha1": "2985c208766cde078a39c22b5ad989b74b7bc490",
+      "sha512": "14a931f5cf9f1a767c717a2ae65eb1041d3aab1fbb2c90e3f3a18433ed2f7264674fe40b85c136036fa08d2459543394b65e6866e73e8893e823c5ce37dfd086",
+      "neededBy": "combat-roll"
+    },
+    {
+      "slug": "polymer",
+      "version": "0.9.19+1.21.1",
+      "path": "mods/polymer-bundled-0.9.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/xGdtZczs/versions/xqZ9fctS/polymer-bundled-0.9.19%2B1.21.1.jar",
+      "size": 1705944,
+      "sha1": "15a58f43a672ed486bee4f7983ae8ff566a6b5e7",
+      "sha512": "6a804059be62ed312f6f3c8ef31fbda5889d2a0d088891966bf5a9ae18756198617b7fede322f596b1c98c0068638e28d9b6099037e00eca32a864f3441354cf",
+      "neededBy": "universal-graves"
+    },
+    {
+      "slug": "simply-swords",
+      "version": "1.70.2-1.21.1",
+      "path": "mods/simplyswords-fabric-1.70.2-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/3uFjo0ii/simplyswords-fabric-1.70.2-1.21.1.jar",
+      "size": 16207154,
+      "sha1": "322ec2cb0bbdb70c5e4106c85a984655ffaf921a",
+      "sha512": "96159716b66e3f0f4bd38fd4f1796a66daff95d44ccb68ddaf0aaa7178a8ee445866c7355779b84b706a6eab1989b2a453374280c4b1f762759ca8fc8f2ff445"
+    },
+    {
+      "slug": "sodium",
+      "version": "mc1.21.1-0.8.15-fabric",
+      "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+      "size": 1578370,
+      "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
+      "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0"
+    },
+    {
+      "slug": "tectonic",
+      "version": "3.0.28-fabric-21.1",
+      "path": "mods/tectonic-3.0.28-fabric-21.1.jar",
+      "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/WdDiEKMn/tectonic-3.0.28-fabric-21.1.jar",
+      "size": 458013,
+      "sha1": "41e58bae9c22e5999bfa56ae92f45ecdee07f1cf",
+      "sha512": "a15a85fb5c6d134d0967fa3ccd6797fa28348b69937b65b2a3bcd6173609e84ae97bd8400eb01013167ceca3434bf97216e879d4b0277c007f6deda7aa076afd"
+    },
+    {
+      "slug": "travelersbackpack",
+      "version": "1.21.1-10.1.41",
+      "path": "mods/travelersbackpack-fabric-1.21.1-10.1.41.jar",
+      "url": "https://cdn.modrinth.com/data/rlloIFEV/versions/BqIKn7m0/travelersbackpack-fabric-1.21.1-10.1.41.jar",
+      "size": 1590588,
+      "sha1": "900079fd2c7fd9537315c099d5c5a8283055a992",
+      "sha512": "22199c8d4e88a88187568586b058152f2364dd9f71df4f684f91189796f5c062c04ea45f5859759f7b8c6d5a29454e5148b27b40bbc88200a3f29086cd2c2c42"
+    },
+    {
+      "slug": "xaeros-minimap",
+      "version": "fabric-1.21.1-26.6.0",
+      "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "size": 2234556,
+      "sha1": "5fbb03dd3f22c0c3d5466d1366222d7d277a8df3",
+      "sha512": "bad6dfbdfa4fa83c10155380e44e7c7a181c86144cbb377548a3df94e1fdadb88a27dbf18dca89bf8748a49a1c485a03b458e1f74a7881029763297106ed26b7"
+    },
+    {
+      "slug": "xaeros-world-map",
+      "version": "fabric-1.21.1-1.47.0",
+      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "size": 1456162,
+      "sha1": "db7ad23fe512dbc13a8286844fd9277c08a7ef5a",
+      "sha512": "7bdf96a45ab729ad5b8c56b1de421ab8c94006a65e62f21e45a4733a38a7a1655b8be03ef3bdfcdc52401c66894b9f4f80fc28b41d47a787a9fa45094629f5c7"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "deep_expedition:first_dungeon",
+  "display": {
+    "icon": {
+      "id": "minecraft:chiseled_stone_bricks"
+    },
+    "title": "Uninvited Guest",
+    "description": "Enter one of the great dungeons, such as a keep, foundry or coliseum",
+    "frame": "task"
+  },
+  "criteria": {
+    "inside": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#deep_expedition:great_dungeons"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 150,
+    "loot": ["deep_expedition:great_dungeon"]
+  }
+}

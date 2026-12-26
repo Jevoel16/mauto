@@ -1,0 +1,33 @@
+{
+  "parent": "deep_expedition:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:mossy_cobblestone"
+    },
+    "title": "First Descent",
+    "description": "Enter any dungeon",
+    "frame": "task"
+  },
+  "criteria": {
+    "inside": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "#deep_expedition:dungeons"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50,
+    "loot": ["deep_expedition:first_dungeon"]
+  }
+}

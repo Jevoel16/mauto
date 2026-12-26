@@ -1,0 +1,49 @@
+{
+  "parent": "deep_expedition:obsidilith",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Expedition Complete",
+    "description": "Defeat all four bosses",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "lich": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:lich"
+        }
+      }
+    },
+    "void_blossom": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:void_blossom"
+        }
+      }
+    },
+    "gauntlet": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:gauntlet"
+        }
+      }
+    },
+    "obsidilith": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:obsidilith"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 1000,
+    "loot": ["deep_expedition:champion"]
+  }
+}

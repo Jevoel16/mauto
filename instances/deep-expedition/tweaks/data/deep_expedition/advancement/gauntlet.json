@@ -1,0 +1,24 @@
+{
+  "parent": "deep_expedition:nether",
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:gauntlet_blackstone"
+    },
+    "title": "Stop Hitting Yourself",
+    "description": "Find the arena in the Nether and defeat the Nether Gauntlet",
+    "frame": "goal"
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:gauntlet"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 300
+  }
+}

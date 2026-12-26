@@ -1,0 +1,24 @@
+{
+  "parent": "deep_expedition:great_dungeon",
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:soul_star"
+    },
+    "title": "Lights Out",
+    "description": "Follow soul stars to a tower in the cold and defeat the Night Lich",
+    "frame": "goal"
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:lich"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 300
+  }
+}

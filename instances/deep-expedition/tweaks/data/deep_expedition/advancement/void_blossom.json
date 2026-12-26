@@ -1,0 +1,24 @@
+{
+  "parent": "deep_expedition:great_dungeon",
+  "display": {
+    "icon": {
+      "id": "bosses_of_mass_destruction:void_lily"
+    },
+    "title": "Pulled by the Root",
+    "description": "Follow void lilies to a cave at the bottom of the world and defeat the Void Blossom",
+    "frame": "goal"
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "bosses_of_mass_destruction:void_blossom"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 300
+  }
+}
