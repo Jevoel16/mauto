@@ -45,7 +45,13 @@ Use the first option that works:
 
 Before overriding another mod's recipe or loot table, look up its real path and ID. A wrong path does nothing and shows no error. File formats change between Minecraft versions, so check them for the instance's version. In 1.21.1 the folders are singular (`recipe`, `loot_table`, `advancement`), and a recipe ingredient is an object: `{ "item": "minecraft:stone" }`.
 
-A quest or goal line can be made with advancements. Players open them with L.
+A quest or goal line can be made with advancements. Players open them with L. `instances/deep-expedition` has one to copy: reach a structure, defeat a boss, get a reward.
+
+Lessons from building:
+
+- Read a jar's file list and `fabric.mod.json` straight from its Modrinth link with HTTP range requests. That gives real structure, item and entity IDs, and the exact versions a mod needs, which `lock` doesn't check.
+- Mark each structure in a tag as `"required": false`, so an update that removes one doesn't break the whole tag. That also hides typos, so check the IDs against the jars.
+- Values in a mod page's example config aren't always its defaults. Check the source.
 
 ## 4. Build and check
 
