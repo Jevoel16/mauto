@@ -52,6 +52,8 @@ Lessons from building:
 - Read a jar's file list and `fabric.mod.json` straight from its Modrinth link with HTTP range requests. That gives real structure, item and entity IDs, and the exact versions a mod needs, which `lock` doesn't check.
 - Mark each structure in a tag as `"required": false`, so an update that removes one doesn't break the whole tag. That also hides typos, so check the IDs against the jars.
 - Values in a mod page's example config aren't always its defaults. Check the source.
+- Mods can share a default key. Compare the defaults in each jar, then set free keys in `overrides/options.txt`. Start that file with `version:3955` (the data version of 1.21.1), or the game tries to convert the key names as if they were from an old version.
+- A guidebook needs no mod: give a `written_book` from a loot table with `set_components`. In 1.21.1 each page is a text component written as a JSON string. Stay under 14 lines of about 18 letters, and use `keybind` parts so the book shows the player's own keys.
 
 ## 4. Build and check
 
