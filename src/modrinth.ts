@@ -58,7 +58,7 @@ async function getJson<T>(base: string, path: string, query: Record<string, stri
   let response: Response;
   try {
     response = await fetch(url, {
-      headers: { 'User-Agent': 'mauto/0.0.0' },
+      headers: { 'User-Agent': 'mauto' },
       signal: AbortSignal.timeout(20_000),
     });
   } catch {
