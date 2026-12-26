@@ -6,7 +6,7 @@ For pack version 1.1.0 on Minecraft 1.21.1. You explore, clear dungeons for bett
 
 ## Install
 
-1. Get `deep-expedition.mrpack` from whoever shared the pack with you, or build it with `node src/cli.ts build deep-expedition`.
+1. Download [deep-expedition.mrpack](https://github.com/Jevoel16/mauto/releases/latest/download/deep-expedition.mrpack).
 2. In the Modrinth App, press **+**, import from file and choose it.
 3. In the instance's settings, set the memory to 4 GB.
 4. Press Play and make a new Survival world. Easy or Normal is a good first run. Don't use Peaceful: the dungeons would have no monsters.
