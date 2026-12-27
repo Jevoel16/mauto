@@ -82,6 +82,6 @@ This PC has 8 GB of memory. Stay under about 80 mods, avoid heavy shaders, and s
 - Commit `instances/<name>` by path. `build/` stays out of git.
 - Say which parts came from Modrinth, which you made, what is untested and what was left out.
 
-**Never publish a pack or accept the Minecraft EULA for the user.** Before they publish, tell them to check each mod's license and Modrinth's content rules. Rule 6 of the [content rules](https://modrinth.com/legal/rules) (read 2026-12-26) bans public projects that are mostly AI output, bans AI-made images on the project page and requires a disclosure for AI-written code or page text. Tell the user this before they plan a Modrinth release.
+**Never publish a pack or accept the Minecraft EULA for the user.** Before they publish, tell them to check each mod's license and Modrinth's content rules. Rule 6 of the [content rules](https://modrinth.com/legal/rules) (read 2026-12-26) bans public projects that are mostly AI output, bans AI-made images on the project page and requires a disclosure for AI-written code or page text. Ideas, prompting and testing don't count as human work under their [AI policy](https://support.modrinth.com/en/articles/16551575-disclosure-and-usage-of-ai) (read 2026-12-28), but such a pack can usually be unlisted, with the disclosures on. Tell the user this before they plan a Modrinth release.
 
 When the user says something didn't work, fix the instance, then add what was learned to this file.
