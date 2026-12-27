@@ -58,6 +58,11 @@ Lessons from building:
 - Check every command against the 1.21.1 command tree (`commands/data.json` in the `1.21.1-summary` branch of misode/mcmeta). One bad line stops the whole function from loading.
 - To give loot from other mods' chests without replacing their tables, use an advancement with `player_generates_container_loot` for each table, and a function as its reward that revokes it.
 - Any item can carry stats in a Trinkets slot: add it to the slot's tag and set `trinkets:attribute_modifiers`.
+- Give a pack one identity before picking mods: who the player is, what went wrong and three rules a mod has to serve. Testers of the first pack said it had no direction.
+- Quests come from Odyssey Quests, as JSON in `overrides/config/heracles/quests/`. A field guide comes from Patchouli, and its files go under the tweaks mod's own ID: `data/<name>-tweaks/patchouli_books/`. Copy both from `instances/deep-expedition`.
+- To bring a structure closer, add a second `structure_set` in the pack's own namespace instead of replacing the mod's. `concentric_rings` puts the first ring about 64 blocks times `distance` from the middle of the world. Then check the structure's biome tag, because Terralith's biomes are often missing from it.
+- The first boss must be one a melee player can reach. Test it with the gear the quests give, not with the best gear.
+- A kill goal only counts for the last hit. Give the win to everyone nearby with a reward function.
 
 ## 4. Build and check
 
