@@ -54,7 +54,7 @@ Lessons from building:
 - Values in a mod page's example config aren't always its defaults. Check the source.
 - Mods can share a default key. Compare the defaults in each jar, then set free keys in `overrides/options.txt`. Start that file with `version:3955` (the data version of 1.21.1), or the game tries to convert the key names as if they were from an old version.
 - A guidebook needs no mod: give a `written_book` from a loot table with `set_components`. In 1.21.1 each page is a text component written as a JSON string. Stay under 14 lines of about 18 letters, and use `keybind` parts so the book shows the player's own keys.
-- A timed match, an arena and a win check need no Java mod. `instances/hourfall` has them as functions, with a flat dimension in `data/<namespace>/dimension/`. A custom dimension makes Minecraft show an "experimental settings" warning for new worlds.
+- A timed match, an arena and a win check need no Java mod. Use functions, with a flat dimension in `data/<namespace>/dimension/`. A custom dimension makes Minecraft show an "experimental settings" warning for new worlds.
 - Check every command against the 1.21.1 command tree (`commands/data.json` in the `1.21.1-summary` branch of misode/mcmeta). One bad line stops the whole function from loading.
 - To give loot from other mods' chests without replacing their tables, use an advancement with `player_generates_container_loot` for each table, and a function as its reward that revokes it.
 - Any item can carry stats in a Trinkets slot: add it to the slot's tag and set `trinkets:attribute_modifiers`.

@@ -1,1 +1,0 @@
-$summon bosses_of_mass_destruction:obsidilith 520.5 65 520.5 {Tags:["hf.boss"],PersistenceRequired:1b,attributes:[{id:"minecraft:generic.max_health",base:$(health)},{id:"minecraft:generic.attack_damage",base:10},{id:"minecraft:generic.armor",base:8}],Health:$(health)f}
