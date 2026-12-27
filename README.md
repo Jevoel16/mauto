@@ -66,6 +66,8 @@ In Claude, describe the game: "make a cozy farming world with seasons and a smal
 
 Playing Deep Expedition, the first pack? The [guide website](https://jevoel16.github.io/mauto/) shows what to do in order and lets you tick off goals. The [full player guide](docs/deep-expedition-guide.md) has every detail.
 
+Hourfall, the second pack, is an early test version: pick a class, prepare for one hour, then fight the boss with what you gathered. Build it with `node src/cli.ts build hourfall`. Its [brief](instances/hourfall/brief.md) lists the classes and relics.
+
 <details>
 <summary>Commands</summary>
 
