@@ -28,7 +28,9 @@ test('writes the index, overrides and tweaks mod', () => {
     },
   ]);
   const jar = unzipSync(zip['overrides/mods/sky-tweaks.jar']!);
-  assert.equal(JSON.parse(strFromU8(jar['fabric.mod.json']!)).id, 'sky-tweaks');
+  const mod = JSON.parse(strFromU8(jar['fabric.mod.json']!));
+  assert.equal(mod.id, 'sky-tweaks');
+  assert.ok(mod.description.includes(sky.summary));
   assert.ok(jar['data/sky/recipe/leather.json']);
 });
 

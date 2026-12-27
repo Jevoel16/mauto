@@ -31,6 +31,8 @@ export function buildTweaks(name: string, instance: Instance, tweaks: Files): Ui
     id: `${name}-tweaks`,
     version: instance.version,
     name: `${instance.title} tweaks`,
+    description: `The quests, loot, recipes and other changes made for ${instance.title}. ${instance.summary}`,
+    authors: ['Sprucetrap'],
     environment: '*',
     depends: { minecraft: instance.minecraft, 'fabric-api': '*' },
   };
