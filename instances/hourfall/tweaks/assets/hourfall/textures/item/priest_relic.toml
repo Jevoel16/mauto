@@ -1,0 +1,30 @@
+size = [16, 16]
+symmetry = "horizontal"
+
+[palette]
+"." = "transparent"
+"k" = "#1a1523"
+"d" = "#5f7378"
+"m" = "#9fb8ba"
+"l" = "#d6e8e4"
+"w" = "#ffffff"
+
+[[frames]]
+rows = """
+......kk
+.....kmm
+.....kmk
+......kk
+.....klw
+....kmlw
+....kmlw
+....kmlw
+....kmlw
+...kdmlw
+...kdmlw
+..kddmll
+.kkkkkkk
+......km
+......km
+.......k
+"""

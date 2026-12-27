@@ -1,0 +1,30 @@
+{
+  "title": "Hourfall",
+  "version": "0.1.0",
+  "summary": "Pick a class, prepare for one hour, then face the boss with what you gathered.",
+  "minecraft": "1.21.1",
+  "mods": [
+    "fabric-api",
+    "sodium",
+    "lithium",
+    "ferrite-core",
+    "modernfix",
+    "entityculling",
+    "modmenu",
+    "when-dungeons-arise",
+    "dungeons-and-taverns",
+    "yungs-better-dungeons",
+    "bosses-of-mass-destruction",
+    "better-combat",
+    "combat-roll",
+    "wizards",
+    "paladins-and-priests",
+    "rogues-and-warriors",
+    "archers",
+    "xaeros-minimap",
+    "explorers-compass",
+    "emi"
+  ],
+  "resourcePacks": [],
+  "shaderPacks": []
+}

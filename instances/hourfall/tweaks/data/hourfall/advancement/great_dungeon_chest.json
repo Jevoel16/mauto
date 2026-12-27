@@ -1,0 +1,676 @@
+{
+  "criteria": {
+    "dungeons_arise:chests/abandoned_temple/abandoned_temple_entrance": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/abandoned_temple/abandoned_temple_entrance"
+      }
+    },
+    "dungeons_arise:chests/abandoned_temple/abandoned_temple_map": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/abandoned_temple/abandoned_temple_map"
+      }
+    },
+    "dungeons_arise:chests/abandoned_temple/abandoned_temple_top": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/abandoned_temple/abandoned_temple_top"
+      }
+    },
+    "dungeons_arise:chests/aviary/aviary_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/aviary/aviary_barrels"
+      }
+    },
+    "dungeons_arise:chests/aviary/aviary_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/aviary/aviary_normal"
+      }
+    },
+    "dungeons_arise:chests/aviary/aviary_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/aviary/aviary_treasure"
+      }
+    },
+    "dungeons_arise:chests/bandit_towers/bandit_towers_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/bandit_towers/bandit_towers_barrels"
+      }
+    },
+    "dungeons_arise:chests/bandit_towers/bandit_towers_gardens": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/bandit_towers/bandit_towers_gardens"
+      }
+    },
+    "dungeons_arise:chests/bandit_towers/bandit_towers_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/bandit_towers/bandit_towers_normal"
+      }
+    },
+    "dungeons_arise:chests/bandit_towers/bandit_towers_rooms": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/bandit_towers/bandit_towers_rooms"
+      }
+    },
+    "dungeons_arise:chests/bandit_towers/bandit_towers_supply": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/bandit_towers/bandit_towers_supply"
+      }
+    },
+    "dungeons_arise:chests/bandit_towers/bandit_towers_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/bandit_towers/bandit_towers_treasure"
+      }
+    },
+    "dungeons_arise:chests/foundry/foundry_chains": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/foundry/foundry_chains"
+      }
+    },
+    "dungeons_arise:chests/foundry/foundry_lava_pit": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/foundry/foundry_lava_pit"
+      }
+    },
+    "dungeons_arise:chests/foundry/foundry_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/foundry/foundry_normal"
+      }
+    },
+    "dungeons_arise:chests/foundry/foundry_passage_exterior": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/foundry/foundry_passage_exterior"
+      }
+    },
+    "dungeons_arise:chests/foundry/foundry_passage_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/foundry/foundry_passage_normal"
+      }
+    },
+    "dungeons_arise:chests/foundry/foundry_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/foundry/foundry_treasure"
+      }
+    },
+    "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_normal"
+      }
+    },
+    "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_supply": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_supply"
+      }
+    },
+    "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_theater": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_theater"
+      }
+    },
+    "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure"
+      }
+    },
+    "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_barrels"
+      }
+    },
+    "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_normal"
+      }
+    },
+    "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_treasure"
+      }
+    },
+    "dungeons_arise:chests/heavenly_rider/heavenly_rider_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_rider/heavenly_rider_barrels"
+      }
+    },
+    "dungeons_arise:chests/heavenly_rider/heavenly_rider_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_rider/heavenly_rider_normal"
+      }
+    },
+    "dungeons_arise:chests/heavenly_rider/heavenly_rider_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/heavenly_rider/heavenly_rider_treasure"
+      }
+    },
+    "dungeons_arise:chests/illager_fort/illager_fort_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/illager_fort/illager_fort_barrels"
+      }
+    },
+    "dungeons_arise:chests/illager_fort/illager_fort_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/illager_fort/illager_fort_normal"
+      }
+    },
+    "dungeons_arise:chests/illager_fort/illager_fort_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/illager_fort/illager_fort_treasure"
+      }
+    },
+    "dungeons_arise:chests/infested_temple/infested_temple_room_bookshelf": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/infested_temple/infested_temple_room_bookshelf"
+      }
+    },
+    "dungeons_arise:chests/infested_temple/infested_temple_room_forge": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/infested_temple/infested_temple_room_forge"
+      }
+    },
+    "dungeons_arise:chests/infested_temple/infested_temple_room_garden": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/infested_temple/infested_temple_room_garden"
+      }
+    },
+    "dungeons_arise:chests/infested_temple/infested_temple_room_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/infested_temple/infested_temple_room_normal"
+      }
+    },
+    "dungeons_arise:chests/infested_temple/infested_temple_room_supply": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/infested_temple/infested_temple_room_supply"
+      }
+    },
+    "dungeons_arise:chests/infested_temple/infested_temple_room_table": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/infested_temple/infested_temple_room_table"
+      }
+    },
+    "dungeons_arise:chests/infested_temple/infested_temple_top_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/infested_temple/infested_temple_top_treasure"
+      }
+    },
+    "dungeons_arise:chests/keep_kayra/keep_kayra_garden_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/keep_kayra/keep_kayra_garden_normal"
+      }
+    },
+    "dungeons_arise:chests/keep_kayra/keep_kayra_garden_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/keep_kayra/keep_kayra_garden_treasure"
+      }
+    },
+    "dungeons_arise:chests/keep_kayra/keep_kayra_library_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/keep_kayra/keep_kayra_library_normal"
+      }
+    },
+    "dungeons_arise:chests/keep_kayra/keep_kayra_library_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/keep_kayra/keep_kayra_library_treasure"
+      }
+    },
+    "dungeons_arise:chests/keep_kayra/keep_kayra_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/keep_kayra/keep_kayra_normal"
+      }
+    },
+    "dungeons_arise:chests/keep_kayra/keep_kayra_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/keep_kayra/keep_kayra_treasure"
+      }
+    },
+    "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_basement": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_basement"
+      }
+    },
+    "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_normal"
+      }
+    },
+    "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_top": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_top"
+      }
+    },
+    "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_treasure"
+      }
+    },
+    "dungeons_arise:chests/mechanical_nest/mechanical_nest_equipment": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mechanical_nest/mechanical_nest_equipment"
+      }
+    },
+    "dungeons_arise:chests/mechanical_nest/mechanical_nest_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mechanical_nest/mechanical_nest_normal"
+      }
+    },
+    "dungeons_arise:chests/mechanical_nest/mechanical_nest_supply": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mechanical_nest/mechanical_nest_supply"
+      }
+    },
+    "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure"
+      }
+    },
+    "dungeons_arise:chests/mining_system/mining_system_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mining_system/mining_system_barrels"
+      }
+    },
+    "dungeons_arise:chests/mining_system/mining_system_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mining_system/mining_system_treasure"
+      }
+    },
+    "dungeons_arise:chests/monastery/monastery_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/monastery/monastery_barrels"
+      }
+    },
+    "dungeons_arise:chests/monastery/monastery_bridges": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/monastery/monastery_bridges"
+      }
+    },
+    "dungeons_arise:chests/monastery/monastery_map": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/monastery/monastery_map"
+      }
+    },
+    "dungeons_arise:chests/mushroom_mines/mushroom_mines_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mushroom_mines/mushroom_mines_barrels"
+      }
+    },
+    "dungeons_arise:chests/mushroom_mines/mushroom_mines_ores": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mushroom_mines/mushroom_mines_ores"
+      }
+    },
+    "dungeons_arise:chests/mushroom_mines/mushroom_mines_tools": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mushroom_mines/mushroom_mines_tools"
+      }
+    },
+    "dungeons_arise:chests/mushroom_mines/mushroom_mines_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/mushroom_mines/mushroom_mines_treasure"
+      }
+    },
+    "dungeons_arise:chests/plague_asylum/plague_asylum_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/plague_asylum/plague_asylum_barrels"
+      }
+    },
+    "dungeons_arise:chests/plague_asylum/plague_asylum_cells": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/plague_asylum/plague_asylum_cells"
+      }
+    },
+    "dungeons_arise:chests/plague_asylum/plague_asylum_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/plague_asylum/plague_asylum_normal"
+      }
+    },
+    "dungeons_arise:chests/plague_asylum/plague_asylum_potions": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/plague_asylum/plague_asylum_potions"
+      }
+    },
+    "dungeons_arise:chests/plague_asylum/plague_asylum_storage": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/plague_asylum/plague_asylum_storage"
+      }
+    },
+    "dungeons_arise:chests/plague_asylum/plague_asylum_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/plague_asylum/plague_asylum_treasure"
+      }
+    },
+    "dungeons_arise:chests/scorched_mines/scorched_mines_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/scorched_mines/scorched_mines_barrels"
+      }
+    },
+    "dungeons_arise:chests/scorched_mines/scorched_mines_housing": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/scorched_mines/scorched_mines_housing"
+      }
+    },
+    "dungeons_arise:chests/scorched_mines/scorched_mines_hub": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/scorched_mines/scorched_mines_hub"
+      }
+    },
+    "dungeons_arise:chests/scorched_mines/scorched_mines_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/scorched_mines/scorched_mines_normal"
+      }
+    },
+    "dungeons_arise:chests/scorched_mines/scorched_mines_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/scorched_mines/scorched_mines_treasure"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_elite": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_elite"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_gardens": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_gardens"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_library": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_library"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_normal": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_normal"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_rooms": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_rooms"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_supply": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_supply"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_towers": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_towers"
+      }
+    },
+    "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure"
+      }
+    },
+    "dungeons_arise:chests/thornborn_towers/thornborn_towers_barrels": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/thornborn_towers/thornborn_towers_barrels"
+      }
+    },
+    "dungeons_arise:chests/thornborn_towers/thornborn_towers_rooms": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/thornborn_towers/thornborn_towers_rooms"
+      }
+    },
+    "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_rooms": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_rooms"
+      }
+    },
+    "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_treasure": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_treasure"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_banner": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_banner"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_cold_barrel": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_cold_barrel"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_dispenser": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_dispenser"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_forge": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_forge"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_forge_chest": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_forge_chest"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_grave": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_grave"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_library": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_library"
+      }
+    },
+    "nova_structures:chests/lone_citadel/c_supply": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/lone_citadel/c_supply"
+      }
+    },
+    "nova_structures:chests/toxic_lair/brewing": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/toxic_lair/brewing"
+      }
+    },
+    "nova_structures:chests/toxic_lair/generic": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/toxic_lair/generic"
+      }
+    },
+    "nova_structures:chests/toxic_lair/kitchen": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "nova_structures:chests/toxic_lair/kitchen"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "dungeons_arise:chests/abandoned_temple/abandoned_temple_entrance",
+      "dungeons_arise:chests/abandoned_temple/abandoned_temple_map",
+      "dungeons_arise:chests/abandoned_temple/abandoned_temple_top",
+      "dungeons_arise:chests/aviary/aviary_barrels",
+      "dungeons_arise:chests/aviary/aviary_normal",
+      "dungeons_arise:chests/aviary/aviary_treasure",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_barrels",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_gardens",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_normal",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_rooms",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_supply",
+      "dungeons_arise:chests/bandit_towers/bandit_towers_treasure",
+      "dungeons_arise:chests/foundry/foundry_chains",
+      "dungeons_arise:chests/foundry/foundry_lava_pit",
+      "dungeons_arise:chests/foundry/foundry_normal",
+      "dungeons_arise:chests/foundry/foundry_passage_exterior",
+      "dungeons_arise:chests/foundry/foundry_passage_normal",
+      "dungeons_arise:chests/foundry/foundry_treasure",
+      "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_normal",
+      "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_supply",
+      "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_theater",
+      "dungeons_arise:chests/heavenly_challenger/heavenly_challenger_treasure",
+      "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_barrels",
+      "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_normal",
+      "dungeons_arise:chests/heavenly_conqueror/heavenly_conqueror_treasure",
+      "dungeons_arise:chests/heavenly_rider/heavenly_rider_barrels",
+      "dungeons_arise:chests/heavenly_rider/heavenly_rider_normal",
+      "dungeons_arise:chests/heavenly_rider/heavenly_rider_treasure",
+      "dungeons_arise:chests/illager_fort/illager_fort_barrels",
+      "dungeons_arise:chests/illager_fort/illager_fort_normal",
+      "dungeons_arise:chests/illager_fort/illager_fort_treasure",
+      "dungeons_arise:chests/infested_temple/infested_temple_room_bookshelf",
+      "dungeons_arise:chests/infested_temple/infested_temple_room_forge",
+      "dungeons_arise:chests/infested_temple/infested_temple_room_garden",
+      "dungeons_arise:chests/infested_temple/infested_temple_room_normal",
+      "dungeons_arise:chests/infested_temple/infested_temple_room_supply",
+      "dungeons_arise:chests/infested_temple/infested_temple_room_table",
+      "dungeons_arise:chests/infested_temple/infested_temple_top_treasure",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_garden_normal",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_garden_treasure",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_library_normal",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_library_treasure",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_normal",
+      "dungeons_arise:chests/keep_kayra/keep_kayra_treasure",
+      "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_basement",
+      "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_normal",
+      "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_top",
+      "dungeons_arise:chests/kisegi_sanctuary/kisegi_sanctuary_treasure",
+      "dungeons_arise:chests/mechanical_nest/mechanical_nest_equipment",
+      "dungeons_arise:chests/mechanical_nest/mechanical_nest_normal",
+      "dungeons_arise:chests/mechanical_nest/mechanical_nest_supply",
+      "dungeons_arise:chests/mechanical_nest/mechanical_nest_treasure",
+      "dungeons_arise:chests/mining_system/mining_system_barrels",
+      "dungeons_arise:chests/mining_system/mining_system_treasure",
+      "dungeons_arise:chests/monastery/monastery_barrels",
+      "dungeons_arise:chests/monastery/monastery_bridges",
+      "dungeons_arise:chests/monastery/monastery_map",
+      "dungeons_arise:chests/mushroom_mines/mushroom_mines_barrels",
+      "dungeons_arise:chests/mushroom_mines/mushroom_mines_ores",
+      "dungeons_arise:chests/mushroom_mines/mushroom_mines_tools",
+      "dungeons_arise:chests/mushroom_mines/mushroom_mines_treasure",
+      "dungeons_arise:chests/plague_asylum/plague_asylum_barrels",
+      "dungeons_arise:chests/plague_asylum/plague_asylum_cells",
+      "dungeons_arise:chests/plague_asylum/plague_asylum_normal",
+      "dungeons_arise:chests/plague_asylum/plague_asylum_potions",
+      "dungeons_arise:chests/plague_asylum/plague_asylum_storage",
+      "dungeons_arise:chests/plague_asylum/plague_asylum_treasure",
+      "dungeons_arise:chests/scorched_mines/scorched_mines_barrels",
+      "dungeons_arise:chests/scorched_mines/scorched_mines_housing",
+      "dungeons_arise:chests/scorched_mines/scorched_mines_hub",
+      "dungeons_arise:chests/scorched_mines/scorched_mines_normal",
+      "dungeons_arise:chests/scorched_mines/scorched_mines_treasure",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_elite",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_gardens",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_library",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_normal",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_rooms",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_supply",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_towers",
+      "dungeons_arise:chests/shiraz_palace/shiraz_palace_treasure",
+      "dungeons_arise:chests/thornborn_towers/thornborn_towers_barrels",
+      "dungeons_arise:chests/thornborn_towers/thornborn_towers_rooms",
+      "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_rooms",
+      "dungeons_arise:chests/thornborn_towers/thornborn_towers_top_treasure",
+      "nova_structures:chests/lone_citadel/c_banner",
+      "nova_structures:chests/lone_citadel/c_cold_barrel",
+      "nova_structures:chests/lone_citadel/c_dispenser",
+      "nova_structures:chests/lone_citadel/c_forge",
+      "nova_structures:chests/lone_citadel/c_forge_chest",
+      "nova_structures:chests/lone_citadel/c_grave",
+      "nova_structures:chests/lone_citadel/c_library",
+      "nova_structures:chests/lone_citadel/c_supply",
+      "nova_structures:chests/toxic_lair/brewing",
+      "nova_structures:chests/toxic_lair/generic",
+      "nova_structures:chests/toxic_lair/kitchen"
+    ]
+  ],
+  "rewards": {
+    "function": "hourfall:relic/great_dungeon_chest"
+  }
+}

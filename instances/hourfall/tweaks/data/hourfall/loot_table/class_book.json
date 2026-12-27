@@ -1,0 +1,33 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "hourfall_class_book": true
+                },
+                "minecraft:written_book_content": {
+                  "title": "Choose your class",
+                  "author": "Sprucetrap",
+                  "resolved": true,
+                  "pages": [
+                    "[\"\",{\"text\":\"Choose your class\\n\\n\",\"bold\":true},{\"text\":\"Warrior\\n\",\"color\":\"dark_blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/trigger hf.pick set 1\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Heavy weapons, high health\"}},{\"text\":\"Rogue\\n\",\"color\":\"dark_blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/trigger hf.pick set 2\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Two fast blades\"}},{\"text\":\"Archer\\n\",\"color\":\"dark_blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/trigger hf.pick set 3\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Bows from a distance\"}},{\"text\":\"Wizard\\n\",\"color\":\"dark_blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/trigger hf.pick set 4\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Arcane spells\"}},{\"text\":\"Paladin\\n\",\"color\":\"dark_blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/trigger hf.pick set 5\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Mace, shield and healing\"}},{\"text\":\"Priest\\n\",\"color\":\"dark_blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/trigger hf.pick set 6\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"Heals and burns with light\"}},\"\\nHappy with it?\\n\",{\"text\":\"I am ready\\n\",\"color\":\"dark_green\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/trigger hf.pick set 7\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"You can't change class after this\"}}]",
+                    "[\"\",{\"text\":\"The match\\n\\n\",\"bold\":true},\"1. When everyone is ready, you get one hour.\\n\\n2. Open dungeon chests to find relics for your class.\\n\\n3. At zero you are pulled into the arena.\"]",
+                    "[\"\",{\"text\":\"The boss\\n\\n\",\"bold\":true},\"Move when the ground lights up.\\n\\nWhen pillars rise, it takes no damage. Break the rune on top of each one with the Rune Breaker you get.\"]"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
