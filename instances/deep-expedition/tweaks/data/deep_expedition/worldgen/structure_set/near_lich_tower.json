@@ -1,0 +1,16 @@
+{
+  "structures": [
+    {
+      "structure": "bosses_of_mass_destruction:lich_tower",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "distance": 12,
+    "spread": 3,
+    "count": 6,
+    "preferred_biomes": "#deep_expedition:old_road_land",
+    "salt": 0
+  }
+}

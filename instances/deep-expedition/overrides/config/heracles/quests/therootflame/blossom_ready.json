@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_chestplate"
+      }
+    },
+    "title": "Before the Root",
+    "subtitle": "Pack for your first boss",
+    "description": [
+      "The Root Flame lies in a cave at the bottom of the world. The Void Blossom grew around it.",
+      "Have these on you and you are ready to go. The reward is a map to the nearest one.",
+      "**Claim the map in the Overworld.** It cannot find the cave from another dimension."
+    ],
+    "groups": {
+      "The Root Flame": {
+        "position": [60, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["great_dungeon", "skills"],
+  "tasks": {
+    "armor": {
+      "type": "heracles:item",
+      "item": "minecraft:iron_chestplate",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "axe": {
+      "type": "heracles:item",
+      "item": "#minecraft:axes",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "water": {
+      "type": "heracles:item",
+      "item": "minecraft:water_bucket",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "map": {
+      "type": "heracles:loottable",
+      "title": "Map to the Void Blossom",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:filled_map"
+        }
+      },
+      "loot_table": "deep_expedition:map/void_blossom"
+    },
+    "apples": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_apple",
+        "count": 4
+      }
+    }
+  }
+}

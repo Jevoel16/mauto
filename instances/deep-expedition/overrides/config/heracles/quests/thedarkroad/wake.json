@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lantern"
+      }
+    },
+    "title": "The Last Lamplighter",
+    "subtitle": "Read this first",
+    "description": [
+      "## The roads went dark",
+      "The Lamplighters kept four flames. While the flames burned, every road in the land was lit.",
+      "Four bosses took them. The lamps went out, the towns shut their gates, and the Lamplighters did not come back.",
+      "You are the last one. Follow the old roads and win the four flames back.",
+      "---",
+      "- This book shows what to do next. Claim each reward here.",
+      "- The Field Guide explains keys, travel and every boss."
+    ],
+    "groups": {
+      "The Dark Road": {
+        "position": [0, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "ready": {
+      "type": "heracles:check",
+      "title": "I will light the lamps"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    }
+  }
+}

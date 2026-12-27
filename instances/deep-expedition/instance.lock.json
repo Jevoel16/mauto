@@ -17,17 +17,33 @@
       "yungs-better-dungeons",
       "yungs-better-mineshafts",
       "mns-moogs-nether-structures",
+      "moogs-voyager-structures",
+      "towns-and-towers",
+      "roadweaver",
+      "waystones",
       "bosses-of-mass-destruction",
       "better-combat",
       "combat-roll",
       "simply-swords",
+      "wizards",
+      "paladins-and-priests",
+      "archers",
+      "rogues-and-warriors",
+      "skills",
+      "skill-tree",
       "travelersbackpack",
       "xaeros-minimap",
       "xaeros-world-map",
       "explorers-compass",
-      "universal-graves",
+      "odyssey-quests",
+      "patchouli",
+      "lootr",
+      "pneumono_gravestones",
       "ambientsounds",
-      "emi"
+      "lambdynamiclights",
+      "emi",
+      "controlling",
+      "keyvision"
     ],
     "resourcePacks": [],
     "shaderPacks": []
@@ -50,6 +66,15 @@
       "size": 2679483,
       "sha1": "98d20fba57e2ecbf309e15285449cb91eee19bda",
       "sha512": "64e434b0841d594857191eeed066927f3ade0cd71e39e458fffe3208096398123745de57d1e9fce24842496559cb4614e58f34f85201df093647e20dc41dff8f"
+    },
+    {
+      "slug": "controlling",
+      "version": "19.0.7",
+      "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar",
+      "size": 83680,
+      "sha1": "6026fe05c3d550bd21e3e7e3a298942bf9bb2fb1",
+      "sha512": "6394e12a42c12d161d8a2bce6c91b94e499df93ef601072083bc72b8002a02c4dc36d598e8b63eed3fcdcc8c44762ca03c3d5f28059b0d0fd721355bf9b52d7e"
     },
     {
       "slug": "creativecore",
@@ -96,7 +121,35 @@
       "size": 1181877,
       "sha1": "9cf005f025114f6ac0eea4e2478825fcb4ce2c37",
       "sha512": "893bb483d3c01331445ed14fcd2df7c4ba725e10c84a8ec139efb8051546e7210b60d94a1f51ae35dbbed3537e6038fa76048c7adb8d8b95a57a319da319f2de",
-      "neededBy": "mns-moogs-nether-structures"
+      "neededBy": "moogs-voyager-structures"
+    },
+    {
+      "slug": "moogs-voyager-structures",
+      "version": "5.2.1",
+      "path": "mods/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/HR51fyq3/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "size": 2346700,
+      "sha1": "95c33c5f4f0463031beba5aa810fd330126a7bd9",
+      "sha512": "62709546b44966bd3e1ace4d2659c1852af0db2c74a5bd02ec8883e88b41867aeccac13aee0d7f27ef5106d071fda73397e7c42dc77ec85653a8245407458c09"
+    },
+    {
+      "slug": "patchouli",
+      "version": "1.21.1-93-fabric",
+      "path": "mods/Patchouli-1.21.1-93-FABRIC.jar",
+      "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/XIjNwQkI/Patchouli-1.21.1-93-FABRIC.jar",
+      "size": 861256,
+      "sha1": "693eb5235ccbcef67569bd62d6c5dd34c4d73459",
+      "sha512": "a757d9a4db93ad7b7349ba0f4bec476202a988de05a03fa679f9b92ec9e3a7961e793bcd7c0ddfb7fe2239993d230fff812cf949ffad180a5cc4e31ce4dcc7a8"
+    },
+    {
+      "slug": "searchables",
+      "version": "1.0.2",
+      "path": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar",
+      "size": 79531,
+      "sha1": "2777db0b967e80e0659053154f32f14a0e99a7a7",
+      "sha512": "1d57bd196a1122953a4f80d18af660be7ad791b9264e46666b273172c448df4de9acf2630fae7d196a4da8168c829fad18756c86b2cd3dd1068a0b453d8ec222",
+      "neededBy": "controlling"
     },
     {
       "slug": "simply-tooltips",
@@ -146,6 +199,15 @@
       "sha512": "f19c53ecac52866f65e1791f7b46ecc68fff6b1912ac47b42bf64097012262691c7184ea4a95db5e7bfcfda6c9532138dfe29e29af4ab108a407807a8db28074"
     },
     {
+      "slug": "archers",
+      "version": "3.1.3+1.21.1-fabric",
+      "path": "mods/archers-fabric-3.1.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/QgooUXAJ/versions/PADcptb0/archers-fabric-3.1.3%2B1.21.1.jar",
+      "size": 922649,
+      "sha1": "1f70fddb9cd442094a92bf76ca3ffb383772e20a",
+      "sha512": "f0c117c9b2e1518467288ad9bb8cfbc461af9cffe7cdfbe95f19cc0e20b94fb24139355eb5342408d68a6ad3a3e15bfdd1dc02259b6bece3ead6c0440f3f63ab"
+    },
+    {
       "slug": "architectury-api",
       "version": "13.0.12+fabric",
       "path": "mods/architectury-13.0.12-fabric.jar",
@@ -156,6 +218,26 @@
       "neededBy": "simply-swords"
     },
     {
+      "slug": "armor-model-api",
+      "version": "1.1.0+1.21.1-fabric",
+      "path": "mods/armor_model_api-fabric-1.1.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/onz2NN2n/versions/eqjiejBH/armor_model_api-fabric-1.1.0%2B1.21.1.jar",
+      "size": 92823,
+      "sha1": "a16daaa6a159ce4659bbbc63ebe730891f44b42e",
+      "sha512": "a48eb22e1334a8a09fbf1a8e010c0dcc626e61dd0eeddd81565ba64b63a4a112006890603a5ee2053fab2f3e4b6fa095c455a7789861322e99fb8c1678006d5f",
+      "neededBy": "rogues-and-warriors"
+    },
+    {
+      "slug": "balm",
+      "version": "21.0.68+fabric-1.21.1",
+      "path": "mods/balm-fabric-1.21.1-21.0.68.jar",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar",
+      "size": 808195,
+      "sha1": "a30164cf0428448970a5c8e816a9a078e49fddd9",
+      "sha512": "4be80c0bffabfc1299191b094d9d1455e2edefc040e2d5c107d5d80495bc3f3890304de1ee1fc97d74288e38b1fed24a0c6685ae5b01d46d7fbbedd00dce7e59",
+      "neededBy": "waystones"
+    },
+    {
       "slug": "better-combat",
       "version": "2.4.0+1.21.1-fabric",
       "path": "mods/bettercombat-fabric-2.4.0+1.21.1.jar",
@@ -163,6 +245,16 @@
       "size": 930023,
       "sha1": "38d1d1f22e9255092baf85abf93a3b9746fa6ed1",
       "sha512": "b6cad9d368a4b0647e0b9949106660f33446c3af41d3343b410d82e6288ec50d174f0773c6ac454638ebcb131fbb33ec4372d76a493435a70cb74a3b978bb311"
+    },
+    {
+      "slug": "bundle-api",
+      "version": "1.1.0-fabric",
+      "path": "mods/bundle-api-fabric-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/n8QN6Z1a/versions/b87XqtPa/bundle-api-fabric-1.1.0.jar",
+      "size": 63338,
+      "sha1": "192bd50cb5277e492006e8a6673b10d98096dcd0",
+      "sha512": "2ce5825b7122e42195ee4b1f984631d7354bb1ce3733ccdaebf332322ddf8c9babff328ca5c7c5da11026c35f1fe4a1414e62b6006e0796128b7f74c2696bad4",
+      "neededBy": "runes"
     },
     {
       "slug": "cardinal-components-api",
@@ -175,6 +267,15 @@
       "neededBy": "travelersbackpack"
     },
     {
+      "slug": "keyvision",
+      "version": "0.5.0",
+      "path": "mods/castmod-fabric-1.21.1-0.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/OirRngPn/versions/tcLA8e5R/castmod-fabric-1.21.1-0.5.0.jar",
+      "size": 32757,
+      "sha1": "ad975ca3f28ee0c5243be5edf5d0d6fc746e457e",
+      "sha512": "acf9b7664a14ca5683bc843389aeea29b63b31ac0bec48cb5f3277fefb24b9ad954ee887b0874006709880b5df8bded401aec3fce7b25f4667457889618fde55"
+    },
+    {
       "slug": "cloth-config",
       "version": "15.0.166+fabric",
       "path": "mods/cloth-config-15.0.166-fabric.jar",
@@ -182,7 +283,7 @@
       "size": 1157952,
       "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
       "sha512": "f6f45ffb35a534d86cffd04131109c5011843ce910a17599485a9658e0697528e2735e8f2253fd7fc3ec8f46d7e0404275ff1bac2327644ed7219961aeaf9551",
-      "neededBy": "travelersbackpack"
+      "neededBy": "lootr"
     },
     {
       "slug": "combat-roll",
@@ -192,6 +293,26 @@
       "size": 192085,
       "sha1": "29ab57ff85914dd8dc20a350620c00dc5af9efec",
       "sha512": "a39ce64716cd33ebe0ef7defd1765b8e512be8fbab10cff039d1abf9f264001fe790fd97a7c944e8ad31b26473db31b3946eec510e5dd6f8ec9c89c29db025a8"
+    },
+    {
+      "slug": "cristel-lib",
+      "version": "fabric-1.21.1-3.1.7",
+      "path": "mods/cristellib-fabric-1.21.1-3.1.7.jar",
+      "url": "https://cdn.modrinth.com/data/cl223EMc/versions/K1dyr5gj/cristellib-fabric-1.21.1-3.1.7.jar",
+      "size": 584853,
+      "sha1": "4f966c3efd6ecfe679aac64ba7c6f4d4a648ad5b",
+      "sha512": "7a71a8f409d14268461bebb8d7c45a1e15e82f379d92c6f6938eb20cc480cc6bbb763affc1ac582c3733eac2c403788f1cf43edcb4abe345054b0acc5c4c045d",
+      "neededBy": "towns-and-towers"
+    },
+    {
+      "slug": "critical-strike",
+      "version": "1.0.4+1.21.1-fabric",
+      "path": "mods/critical_strike-fabric-1.0.4+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/ilvNBzFn/versions/8Ci3W6fL/critical_strike-fabric-1.0.4%2B1.21.1.jar",
+      "size": 157796,
+      "sha1": "dc6aa4eed5d9478b3e33fb0d6ff8a6fcb4a6e997",
+      "sha512": "4fd5ccb380cba23b48fa4985b28178d6941a3670b6328a981ebbccb568a3286ca4bcb5fd245b5114857ca084d0532adfdfa4e23fae134ccaa59c0fcbe7ebab84",
+      "neededBy": "skill-tree"
     },
     {
       "slug": "dungeons-and-taverns",
@@ -269,13 +390,31 @@
       "neededBy": "bosses-of-mass-destruction"
     },
     {
-      "slug": "universal-graves",
-      "version": "3.4.4+1.21",
-      "path": "mods/graves-3.4.4+1.21.jar",
-      "url": "https://cdn.modrinth.com/data/yn9u3ypm/versions/Fg64B87Y/graves-3.4.4%2B1.21.jar",
-      "size": 1709158,
-      "sha1": "e289663f13de87ed871fccb8837c5d69cc3bb2e6",
-      "sha512": "a247df6557c4020ea5499a1be54d1b2a90b33fffcb94866bf682b40a6524708360ec4e1e912aa10754722761ccabcf3674bea1f82f5438f225eada983e59989a"
+      "slug": "pneumono_gravestones",
+      "version": "1.4.3+1.21+A",
+      "path": "mods/gravestones-1.4.3+1.21+A.jar",
+      "url": "https://cdn.modrinth.com/data/Heh3BbSv/versions/LnjfAcxK/gravestones-1.4.3%2B1.21%2BA.jar",
+      "size": 303032,
+      "sha1": "f8b3c236e77d494fba8dcaf431cd1acc3a82edc9",
+      "sha512": "6eb48e2b11236e649f95116d0cd9c1291c9b5e423c3fc85b33809fb113fcda054dd14b6c80295309edf38a3e7bbb9f91bd33d0117998167c56fb09e3d580678e"
+    },
+    {
+      "slug": "odyssey-quests",
+      "version": "2.0.3",
+      "path": "mods/heracles-fabric-1.21.1-2.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/lo90fZoB/versions/tyyVTUG3/heracles-fabric-1.21.1-2.0.3.jar",
+      "size": 2291801,
+      "sha1": "bae8cb5255826fee324081691b46ffa57da9eb1a",
+      "sha512": "0d5249dd8d7d680462b837deafe8fdf67abd63d5791db9cb0084a2866576c9bb4b3599517d996c7420acdc1e5b17bd99afb86b0415ccd741b4c60b509b6c4ed1"
+    },
+    {
+      "slug": "lambdynamiclights",
+      "version": "4.8.12+1.21.1",
+      "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "size": 2023379,
+      "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+      "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948"
     },
     {
       "slug": "lithium",
@@ -297,6 +436,15 @@
       "neededBy": "tectonic"
     },
     {
+      "slug": "lootr",
+      "version": "1.21.1-1.11.38.128",
+      "path": "mods/lootr-fabric-1.21.1-1.11.38.128.jar",
+      "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/YEKG3CzF/lootr-fabric-1.21.1-1.11.38.128.jar",
+      "size": 1211975,
+      "sha1": "814eb3e9b44d79384076e46d6d198997df2557f1",
+      "sha512": "84dbbf33e2a188dae89e5beb7142bb61af967e9698b354313fd218e27bbb787b01cae4ed81201603768184640b76fcb919f4e411529915cac822d1158372b923"
+    },
+    {
       "slug": "modernfix",
       "version": "5.25.1+mc1.21.1",
       "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
@@ -313,6 +461,15 @@
       "size": 975846,
       "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
       "sha512": "92e8e96267ff18d320903090f2ad9b32408a218919f5a0d578e232ad774c89d49a34a8271806652be7d6283f24e98432bc4af7f95855e78b843f9100d68696c7"
+    },
+    {
+      "slug": "paladins-and-priests",
+      "version": "3.1.3+1.21.1-fabric",
+      "path": "mods/paladins-fabric-3.1.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/FxXkHaLe/versions/oxt4RIOL/paladins-fabric-3.1.3%2B1.21.1.jar",
+      "size": 3141537,
+      "sha1": "98893b3b9cd69cc933dd372ed88e615af751996e",
+      "sha512": "a7940421a7acf674e1179ff0d298708a369579f46435ee1d2cf032bc11f0f60897a62c0d3c3a602b914123df6fb3f494566aab79252ea9dc6ade99837f604b69"
     },
     {
       "slug": "placeholder-api",
@@ -335,14 +492,71 @@
       "neededBy": "combat-roll"
     },
     {
-      "slug": "polymer",
-      "version": "0.9.19+1.21.1",
-      "path": "mods/polymer-bundled-0.9.19+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/xGdtZczs/versions/xqZ9fctS/polymer-bundled-0.9.19%2B1.21.1.jar",
-      "size": 1705944,
-      "sha1": "15a58f43a672ed486bee4f7983ae8ff566a6b5e7",
-      "sha512": "6a804059be62ed312f6f3c8ef31fbda5889d2a0d088891966bf5a9ae18756198617b7fede322f596b1c98c0068638e28d9b6099037e00eca32a864f3441354cf",
-      "neededBy": "universal-graves"
+      "slug": "pneumono_core",
+      "version": "1.3.1+1.21+A",
+      "path": "mods/pneumonocore-1.3.1+1.21+A.jar",
+      "url": "https://cdn.modrinth.com/data/ZLKQjA7t/versions/2Wljsd7H/pneumonocore-1.3.1%2B1.21%2BA.jar",
+      "size": 165279,
+      "sha1": "90bacd36b8cd5eaccbece3a7e4a85e198aa8822b",
+      "sha512": "4451c2bbbd508374205d8cafdd23d9e717a0898b368a00c4c976ae4cf27f7f82233fc6880e955839432836aac2f2d429400b654ebba988cb37cbad6a7a4b18ed",
+      "neededBy": "pneumono_gravestones"
+    },
+    {
+      "slug": "skills",
+      "version": "0.19.2",
+      "path": "mods/puffish_skills-0.19.2-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/ppOVyisF/puffish_skills-0.19.2-1.21-fabric.jar",
+      "size": 643801,
+      "sha1": "074ebb4b6fcbf05b8fbade6ec56d6fafb8bda7ca",
+      "sha512": "002ffac59b74b7d38f22e016b7c467903be46d651c8867271a1cea5ca2a03252be448d88d94333b2a775acea983ca3cf21326b7c880523cc8ae9e16c05b575d2"
+    },
+    {
+      "slug": "ranged-weapon-api",
+      "version": "3.0.0+1.21.1-fabric",
+      "path": "mods/ranged_weapon_api-fabric-3.0.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/D23XVjUe/ranged_weapon_api-fabric-3.0.0%2B1.21.1.jar",
+      "size": 159428,
+      "sha1": "bd1876929fdee030922da31c23134d56f4a679d1",
+      "sha512": "c48ad6db449d73e761c2cde06bdec7a7e52c571d51f4da1067b3039530f06b61ae37ca6eabd91eafda97c40b393c40622f92012e95edbbac5a871dcb2966258e",
+      "neededBy": "skill-tree"
+    },
+    {
+      "slug": "resourceful-lib",
+      "version": "3.0.12",
+      "path": "mods/resourcefullib-fabric-1.21-3.0.12.jar",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/Hf91FuVF/resourcefullib-fabric-1.21-3.0.12.jar",
+      "size": 485586,
+      "sha1": "cb67e1302b5116953f45556cc61dbcf40d986ecd",
+      "sha512": "df8a9586eaa0e2f8e1e6a5651ba79ff6c95327b0ab89cdab4708cc6ed51c3da6829d00e8f176e7e7b7b37d4af8c5bd9e3df047f3a8a04fd1af925d80c774185b",
+      "neededBy": "odyssey-quests"
+    },
+    {
+      "slug": "roadweaver",
+      "version": "2.3.2-1.21.1",
+      "path": "mods/roadweaver-fabric-2.3.2-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/6jk8Pote/versions/zeuoLu1S/roadweaver-fabric-2.3.2-1.21.1.jar",
+      "size": 5193357,
+      "sha1": "b7b28d5dc8baf9f31d0b38ae1df77984afe5af1f",
+      "sha512": "f5566f684fe736d18675692f0009d430c5fcac4591dd171de4981a346488d5dc57a2a9f69d7abec69c3b164ddacf4be19bd466a915e852a585ed7e50c52a3152"
+    },
+    {
+      "slug": "rogues-and-warriors",
+      "version": "3.1.3+1.21.1-fabric",
+      "path": "mods/rogues-fabric-3.1.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/3MKqoGuP/versions/u72fV2Ep/rogues-fabric-3.1.3%2B1.21.1.jar",
+      "size": 1775816,
+      "sha1": "ea639cd43d67396cca452ba9b624257febfe7954",
+      "sha512": "1eeaed7dd4131f61d4a80526301618dfcadbb85e3cce6e1182a2523a64b9a5f3169be6874e318ca200fdcb7b59a264c9f08bebd480b2f3f650939d0b0bfd33ce"
+    },
+    {
+      "slug": "runes",
+      "version": "1.3.2+1.21.1-fabric",
+      "path": "mods/runes-fabric-1.3.2+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/MUfjgRc2/runes-fabric-1.3.2%2B1.21.1.jar",
+      "size": 326613,
+      "sha1": "71435c2d9144ac06fc58133bb6d243316c017b98",
+      "sha512": "44e036f6766463c28ac114e28cf38df1e72b0b2ecbd62db90bd8fa3b493a0ee8272eefef79ad9ffeea69c2d81106d8e77255950ccfb19118d487ca6a49f43e4d",
+      "neededBy": "paladins-and-priests"
     },
     {
       "slug": "simply-swords",
@@ -354,6 +568,15 @@
       "sha512": "96159716b66e3f0f4bd38fd4f1796a66daff95d44ccb68ddaf0aaa7178a8ee445866c7355779b84b706a6eab1989b2a453374280c4b1f762759ca8fc8f2ff445"
     },
     {
+      "slug": "skill-tree",
+      "version": "1.7.0+1.21.1-fabric",
+      "path": "mods/skill_tree-fabric-1.7.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/PjDhruSC/versions/6uyFi0az/skill_tree-fabric-1.7.0%2B1.21.1.jar",
+      "size": 2991445,
+      "sha1": "8cede1b7f74ad9392ef7523bbd0d50a8134020c5",
+      "sha512": "5bfbad46c35d7c208a66f28b4ba9bc722c5753f006b12dd76fc9899662a3ea685b16f87771c3d6bfff34cedc07533f585df60f14451957159b6fe9f1e55f768b"
+    },
+    {
       "slug": "sodium",
       "version": "mc1.21.1-0.8.15-fabric",
       "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
@@ -361,6 +584,45 @@
       "size": 1578370,
       "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
       "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0"
+    },
+    {
+      "slug": "spell-engine",
+      "version": "1.10.9+1.21.1-fabric",
+      "path": "mods/spell_engine-fabric-1.10.9+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/XvoWJaA2/versions/PITgFMUu/spell_engine-fabric-1.10.9%2B1.21.1.jar",
+      "size": 4707862,
+      "sha1": "b785721e86f49ed1baa6e029deedf26ca09adb8e",
+      "sha512": "f1b48dd3cb2b68fcb528a4d77e68bc9606574ee7257032b74de05597603d6132620914b4c521fdeec5a46a84246933b3f3b92b44d4a711dffd59a27410ea2b00",
+      "neededBy": "skill-tree"
+    },
+    {
+      "slug": "spell-power",
+      "version": "1.6.0+1.21.1-fabric",
+      "path": "mods/spell_power-fabric-1.6.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/8ooWzSQP/versions/IyVyrKj8/spell_power-fabric-1.6.0%2B1.21.1.jar",
+      "size": 226992,
+      "sha1": "8d8b356d56aa63b29701ab256e113bb720f9cea1",
+      "sha512": "ec8578cd965bd9027d81b16944936307c4751e620747e1724f1e9745882196a9641e181d928dd9ae904b89326317581e7286d282ad0614ae3459f2c7e772850c",
+      "neededBy": "spell-engine"
+    },
+    {
+      "slug": "structure-pool-api",
+      "version": "1.2.1+1.21.1-fabric",
+      "path": "mods/structure_pool_api-fabric-1.2.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/LrYZi08Q/versions/Y6aBoKEl/structure_pool_api-fabric-1.2.1%2B1.21.1.jar",
+      "size": 140933,
+      "sha1": "ca2fb52f5fd2c9b688860366eabdb8ec14297ad5",
+      "sha512": "5db479ad64411a36ab8a4be746625cbd67189a9fb56a5853a9715159afe6cd1f8db5216018330f395211b491ae3cba1da80aa1a66f5904aa17bf18518f71fd3e",
+      "neededBy": "rogues-and-warriors"
+    },
+    {
+      "slug": "towns-and-towers",
+      "version": "1.13.11",
+      "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
+      "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
+      "size": 3553006,
+      "sha1": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303",
+      "sha512": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62"
     },
     {
       "slug": "tectonic",
@@ -379,6 +641,34 @@
       "size": 1590588,
       "sha1": "900079fd2c7fd9537315c099d5c5a8283055a992",
       "sha512": "22199c8d4e88a88187568586b058152f2364dd9f71df4f684f91189796f5c062c04ea45f5859759f7b8c6d5a29454e5148b27b40bbc88200a3f29086cd2c2c42"
+    },
+    {
+      "slug": "trinkets",
+      "version": "3.10.0",
+      "path": "mods/trinkets-3.10.0.jar",
+      "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar",
+      "size": 272944,
+      "sha1": "f54756f938c7c273713b9f97d4a987eec551e892",
+      "sha512": "3ea846c945a0559696501ff65b373c8ee8fd9b394604e9910b4ed710c3e07cadc674a615a2c3b385951a42253a418201975df951b3100053ed39afadc70221c9",
+      "neededBy": "spell-engine"
+    },
+    {
+      "slug": "waystones",
+      "version": "21.1.48+fabric-1.21.1",
+      "path": "mods/waystones-fabric-1.21.1-21.1.48.jar",
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar",
+      "size": 1284831,
+      "sha1": "4ea6689788d6db2a543fe69a3d68781af2af4e8c",
+      "sha512": "461d691cb2569f0b32d340528b177e47438d66bfcaf8b5289b61ddcd429b9b9b0c8dbe40225cbda5321f90ae8719d92bee5c38c794377936540ae5820fb56716"
+    },
+    {
+      "slug": "wizards",
+      "version": "3.1.3+1.21.1-fabric",
+      "path": "mods/wizards-fabric-3.1.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/NkGaQMDA/versions/YXyLQF2i/wizards-fabric-3.1.3%2B1.21.1.jar",
+      "size": 4542815,
+      "sha1": "6336f1cd6af77440b1686aa3e569975d2a692977",
+      "sha512": "ce62927683444e85303298177be0e2d50cb8a73805658fa668de13bac858af77d4ed4171ea8f458c1b5e9605f6818e2099a846aaa63dcee7516d12a48f8cc7d1"
     },
     {
       "slug": "xaeros-minimap",

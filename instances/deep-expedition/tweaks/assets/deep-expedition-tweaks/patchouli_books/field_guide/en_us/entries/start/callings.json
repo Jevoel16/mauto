@@ -1,0 +1,16 @@
+{
+  "name": "Callings and Skills",
+  "icon": "minecraft:writable_book",
+  "category": "deep-expedition-tweaks:start",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your calling is your weapon and your spell book. Put the book in its slot in your inventory and hold the weapon to cast.$(br2)Wizards, paladins and priests use runes, like a bow uses arrows."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fighting gives skill points. Spend them in the skill tree to make your spells and weapons better.$(br2)Village gazebos have a Spell Binding Table, where you learn more spells."
+    }
+  ]
+}

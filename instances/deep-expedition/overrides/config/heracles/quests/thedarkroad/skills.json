@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:experience_bottle"
+      }
+    },
+    "title": "Learn Your Calling",
+    "subtitle": "Spend your first skill point",
+    "description": [
+      "Fighting gives you skill points. Press K to open the skill tree and spend them.",
+      "Skills change the spells and weapons of your calling, so start with the branch that matches it."
+    ],
+    "groups": {
+      "The Dark Road": {
+        "position": [240, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["first_dungeon"],
+  "tasks": {
+    "spent": {
+      "type": "heracles:check",
+      "title": "I spent a skill point"
+    }
+  },
+  "rewards": {
+    "bottles": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:experience_bottle",
+        "count": 16
+      }
+    }
+  }
+}

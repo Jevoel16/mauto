@@ -1,0 +1,12 @@
+{
+  "name": "Waystones",
+  "icon": "waystones:waystone",
+  "category": "deep-expedition-tweaks:travel",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Touch a waystone to remember it. From then on you can go there from any other waystone.$(br2)A warp scroll takes you to one from anywhere. Keep one for the trip home after a boss."
+    }
+  ]
+}

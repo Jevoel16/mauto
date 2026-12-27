@@ -6,6 +6,32 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "heracles:quest_book"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "deep-expedition-tweaks:field_guide"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
           "name": "travelersbackpack:standard"
         }
       ]
@@ -15,7 +41,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "explorerscompass:explorerscompass"
+          "name": "minecraft:lantern"
         }
       ]
     },
@@ -24,7 +50,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:stone_sword"
+          "name": "minecraft:stone_pickaxe"
         }
       ]
     },
@@ -53,41 +79,6 @@
             {
               "function": "minecraft:set_count",
               "count": 32
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:written_book",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:written_book_content": {
-                  "title": "Expedition Guidebook",
-                  "author": "Sprucetrap",
-                  "pages": [
-                    "[\"\",{\"text\":\"Deep Expedition\\n\\n\",\"bold\":true},\"Clear dungeons, get stronger and beat four bosses.\\n\\nPress \",{\"keybind\":\"key.advancements\",\"color\":\"dark_blue\"},\" to see your goals. Each one gives a reward.\"]",
-                    "[\"\",{\"text\":\"Your first day\\n\\n\",\"bold\":true},\"1. Hold the backpack, right-click and press Equip.\\n\\n2. Make a pickaxe, a shield and a bed.\\n\\n3. Find a Small Dungeon with the compass.\"]",
-                    "[\"\",{\"text\":\"The compass\\n\\n\",\"bold\":true},\"Right-click it and pick a place. Sneak and right-click to reset it.\\n\\nIt only finds places in the dimension you are in.\"]",
-                    "[\"\",{\"text\":\"Keys\\n\\n\",\"bold\":true},{\"keybind\":\"key.travelersbackpack.inventory\",\"color\":\"dark_blue\"},\": backpack\\n\",{\"keybind\":\"keybinds.combat_roll.roll\",\"color\":\"dark_blue\"},\": roll\\n\",{\"keybind\":\"gui.xaero_open_map\",\"color\":\"dark_blue\"},\": world map\\n\",{\"keybind\":\"gui.xaero_new_waypoint\",\"color\":\"dark_blue\"},\": new waypoint\\n\",{\"keybind\":\"key.advancements\",\"color\":\"dark_blue\"},\": goals\\n\\nHold attack to keep swinging.\"]",
-                    "[\"\",{\"text\":\"Good to know\\n\\n\",\"bold\":true},\"Smelt rotten flesh to get leather.\\n\\nIf you die, your items wait in a grave. Sneak and right-click it with an empty hand.\"]",
-                    "[\"\",{\"text\":\"Soul stars\\n\\n\",\"bold\":true},\"You need four for the Night Lich.\\n\\nEnter a crypt, a great dungeon and an airship to get three. Every 50th undead you kill drops one.\"]",
-                    "[\"\",{\"text\":\"Night Lich\\n\\n\",\"bold\":true},\"Find the Lich Tower in snowy land. Use a soul star on each of the four altars.\\n\\nBring a bow and keep moving.\"]",
-                    "[\"\",{\"text\":\"Void Blossom\\n\\n\",\"bold\":true},\"It wakes when you are 40 blocks away, deep underground.\\n\\nBreak the flowers around it. They heal it. Bring an axe.\"]",
-                    "[\"\",{\"text\":\"Nether Gauntlet\\n\\n\",\"bold\":true},\"Find the Gauntlet Arena in the Nether. Mine the outer carved blackstone with a diamond pickaxe.\\n\\nIt waits until you hit it.\"]",
-                    "[\"\",{\"text\":\"Obsidilith\\n\\n\",\"bold\":true},\"Beat the Ender Dragon, then find the arena in the outer End. Use an eye of ender on the altar.\\n\\nMine the runes to break its shield.\"]",
-                    "[\"\",{\"text\":\"Boss powers\\n\\n\",\"bold\":true},\"Each boss you beat gives you 2 more hearts. Three also give a bonus.\\n\\nYou keep them when you die. See your goals for each one.\"]",
-                    "[\"\",{\"text\":\"Last advice\\n\\n\",\"bold\":true},\"Bosses heal if you leave. Bring food and golden apples, and finish the fight.\\n\\nThe full player guide is in the mauto repo on GitHub.\"]"
-                  ],
-                  "resolved": true
-                }
-              }
             }
           ]
         }

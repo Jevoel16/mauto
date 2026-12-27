@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bone"
+      }
+    },
+    "title": "Rest Disturbed",
+    "subtitle": "Optional: enter a crypt",
+    "description": [
+      "Some Lamplighters were buried with their soul stars. A crypt visit saves you a lot of hunting."
+    ],
+    "groups": {
+      "The Night Flame": {
+        "position": [0, 60]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["gauntlet"],
+  "tasks": {
+    "inside": {
+      "type": "heracles:structure",
+      "title": "Enter a crypt",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bone"
+        }
+      },
+      "structures": "#deep_expedition:crypts"
+    }
+  },
+  "rewards": {
+    "stars": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bosses_of_mass_destruction:soul_star",
+        "count": 2
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 100
+    }
+  }
+}

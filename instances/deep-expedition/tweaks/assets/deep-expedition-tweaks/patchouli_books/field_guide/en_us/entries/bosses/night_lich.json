@@ -1,0 +1,18 @@
+{
+  "name": "Night Lich",
+  "icon": "bosses_of_mass_destruction:ancient_anima",
+  "category": "deep-expedition-tweaks:bosses",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "bosses_of_mass_destruction:lich",
+      "scale": 0.7,
+      "text": "240 health. It teleports."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Use one soul star on each altar.$(li)Fight from range.$(li)Defeat its undead first.$(li)Keep moving. Hiding makes it teleport."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:campfire"
+      }
+    },
+    "title": "A Warm Room",
+    "subtitle": "Optional: find a tavern",
+    "description": [
+      "Taverns stand beside the roads. The keepers remember the Lamplighters.",
+      "Trade with the cartographer for maps to other places."
+    ],
+    "groups": {
+      "The Dark Road": {
+        "position": [180, 60]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["road"],
+  "tasks": {
+    "tavern": {
+      "type": "heracles:structure",
+      "title": "Enter a tavern",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:barrel"
+        }
+      },
+      "structures": "#nova_structures:taverns"
+    }
+  },
+  "rewards": {
+    "emeralds": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 12
+      }
+    },
+    "carrots": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_carrot",
+        "count": 8
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 50
+    }
+  }
+}

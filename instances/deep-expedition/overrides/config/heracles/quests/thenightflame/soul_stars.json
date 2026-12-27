@@ -1,0 +1,63 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bosses_of_mass_destruction:soul_star"
+      }
+    },
+    "title": "Four Cold Stars",
+    "subtitle": "Gather four soul stars",
+    "description": [
+      "The Night Lich sleeps until someone lights its four altars. Each altar takes one soul star.",
+      "- Every 20th undead you defeat drops one.",
+      "- A crypt gives two, and so does an airship.",
+      "The reward is a map to the nearest tower. **Claim it in the Overworld.**"
+    ],
+    "groups": {
+      "The Night Flame": {
+        "position": [60, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["gauntlet"],
+  "tasks": {
+    "stars": {
+      "type": "heracles:item",
+      "item": "bosses_of_mass_destruction:soul_star",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "map": {
+      "type": "heracles:loottable",
+      "title": "Map to the Lich Tower",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:filled_map"
+        }
+      },
+      "loot_table": "deep_expedition:map/lich_tower"
+    },
+    "arrows": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:arrow",
+        "count": 64
+      }
+    },
+    "apples": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_apple",
+        "count": 4
+      }
+    }
+  }
+}

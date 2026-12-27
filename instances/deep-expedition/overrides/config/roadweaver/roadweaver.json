@@ -1,0 +1,12 @@
+{
+  "structurePrediction": {
+    "predictRadiusChunks": 256,
+    "structureWhitelist": ["#deep_expedition:road_stops"]
+  },
+  "planning": {
+    "initialPlanRadiusChunks": 96
+  },
+  "roadAppearance": {
+    "lampInterval": 20
+  }
+}

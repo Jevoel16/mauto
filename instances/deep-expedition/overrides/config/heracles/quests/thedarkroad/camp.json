@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "travelersbackpack:standard"
+      }
+    },
+    "title": "Sleep Anywhere",
+    "subtitle": "Your backpack has a sleeping bag",
+    "description": [
+      "You do not need to make a bed. Your backpack has a sleeping bag.",
+      "- Hold the backpack, right-click and press Equip.",
+      "- Open it with B. Use the sleeping bag button to set up camp.",
+      "- A lantern in your hand lights the way as you walk."
+    ],
+    "groups": {
+      "The Dark Road": {
+        "position": [60, 60]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["wake"],
+  "tasks": {
+    "worn": {
+      "type": "heracles:check",
+      "title": "My backpack is on"
+    }
+  },
+  "rewards": {
+    "lantern": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lantern",
+        "count": 4
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    }
+  }
+}

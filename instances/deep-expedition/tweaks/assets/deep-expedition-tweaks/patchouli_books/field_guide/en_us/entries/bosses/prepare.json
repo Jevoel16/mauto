@@ -1,0 +1,16 @@
+{
+  "name": "Before a Boss",
+  "icon": "minecraft:golden_apple",
+  "category": "deep-expedition-tweaks:bosses",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Bosses heal if you leave.$(li)Bring golden apples and food.$(li)Camp close by, except in the Nether and the End.$(li)Spend your skill points first.$(li)Everyone within 100 blocks gets the win."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Take them in this order: Void Blossom, Nether Gauntlet, Night Lich, Obsidilith.$(br2)Each flame gives you 2 more hearts, so the next fight is easier."
+    }
+  ]
+}

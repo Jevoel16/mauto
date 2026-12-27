@@ -1,0 +1,35 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rogues:stone_double_axe"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "spell_engine:spell_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "spell_engine:spell_container": {
+                  "pool": "rogues:spell_book/warrior",
+                  "spell_ids": ["rogues:throw"]
+                },
+                "spell_engine:item_model": "rogues:item/spell_book/warrior",
+                "minecraft:item_name": "{\"translate\":\"item.rogues.spell_book/warrior\"}"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

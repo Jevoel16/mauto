@@ -1,0 +1,41 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rogues:flint_dagger",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "spell_engine:spell_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "spell_engine:spell_container": {
+                  "pool": "rogues:spell_book/rogue",
+                  "spell_ids": ["rogues:slice_and_dice"]
+                },
+                "spell_engine:item_model": "rogues:item/spell_book/rogue",
+                "minecraft:item_name": "{\"translate\":\"item.rogues.spell_book/rogue\"}"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

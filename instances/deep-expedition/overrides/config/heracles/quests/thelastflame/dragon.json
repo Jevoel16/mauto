@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dragon_head"
+      }
+    },
+    "title": "Clear Skies",
+    "subtitle": "Defeat the Ender Dragon",
+    "description": [
+      "The Last Flame is in the End. Throw eyes of ender to find the stronghold, then open its portal.",
+      "Destroy the crystals on the pillars first. They heal the dragon."
+    ],
+    "groups": {
+      "The Last Flame": {
+        "position": [0, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["night_lich"],
+  "tasks": {
+    "kill": {
+      "type": "heracles:advancement",
+      "title": "Defeat the Ender Dragon",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:dragon_head"
+        }
+      },
+      "advancements": ["deep_expedition:dragon"]
+    }
+  },
+  "rewards": {
+    "eyes": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_eye",
+        "count": 2
+      }
+    },
+    "pearls": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:ender_pearl",
+        "count": 8
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 300
+    }
+  }
+}

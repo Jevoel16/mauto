@@ -1,0 +1,50 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "spell_engine:spell_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "spell_engine:spell_container": {
+                  "pool": "archers:spell_book/archer",
+                  "spell_ids": ["archers:power_shot"]
+                },
+                "spell_engine:item_model": "archers:item/spell_book/archer",
+                "minecraft:item_name": "{\"translate\":\"item.archers.spell_book/archer\"}"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

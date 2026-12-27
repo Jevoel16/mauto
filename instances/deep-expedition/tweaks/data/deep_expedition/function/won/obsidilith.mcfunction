@@ -1,0 +1,3 @@
+# Everyone nearby gets the win, not only the player with the last hit.
+advancement grant @a[distance=..100] only deep_expedition:obsidilith
+title @s title {"text":"The Last Flame burns again","color":"gold"}

@@ -1,0 +1,8 @@
+{
+  "name": "Lamplighter's Field Guide",
+  "landing_text": "Notes left by the Lamplighters, for whoever comes next.$(br2)Your quest book says what to do. This book says how.",
+  "model": "patchouli:book_brown",
+  "use_resource_pack": true,
+  "show_progress": false,
+  "version": "2"
+}

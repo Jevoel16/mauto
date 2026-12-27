@@ -1,0 +1,18 @@
+{
+  "name": "Void Blossom",
+  "icon": "bosses_of_mass_destruction:void_lily",
+  "category": "deep-expedition-tweaks:bosses",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "bosses_of_mass_destruction:void_blossom",
+      "scale": 0.5,
+      "text": "220 health. It cannot move."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Dig down in steps.$(li)It wakes 40 blocks away.$(li)Break its flowers first.$(li)Step off marked ground.$(li)Cut brambles with an axe."
+    }
+  ]
+}

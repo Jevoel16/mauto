@@ -1,0 +1,12 @@
+{
+  "name": "Camp",
+  "icon": "travelersbackpack:standard",
+  "category": "deep-expedition-tweaks:start",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your backpack has a sleeping bag, so you never need a bed. Hold the backpack, right-click and press Equip, then open it to set up camp.$(br2)Smelt rotten flesh to get leather for backpack upgrades."
+    }
+  ]
+}

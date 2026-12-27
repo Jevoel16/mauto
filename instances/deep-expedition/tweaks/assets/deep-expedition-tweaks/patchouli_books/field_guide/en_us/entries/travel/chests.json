@@ -1,0 +1,12 @@
+{
+  "name": "Chests",
+  "icon": "lootr:lootr_chest",
+  "category": "deep-expedition-tweaks:travel",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Loot is separate for every player. You and your friends can all open the same chest and each get something."
+    }
+  ]
+}

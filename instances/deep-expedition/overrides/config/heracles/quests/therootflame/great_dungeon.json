@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:iron_sword"
+      }
+    },
+    "title": "Uninvited Guest",
+    "subtitle": "Enter a great dungeon",
+    "description": [
+      "Forts, towers and airships are held by whoever moved in after the lamps went out.",
+      "Go in full iron armor or better. They are large, so leave and come back if you need to."
+    ],
+    "groups": {
+      "The Root Flame": {
+        "position": [0, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["first_dungeon"],
+  "tasks": {
+    "inside": {
+      "type": "heracles:structure",
+      "title": "Enter a great dungeon",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:stone_bricks"
+        }
+      },
+      "structures": "#deep_expedition:great_dungeons"
+    }
+  },
+  "rewards": {
+    "carrots": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_carrot",
+        "count": 24
+      }
+    },
+    "diamonds": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:diamond",
+        "count": 3
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 150
+    }
+  }
+}

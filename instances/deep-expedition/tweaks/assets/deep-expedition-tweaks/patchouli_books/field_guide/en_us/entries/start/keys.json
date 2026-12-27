@@ -1,0 +1,16 @@
+{
+  "name": "Keys",
+  "icon": "minecraft:oak_button",
+  "category": "deep-expedition-tweaks:start",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)$(k:heracles.open_quests)$(): quests$(li)$(l)$(k:puffish_skills.open)$(): skill tree$(li)$(l)$(k:travelersbackpack.inventory)$(): backpack$(li)$(l)R$(): roll$(li)$(l)M$(): world map$(li)$(l)H$(): road map$(li)$(l)N$(): new waypoint$(li)$(l)J$(): waypoint list"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "To change a key, open Options, Controls, Key Binds. You can search there by name.$(br2)The visual keyboard shows every key and what uses it."
+    }
+  ]
+}

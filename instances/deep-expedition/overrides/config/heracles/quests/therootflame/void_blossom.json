@@ -1,0 +1,65 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bosses_of_mass_destruction:void_lily"
+      }
+    },
+    "title": "The Root Flame",
+    "subtitle": "Defeat the Void Blossom",
+    "description": [
+      "It never leaves its spot, so you choose when to step in.",
+      "- Dig down in steps. It wakes when you are 40 blocks away.",
+      "- Break the flowers around it first. They heal it.",
+      "- Move when the ground shows a warning. Spikes come next.",
+      "- Use the axe on the brambles.",
+      "---",
+      "**Flame power:** 2 more hearts, and safer falls."
+    ],
+    "groups": {
+      "The Root Flame": {
+        "position": [120, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["blossom_ready"],
+  "tasks": {
+    "kill": {
+      "type": "heracles:advancement",
+      "title": "Defeat the Void Blossom",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "bosses_of_mass_destruction:void_lily"
+        }
+      },
+      "advancements": ["deep_expedition:void_blossom"]
+    }
+  },
+  "rewards": {
+    "diamonds": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:diamond",
+        "count": 6
+      }
+    },
+    "scrolls": {
+      "type": "heracles:item",
+      "item": {
+        "id": "waystones:warp_scroll",
+        "count": 2
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 300
+    }
+  }
+}

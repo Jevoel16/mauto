@@ -1,0 +1,18 @@
+{
+  "name": "Obsidilith",
+  "icon": "bosses_of_mass_destruction:obsidian_heart",
+  "category": "deep-expedition-tweaks:bosses",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "bosses_of_mass_destruction:obsidilith",
+      "scale": 0.5,
+      "text": "300 health, with heavy armor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Use an eye of ender on the altar.$(li)Mine the rune on each pillar.$(li)It takes no damage until they are gone.$(li)Efficiency helps a lot."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:obsidian"
+      }
+    },
+    "title": "Below the Below",
+    "subtitle": "Enter the Nether",
+    "description": [
+      "The Forge Flame was carried down into the Nether, where nobody would look for a lamp.",
+      "Wear one piece of gold armor so piglins leave you alone. Beds and sleeping bags are not safe here."
+    ],
+    "groups": {
+      "The Forge Flame": {
+        "position": [0, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["void_blossom"],
+  "tasks": {
+    "enter": {
+      "type": "heracles:advancement",
+      "title": "Enter the Nether",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:netherrack"
+        }
+      },
+      "advancements": ["minecraft:story/enter_the_nether"]
+    }
+  },
+  "rewards": {
+    "compass": {
+      "type": "heracles:item",
+      "item": {
+        "id": "explorerscompass:explorerscompass",
+        "count": 1
+      }
+    },
+    "helmet": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:golden_helmet",
+        "count": 1
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 100
+    }
+  }
+}

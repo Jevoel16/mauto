@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bosses_of_mass_destruction:obsidian_heart"
+      }
+    },
+    "title": "The Last Flame",
+    "subtitle": "Defeat the Obsidilith",
+    "description": [
+      "Go through the small gateway, then search the compass for Obsidilith Arena. Bring a pickaxe.",
+      "- Use an eye of ender on the altar and step back.",
+      "- It cannot be hurt while its pillars stand. Mine the rune on top of each one.",
+      "---",
+      "**Flame power:** 2 more hearts, and stronger attacks."
+    ],
+    "groups": {
+      "The Last Flame": {
+        "position": [60, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["dragon"],
+  "tasks": {
+    "kill": {
+      "type": "heracles:advancement",
+      "title": "Defeat the Obsidilith",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "bosses_of_mass_destruction:obsidian_heart"
+        }
+      },
+      "advancements": ["deep_expedition:obsidilith"]
+    }
+  },
+  "rewards": {
+    "ingots": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:netherite_ingot",
+        "count": 2
+      }
+    },
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 300
+    }
+  }
+}

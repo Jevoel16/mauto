@@ -1,42 +1,106 @@
 # Deep Expedition
 
-**The game in one line:** cross a wild new world, clear its dungeons and beat four bosses.
+**The game in one line:** you are the last lamplighter. Follow the old roads and win back the four flames that kept them lit.
 
-**First ten minutes:** you start with a guidebook, a backpack, a compass that finds structures, a stone sword, food and torches. Pick a dungeon on the compass, walk there and go in.
+## Identity
 
-**Main loop:** find a dungeon, clear it, take its loot, upgrade, go to a harder one.
+The Lamplighters kept four flames that lit every road. Four bosses took them, and the roads went dark. You choose a calling, travel from lamp to lamp and win each flame back.
 
-**Goal:** defeat the Night Lich, Void Blossom, Nether Gauntlet and Obsidilith. Press L to see the goals in the Deep Expedition tab.
+A mod or a change belongs in the pack when it helps the player do one of these. Otherwise it stays out.
+
+1. Follow a road.
+2. Bring light into the dark.
+3. Get strong enough to win back a flame.
+
+**First ten minutes:** you start with a quest book, a field guide, a backpack with a sleeping bag, a lantern, food and torches. Read the first quest, pick one of six callings, then follow a road to a village.
+
+**Main loop:** take a quest, follow the road, clear the place, spend skill points, win a flame.
+
+**Goal:** Void Blossom, Nether Gauntlet, Night Lich, then Obsidilith. Press U for the quests.
 
 ## What's in it
 
-| Part                | From Modrinth, or a tweak                                                        | Why                                                   |
-| ------------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| Terrain             | Terralith, Tectonic                                                              | New biomes and large mountains, made to work together |
-| Dungeons            | When Dungeons Arise, Dungeons and Taverns, YUNG's Better Dungeons and Mineshafts | Small crypts up to huge keeps                         |
-| Nether              | Moog's Nether Structures                                                         | Strongholds on the way to the third boss              |
-| Bosses              | Bosses of Mass Destruction                                                       | Four fights that end the game                         |
-| Combat              | Better Combat, Combat Roll, Simply Swords                                        | Swings, dodging and more weapons                      |
-| Travel              | Traveler's Backpack, Xaero's Minimap and World Map, Explorer's Compass           | Carry loot and find the next dungeon                  |
-| Death               | Universal Graves                                                                 | Your items wait in a grave                            |
-| Sound               | AmbientSounds                                                                    | Wind, caves and forests                               |
-| Recipes             | EMI                                                                              | Look up any recipe                                    |
-| Speed               | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling                          | Runs better on 8 GB of memory                         |
-| Goals and rewards   | Tweak: 13 advancements, 8 rewards                                                | Ties the mods into one adventure                      |
-| Boss powers         | Tweak: a function gives +2 hearts and a bonus per boss                           | Each boss makes you stronger for the next             |
-| Night Lich          | Tweak: 3 goals give a soul star                                                  | 50 undead kills instead of 200                        |
-| Guidebook           | Tweak: a written book in the start pack                                          | Players know what to do without leaving the game      |
-| Keys                | Override: options.txt                                                            | The backpack and minimap both used B and Z            |
-| Food without a farm | Tweak: food in the start pack and three goals                                    | Farming is optional                                   |
-| Leather             | Tweak: smelt rotten flesh                                                        | Useful drops from zombies                             |
+| Part              | From Modrinth, or a tweak                                                        | Why                                                    |
+| ----------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| Quests            | Odyssey Quests, with 21 quests in 5 chapters written for the pack                | Tells the story and says what to do next               |
+| Field guide       | Patchouli, with 13 entries written for the pack                                  | A book with menus in place of the signed book          |
+| Roads             | RoadWeaver, set to join villages, taverns, towers and large dungeons             | The world feels connected, and roads have lamps        |
+| Fast travel       | Waystones                                                                        | No long walk home                                      |
+| Callings          | Wizards, Paladins & Priests, Rogues & Warriors, Archers                          | Magic and a play style from the first minute           |
+| Skills            | Pufferfish's Skills, Skill Tree (RPG Series)                                     | Fighting makes the calling stronger                    |
+| Combat            | Better Combat, Combat Roll, Simply Swords                                        | Swings, dodging and more weapons                       |
+| Terrain           | Terralith, Tectonic                                                              | New biomes and large mountains, made to work together  |
+| Dungeons          | When Dungeons Arise, Dungeons and Taverns, YUNG's Better Dungeons and Mineshafts | Small crypts up to huge keeps, and the End castle      |
+| More places       | Towns and Towers, Moog's Voyager and Nether Structures                           | More to meet along a road                              |
+| Bosses            | Bosses of Mass Destruction                                                       | Holds the four flames                                  |
+| Boss distance     | Tweak: extra placements for three bosses                                         | See Distances                                          |
+| Boss difficulty   | Override: bosses_of_mass_destruction.json5                                       | See Boss changes                                       |
+| Boss maps         | Tweak: two quest rewards                                                         | A red X on the nearest boss                            |
+| Flame powers      | Tweak: a function gives +2 hearts and a bonus per boss                           | Each flame makes the next fight easier                 |
+| Shared wins       | Tweak: five functions                                                            | Everyone within 100 blocks gets the win                |
+| Loot per player   | Lootr                                                                            | Friends don't race for chests                          |
+| Light             | LambDynamicLights                                                                | A lantern in your hand lights the way                  |
+| Death             | Gravestones, set not to decay                                                    | Your items wait for you, in the same slots             |
+| Backpack and maps | Traveler's Backpack, Xaero's Minimap and World Map, Explorer's Compass           | The compass is now a Nether reward                     |
+| Keys              | Controlling, KeyVision, options.txt                                              | Search, a visual keyboard, and no clashes on U, B or Z |
+| Tooltips          | Override: Simply Tooltips turned off                                             | Simply Swords now uses Minecraft's own tooltips        |
+| Sound and recipes | AmbientSounds, EMI                                                               | Wind and caves; look up any recipe                     |
+| Speed             | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling                          | Runs better on 8 GB of memory                          |
+| Leather           | Tweak: smelt rotten flesh                                                        | Useful drops from zombies                              |
+
+## Distances
+
+In version 1 the Lich Tower could only appear in vanilla snowy land, at most once in each 1,600-block square. Version 2 adds a ring of towers and a ring of Void Blossom caves around spawn, in most kinds of land. The game measures from the middle of the world (0, 0).
+
+| Boss            | Version 1                             | Version 2                                       |
+| --------------- | ------------------------------------- | ----------------------------------------------- |
+| Void Blossom    | About one per 1,000-block square      | Up to 3 between about 300 and 600 blocks        |
+| Night Lich      | One per 1,600-block square, snow only | Up to 3 between about 500 and 1,000 blocks      |
+| Nether Gauntlet | About one per 500-block square        | Same                                            |
+| Obsidilith      | About one per 1,000-block square      | Also one per 450-block square, in the outer End |
+
+## Boss changes
+
+The Night Lich was the first boss in version 1. It teleports away from melee players, and that can't be changed in its config. It is now third, after two flames, a calling and skill points. The first boss is the Void Blossom, which never moves.
+
+| Boss            | Setting                    | Was       | Now       |
+| --------------- | -------------------------- | --------- | --------- |
+| Void Blossom    | Health, attack             | 350, 12   | 220, 9    |
+| Nether Gauntlet | Attack                     | 16        | 14        |
+| Night Lich      | Health, missile damage     | 300, 9    | 240, 6    |
+| Night Lich      | Slow effect, comet blast   | 5 s, 4    | 3 s, 2.5  |
+| Night Lich      | Undead kills per soul star | 50        | 20        |
+| Obsidilith      | Nothing                    | Last boss | Last boss |
+
+## Playtest of version 1
+
+Two testers followed the guide and died to the first boss. They gave it 6/10 and 4/10.
+
+| Feedback                                    | In version 2                                                            |
+| ------------------------------------------- | ----------------------------------------------------------------------- |
+| No identity or direction                    | The lamplighter story and the three rules above                         |
+| Guidebook is a plain signed book            | Field guide with menus                                                  |
+| Depends on the compass instead of quests    | 21 quests. The compass comes later                                      |
+| Guide says to make a bed                    | A quest shows the sleeping bag                                          |
+| Try Gravestones                             | Replaces Universal Graves                                               |
+| Controlling and a visual keyboard           | Added. KeyVision is the visual keyboard on 1.21.1                       |
+| Check every mod's settings                  | Partly: bosses, roads, graves, tooltips and keys. The rest are defaults |
+| Bosses are thousands of blocks away         | See Distances                                                           |
+| Simply Swords tooltip looks out of place    | Turned off                                                              |
+| Tweaks mod has no description               | Mauto now writes one for every pack                                     |
+| Dungeons and Taverns, End castle            | It was already in the pack, but nothing led there. Now a quest does     |
+| Lootr, dynamic lights, magic, skills, roads | Added                                                                   |
+| Loot Integrations                           | Not on Modrinth, so it can't go in the pack                             |
+| More structures                             | Towns and Towers, Moog's Voyager Structures                             |
+| First boss is annoying                      | See Boss changes                                                        |
 
 ## Looked for and not found
 
-Nothing large was missing. The goals had to be made because they connect these exact mods.
+- Loot Integrations on Modrinth. A mod called VisualKeybinds is there, but it only labels hotbar slots and needs Minecraft 26.3.
+- FTB Quests on Modrinth. Odyssey Quests is there and reads its quests from the pack's config folder.
 
 ## Leave out for now
 
-- Magic classes, such as Wizards
-- More End structures
-- The Graveyard, which adds another boss
+- NPCs. Easy NPC could put a Lamplighter in the first village, but each one has to be placed by hand
+- A second set of bosses
 - Shaders, because of memory

@@ -1,13 +1,4 @@
 {
-  "parent": "deep_expedition:nether",
-  "display": {
-    "icon": {
-      "id": "minecraft:dragon_head"
-    },
-    "title": "Clear Skies",
-    "description": "Defeat the Ender Dragon to open the way to the outer End",
-    "frame": "goal"
-  },
   "criteria": {
     "kill": {
       "trigger": "minecraft:player_killed_entity",
@@ -19,7 +10,6 @@
     }
   },
   "rewards": {
-    "experience": 300,
-    "loot": ["deep_expedition:dragon"]
+    "function": "deep_expedition:won/dragon"
   }
 }

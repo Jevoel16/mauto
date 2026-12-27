@@ -1,13 +1,4 @@
 {
-  "parent": "deep_expedition:dragon",
-  "display": {
-    "icon": {
-      "id": "bosses_of_mass_destruction:obsidilith_rune"
-    },
-    "title": "Last Monument",
-    "description": "Cross the End and defeat the Obsidilith. Power: +2 hearts, +2 attack damage",
-    "frame": "goal"
-  },
   "criteria": {
     "kill": {
       "trigger": "minecraft:player_killed_entity",
@@ -19,6 +10,6 @@
     }
   },
   "rewards": {
-    "experience": 300
+    "function": "deep_expedition:won/obsidilith"
   }
 }

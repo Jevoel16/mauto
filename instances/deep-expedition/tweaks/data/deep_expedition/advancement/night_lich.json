@@ -1,13 +1,4 @@
 {
-  "parent": "deep_expedition:great_dungeon",
-  "display": {
-    "icon": {
-      "id": "bosses_of_mass_destruction:soul_star"
-    },
-    "title": "Lights Out",
-    "description": "Light four altars with soul stars in a tower in the cold and defeat the Night Lich. Power: +2 hearts",
-    "frame": "goal"
-  },
   "criteria": {
     "kill": {
       "trigger": "minecraft:player_killed_entity",
@@ -19,6 +10,6 @@
     }
   },
   "rewards": {
-    "experience": 300
+    "function": "deep_expedition:won/night_lich"
   }
 }

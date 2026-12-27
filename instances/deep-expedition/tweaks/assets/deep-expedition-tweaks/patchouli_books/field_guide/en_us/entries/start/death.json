@@ -1,0 +1,12 @@
+{
+  "name": "If You Die",
+  "icon": "gravestones:gravestone",
+  "category": "deep-expedition-tweaks:start",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your items and experience wait in a gravestone where you died. Right-click it to get everything back in the same slots.$(br2)Gravestones do not decay in this pack, and only you can open yours."
+    }
+  ]
+}

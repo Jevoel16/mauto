@@ -1,0 +1,121 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:writable_book"
+      }
+    },
+    "title": "Choose a Calling",
+    "subtitle": "Pick one of six",
+    "description": [
+      "Every Lamplighter had a calling. Pick one below and you get its weapon and spell book.",
+      "- **Warrior:** heavy axe, high damage",
+      "- **Rogue:** two daggers, fast",
+      "- **Archer:** bow and arrow skills",
+      "- **Wizard:** arcane magic from range",
+      "- **Paladin:** mace, shield and healing",
+      "- **Priest:** holy beam and healing for friends",
+      "",
+      "Put the spell book in its slot in your inventory. Hold the weapon to use its spells.",
+      "You can learn another calling later from books and weapons you find."
+    ],
+    "groups": {
+      "The Dark Road": {
+        "position": [60, 0]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["wake"],
+  "tasks": {
+    "chosen": {
+      "type": "heracles:check",
+      "title": "I have decided"
+    }
+  },
+  "rewards": {
+    "kit": {
+      "type": "heracles:selectable",
+      "title": "Your calling",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:writable_book"
+        }
+      },
+      "amount": 1,
+      "rewards": {
+        "warrior": {
+          "type": "heracles:loottable",
+          "title": "Warrior",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "rogues:stone_double_axe"
+            }
+          },
+          "loot_table": "deep_expedition:calling/warrior"
+        },
+        "rogue": {
+          "type": "heracles:loottable",
+          "title": "Rogue",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "rogues:flint_dagger"
+            }
+          },
+          "loot_table": "deep_expedition:calling/rogue"
+        },
+        "archer": {
+          "type": "heracles:loottable",
+          "title": "Archer",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "minecraft:bow"
+            }
+          },
+          "loot_table": "deep_expedition:calling/archer"
+        },
+        "wizard": {
+          "type": "heracles:loottable",
+          "title": "Wizard",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "wizards:wand_arcane"
+            }
+          },
+          "loot_table": "deep_expedition:calling/wizard"
+        },
+        "paladin": {
+          "type": "heracles:loottable",
+          "title": "Paladin",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "paladins:iron_mace"
+            }
+          },
+          "loot_table": "deep_expedition:calling/paladin"
+        },
+        "priest": {
+          "type": "heracles:loottable",
+          "title": "Priest",
+          "icon": {
+            "type": "heracles:item",
+            "item": {
+              "id": "paladins:acolyte_wand"
+            }
+          },
+          "loot_table": "deep_expedition:calling/priest"
+        }
+      }
+    }
+  }
+}

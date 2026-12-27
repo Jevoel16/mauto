@@ -1,0 +1,16 @@
+{
+  "structures": [
+    {
+      "structure": "bosses_of_mass_destruction:void_blossom",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:concentric_rings",
+    "distance": 7,
+    "spread": 3,
+    "count": 6,
+    "preferred_biomes": "#deep_expedition:old_road_land",
+    "salt": 0
+  }
+}
