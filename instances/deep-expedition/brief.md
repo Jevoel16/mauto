@@ -39,6 +39,7 @@ A mod or a change belongs in the pack when it helps the player do one of these. 
 | Flame powers      | Tweak: a function gives +2 hearts and a bonus per boss                           | Each flame makes the next fight easier                 |
 | Shared wins       | Tweak: five functions                                                            | Everyone within 100 blocks gets the win                |
 | Loot per player   | Lootr                                                                            | Friends don't race for chests                          |
+| Shared loot       | Override: rpg_series/loot_misc.json                                              | See Loot                                               |
 | Light             | LambDynamicLights                                                                | A lantern in your hand lights the way                  |
 | Death             | Gravestones, set not to decay                                                    | Your items wait for you, in the same slots             |
 | Backpack and maps | Traveler's Backpack, Xaero's Minimap and World Map, Explorer's Compass           | The compass is now a Nether reward                     |
@@ -72,6 +73,18 @@ The Night Lich was the first boss in version 1. It teleports away from melee pla
 | Night Lich      | Undead kills per soul star | 50        | 20        |
 | Obsidilith      | Nothing                    | Last boss | Last boss |
 
+## Loot
+
+The class mods already add their gear to most dungeon chests. Simply Swords does too, but at 0.1% to 0.7% a chest. These extras go into 268 chests and vaults of the five dungeon mods, through a settings file the class mods read. No other mod's files are copied or replaced.
+
+| Chest                                          | Chance of an extra item  | What it can be                                        |
+| ---------------------------------------------- | ------------------------ | ----------------------------------------------------- |
+| Normal                                         | 20%                      | Enchanted iron weapon, warp scroll or lantern         |
+| Treasure and vaults                            | 35%                      | Enchanted diamond weapon, warp scroll or soul star    |
+| Moog's Voyager chests and Moog's Nether vaults | 35%, or 50% for the best | The same, plus class weapons and armor they never got |
+
+Class gear in chests only works from the second time the game starts, because the class mods save their item lists on the first run.
+
 ## Playtest of version 1
 
 Two testers followed the guide and died to the first boss. They gave it 6/10 and 4/10.
@@ -90,13 +103,13 @@ Two testers followed the guide and died to the first boss. They gave it 6/10 and
 | Tweaks mod has no description               | Mauto now writes one for every pack                                     |
 | Dungeons and Taverns, End castle            | It was already in the pack, but nothing led there. Now a quest does     |
 | Lootr, dynamic lights, magic, skills, roads | Added                                                                   |
-| Loot Integrations                           | Not on Modrinth, so it can't go in the pack                             |
+| Loot Integrations                           | Not on Modrinth, so I made the part the pack needs. See Loot            |
 | More structures                             | Towns and Towers, Moog's Voyager Structures                             |
 | First boss is annoying                      | See Boss changes                                                        |
 
 ## Looked for and not found
 
-- Loot Integrations on Modrinth. A mod called VisualKeybinds is there, but it only labels hotbar slots and needs Minecraft 26.3.
+- Loot Integrations on Modrinth. The Loot section replaces it. A mod called VisualKeybinds is there, but it only labels hotbar slots and needs Minecraft 26.3.
 - FTB Quests on Modrinth. Odyssey Quests is there and reads its quests from the pack's config folder.
 
 ## Leave out for now

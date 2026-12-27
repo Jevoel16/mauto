@@ -116,3 +116,40 @@ test('no two default keys are the same', async () => {
     .filter((key) => key !== 'key.keyboard.unknown');
   assert.equal(new Set(keys).size, keys.length);
 });
+
+test('extra loot goes to dungeon chests, better loot to treasure', async () => {
+  const { regex_injectors: pools } = await readJson(
+    `${root}overrides/config/rpg_series/loot_misc.json`,
+  );
+  // The class mods use the first pattern that matches, ignoring case.
+  const lootOf = (table: string) => {
+    const pattern = Object.keys(pools).find((regex) => new RegExp(regex, 'i').test(table));
+    return pattern ? (valuesOf(pools[pattern], 'id') as string[]) : [];
+  };
+  const star = 'bosses_of_mass_destruction:soul_star';
+  for (const table of [
+    'dungeons_arise:chests/foundry/foundry_treasure',
+    'nova_structures:chests/nether_keep/vault_keep',
+    'mns:vaults/warped_citadel/main',
+    'mvs:cathedral_rare',
+  ]) {
+    assert.ok(lootOf(table).includes(star), table);
+  }
+  for (const table of [
+    'dungeons_arise:chests/foundry/foundry_normal',
+    'betterdungeons:small_dungeon/chests/loot_piles',
+    'mvs:cartographer_tower',
+  ]) {
+    assert.ok(lootOf(table).includes('minecraft:lantern'), table);
+    assert.ok(!lootOf(table).includes(star), table);
+  }
+  for (const table of [
+    'dungeons_arise:chests/foundry/foundry_barrels',
+    'nova_structures:pots/pot_basic',
+    'mvs:cart',
+    'minecraft:chests/simple_dungeon',
+    'minecraft:blocks/chest',
+  ]) {
+    assert.deepEqual(lootOf(table), [], table);
+  }
+});
