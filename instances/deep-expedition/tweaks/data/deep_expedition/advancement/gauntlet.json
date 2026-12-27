@@ -5,7 +5,7 @@
       "id": "bosses_of_mass_destruction:gauntlet_blackstone"
     },
     "title": "Stop Hitting Yourself",
-    "description": "Find the arena in the Nether and defeat the Nether Gauntlet",
+    "description": "Find the arena in the Nether and defeat the Nether Gauntlet. Power: +2 hearts, 30% less knockback",
     "frame": "goal"
   },
   "criteria": {

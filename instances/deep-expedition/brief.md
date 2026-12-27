@@ -23,6 +23,7 @@
 | Recipes             | EMI                                                                              | Look up any recipe                                    |
 | Speed               | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling                          | Runs better on 8 GB of memory                         |
 | Goals and rewards   | Tweak: 13 advancements, 8 rewards                                                | Ties the mods into one adventure                      |
+| Boss powers         | Tweak: a function gives +2 hearts and a bonus per boss                           | Each boss makes you stronger for the next             |
 | Night Lich          | Tweak: 3 goals give a soul star                                                  | 50 undead kills instead of 200                        |
 | Guidebook           | Tweak: a written book in the start pack                                          | Players know what to do without leaving the game      |
 | Keys                | Override: options.txt                                                            | The backpack and minimap both used B and Z            |

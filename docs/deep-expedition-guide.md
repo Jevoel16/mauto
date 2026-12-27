@@ -1,6 +1,6 @@
 # Deep Expedition: player guide
 
-For pack version 1.1.0 on Minecraft 1.21.1. You explore, clear dungeons for better gear, and beat four bosses. The fourth kill completes the expedition.
+For pack version 1.2.0 on Minecraft 1.21.1. You explore, clear dungeons for better gear, and beat four bosses. The fourth kill completes the expedition.
 
 **Contents:** [Install](#install) · [Controls](#controls) · [First ten minutes](#first-ten-minutes) · [Goals and rewards](#goals-and-rewards) · [Finding places](#finding-places) · [Fighting](#fighting) · [Gear, food and backpack](#gear-food-and-backpack) · [Dungeons](#dungeons) · [The Nether](#the-nether) · [Bosses](#bosses) · [When you die](#when-you-die) · [Playing with friends](#playing-with-friends) · [Common problems](#common-problems)
 
@@ -55,12 +55,12 @@ Press L to see them. You get the reward the moment you finish the goal.
 | Room for One More     | Upgrade a backpack to netherite | 300 XP                                                  |
 | Uninvited Guest       | Enter a great dungeon           | 24 golden carrots, 3 diamonds, 1 soul star, 150 XP      |
 | Permission to Board   | Climb aboard an airship         | 1 soul star, 150 XP                                     |
-| Lights Out            | Defeat the Night Lich           | 300 XP                                                  |
-| Pulled by the Root    | Defeat the Void Blossom         | 300 XP                                                  |
+| Lights Out            | Defeat the Night Lich           | +2 hearts, 300 XP                                       |
+| Pulled by the Root    | Defeat the Void Blossom         | +2 hearts, 5 blocks safer falls, 300 XP                 |
 | Below the Below       | Enter a Nether stronghold       | 24 golden carrots, 2 golden apples, 150 XP              |
-| Stop Hitting Yourself | Defeat the Nether Gauntlet      | 300 XP                                                  |
+| Stop Hitting Yourself | Defeat the Nether Gauntlet      | +2 hearts, 30% less knockback, 300 XP                   |
 | Clear Skies           | Defeat the Ender Dragon         | 2 eyes of ender, 300 XP                                 |
-| Last Monument         | Defeat the Obsidilith           | 300 XP                                                  |
+| Last Monument         | Defeat the Obsidilith           | +2 hearts, +2 attack damage, 300 XP                     |
 | Expedition Complete   | Defeat all four bosses          | 2 enchanted golden apples, 4 netherite ingots, 1,000 XP |
 
 You can do them in any order. This order works well: small dungeons, a crypt, a great dungeon, an airship, the Night Lich or Void Blossom, the Nether, then the End.
@@ -135,13 +135,26 @@ Fight blazes in a fortress and keep the rods. You need eyes of ender to find and
 
 ## Bosses
 
-Each boss has far more health than you do (you have 20). They heal when nobody is fighting them, so finish the fight in one go. Before each one, bring:
+Each boss has far more health than you do (you start with 20). They heal when nobody is fighting them, so finish the fight in one go. Before each one, bring:
 
 - Diamond armor with Protection
 - A bow with at least two stacks of arrows
 - A good melee weapon and a shield
 - Golden apples, and steak or golden carrots
 - A bed placed nearby, so you come back close (Overworld only: beds explode in the Nether and the End)
+
+### Boss powers
+
+The first time you beat each boss, you get a power you keep for the rest of that world. The goal shows what it is.
+
+| Boss            | Power                                                       |
+| --------------- | ----------------------------------------------------------- |
+| Night Lich      | +2 hearts                                                   |
+| Void Blossom    | +2 hearts, and you can fall 5 blocks farther without damage |
+| Nether Gauntlet | +2 hearts, and hits push you back 30% less                  |
+| Obsidilith      | +2 hearts, and +2 attack damage                             |
+
+All four give you 18 hearts. New hearts start empty, so eat to fill them. After you die, your powers come back within a second. A rematch doesn't add more.
 
 ### Night Lich
 
@@ -244,4 +257,4 @@ Everyone needs the same version of the pack. One player can open their world to 
 | No start items                        | Press L. If the Deep Expedition tab is missing, import the pack again                 |
 | The game crashes                      | Open an issue with the log from the instance's **Logs** tab                           |
 
-The numbers here come from the mods' own files for version 1.1.0. If something in the game is different, open an issue.
+The numbers here come from the mods' own files for version 1.2.0. If something in the game is different, open an issue.
