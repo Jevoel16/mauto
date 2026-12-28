@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Two quests give you a map with a red X on the nearest boss. Claim them in the Overworld.$(br2)You get the Explorer's Compass in the Nether, where there are no roads. It only searches the dimension you are in."
+      "text": "Two quests give you a map with a red X on the nearest boss.$(br2)You get the Explorer's Compass in the Nether, where there are no roads. It only searches the dimension you are in."
     }
   ]
 }

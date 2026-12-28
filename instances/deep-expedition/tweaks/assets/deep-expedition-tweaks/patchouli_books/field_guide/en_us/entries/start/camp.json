@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Your backpack has a sleeping bag, so you never need a bed. Hold the backpack, right-click and press Equip, then open it to set up camp.$(br2)Smelt rotten flesh to get leather for backpack upgrades."
+      "text": "Your backpack has a sleeping bag, so you never need a bed. Equip the backpack, press B, click the three dots, then the red sleeping bag.$(br2)Smelt rotten flesh to get leather for backpack upgrades."
     }
   ]
 }

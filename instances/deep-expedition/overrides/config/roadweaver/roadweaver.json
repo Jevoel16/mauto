@@ -4,7 +4,7 @@
     "structureWhitelist": ["#deep_expedition:road_stops"]
   },
   "planning": {
-    "initialPlanRadiusChunks": 96
+    "initialPlanRadiusChunks": 64
   },
   "roadAppearance": {
     "lampInterval": 20

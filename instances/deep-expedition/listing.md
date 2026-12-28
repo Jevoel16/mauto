@@ -1,6 +1,6 @@
 # Modrinth listing
 
-**Status:** 2.1.0 submitted as a public project on 2026-12-28, under review at https://modrinth.com/modpack/deep-expedition
+**Status:** submitted as a public project on 2026-12-28, under review at https://modrinth.com/modpack/deep-expedition
 
 Modrinth's [AI policy](https://support.modrinth.com/en/articles/16551575-disclosure-and-usage-of-ai) doesn't allow a public listing when the human part is only ideas, prompting and testing. The page says what Claude made, and the moderators decide. If they say no, ask whether it can be unlisted.
 

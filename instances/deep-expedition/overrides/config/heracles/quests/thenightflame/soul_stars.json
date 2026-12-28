@@ -12,7 +12,7 @@
       "The Night Lich sleeps until someone lights its four altars. Each altar takes one soul star.",
       "- Every 20th undead you defeat drops one.",
       "- A crypt gives two, and so does an airship.",
-      "The reward is a map to the nearest tower. **Claim it in the Overworld.**"
+      "The reward is a map to the nearest tower."
     ],
     "groups": {
       "The Night Flame": {
@@ -35,7 +35,7 @@
   },
   "rewards": {
     "map": {
-      "type": "heracles:loottable",
+      "type": "heracles:command",
       "title": "Map to the Lich Tower",
       "icon": {
         "type": "heracles:item",
@@ -43,7 +43,7 @@
           "id": "minecraft:filled_map"
         }
       },
-      "loot_table": "deep_expedition:map/lich_tower"
+      "command": "execute in minecraft:overworld run loot give @s loot deep_expedition:map/lich_tower"
     },
     "arrows": {
       "type": "heracles:item",

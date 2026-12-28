@@ -1,0 +1,4 @@
+{
+  // Shows the Equip button. Otherwise the backpack hides in the extra slot the class mods add.
+  backpackSettings: { backSlotIntegration: false },
+}

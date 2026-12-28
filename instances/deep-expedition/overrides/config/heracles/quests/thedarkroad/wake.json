@@ -30,11 +30,8 @@
   "dependencies": [],
   "tasks": {
     "ready": {
-      "type": "heracles:item",
-      "title": "Have your quest book",
-      "item": "heracles:quest_book",
-      "amount": 1,
-      "collection": "AUTOMATIC"
+      "type": "heracles:check",
+      "title": "I will light the lamps"
     }
   },
   "rewards": {

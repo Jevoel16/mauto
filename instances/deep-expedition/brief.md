@@ -35,7 +35,7 @@ A mod or a change belongs in the pack when it helps the player do one of these. 
 | Bosses            | Bosses of Mass Destruction                                                       | Holds the four flames                                  |
 | Boss distance     | Tweak: extra placements for three bosses                                         | See Distances                                          |
 | Boss difficulty   | Override: bosses_of_mass_destruction.json5                                       | See Boss changes                                       |
-| Boss maps         | Tweak: two quest rewards                                                         | A red X on the nearest boss                            |
+| Boss maps         | Tweak: two quest rewards                                                         | A red X on the nearest boss, from any dimension        |
 | Flame powers      | Tweak: a function gives +2 hearts and a bonus per boss                           | Each flame makes the next fight easier                 |
 | Shared wins       | Tweak: five functions                                                            | Everyone within 100 blocks gets the win                |
 | Loot per player   | Lootr                                                                            | Friends don't race for chests                          |
@@ -43,7 +43,7 @@ A mod or a change belongs in the pack when it helps the player do one of these. 
 | Light             | LambDynamicLights                                                                | A lantern in your hand lights the way                  |
 | Death             | Gravestones, set not to decay                                                    | Your items wait for you, in the same slots             |
 | Backpack and maps | Traveler's Backpack, Xaero's Minimap and World Map, Explorer's Compass           | The compass is now a Nether reward                     |
-| Keys              | Controlling, KeyVision, options.txt                                              | Search, a visual keyboard, and no clashes on U, B or Z |
+| Keys              | KeyVision, options.txt                                                           | Search, a visual keyboard, and no clashes on U, B or Z |
 | Tooltips          | Override: Simply Tooltips turned off                                             | Simply Swords now uses Minecraft's own tooltips        |
 | Sound and recipes | AmbientSounds, EMI                                                               | Wind and caves; look up any recipe                     |
 | Speed             | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling                          | Runs better on 8 GB of memory                          |
@@ -51,7 +51,7 @@ A mod or a change belongs in the pack when it helps the player do one of these. 
 
 ## Distances
 
-In version 1 the Lich Tower could only appear in vanilla snowy land, at most once in each 1,600-block square. Version 2 adds a ring of towers and a ring of Void Blossom caves around spawn, in most kinds of land. The game measures from the middle of the world (0, 0).
+In version 1 the Lich Tower could only appear in vanilla snowy land, at most once in each 1,600-block square. Version 2 adds a ring of towers and a ring of Void Blossom caves around spawn. They can appear in any Overworld biome, sea included, so the ring is never empty. The game measures from the middle of the world (0, 0). In a test world the cave was 320 blocks away and the tower 735.
 
 | Boss            | Version 1                             | Version 2                                       |
 | --------------- | ------------------------------------- | ----------------------------------------------- |
@@ -89,23 +89,40 @@ Class gear in chests only works from the second time the game starts, because th
 
 Two testers followed the guide and died to the first boss. They gave it 6/10 and 4/10.
 
-| Feedback                                    | In version 2                                                            |
-| ------------------------------------------- | ----------------------------------------------------------------------- |
-| No identity or direction                    | The lamplighter story and the three rules above                         |
-| Guidebook is a plain signed book            | Field guide with menus                                                  |
-| Depends on the compass instead of quests    | 21 quests. The compass comes later                                      |
-| Guide says to make a bed                    | A quest shows the sleeping bag                                          |
-| Try Gravestones                             | Replaces Universal Graves                                               |
-| Controlling and a visual keyboard           | Added. KeyVision is the visual keyboard on 1.21.1                       |
-| Check every mod's settings                  | Partly: bosses, roads, graves, tooltips and keys. The rest are defaults |
-| Bosses are thousands of blocks away         | See Distances                                                           |
-| Simply Swords tooltip looks out of place    | Turned off                                                              |
-| Tweaks mod has no description               | Mauto now writes one for every pack                                     |
-| Dungeons and Taverns, End castle            | It was already in the pack, but nothing led there. Now a quest does     |
-| Lootr, dynamic lights, magic, skills, roads | Added                                                                   |
-| Loot Integrations                           | Not on Modrinth, so I made the part the pack needs. See Loot            |
-| More structures                             | Towns and Towers, Moog's Voyager Structures                             |
-| First boss is annoying                      | See Boss changes                                                        |
+| Feedback                                    | In version 2                                                                      |
+| ------------------------------------------- | --------------------------------------------------------------------------------- |
+| No identity or direction                    | The lamplighter story and the three rules above                                   |
+| Guidebook is a plain signed book            | Field guide with menus                                                            |
+| Depends on the compass instead of quests    | 21 quests. The compass comes later                                                |
+| Guide says to make a bed                    | A quest shows the sleeping bag                                                    |
+| Try Gravestones                             | Replaces Universal Graves                                                         |
+| Controlling and a visual keyboard           | KeyVision has both. With Controlling installed, its keyboard never shows          |
+| Check every mod's settings                  | Partly: bosses, roads, graves, tooltips, backpack and keys. The rest are defaults |
+| Bosses are thousands of blocks away         | See Distances                                                                     |
+| Simply Swords tooltip looks out of place    | Turned off                                                                        |
+| Tweaks mod has no description               | Mauto now writes one for every pack                                               |
+| Dungeons and Taverns, End castle            | It was already in the pack, but nothing led there. Now a quest does               |
+| Lootr, dynamic lights, magic, skills, roads | Added                                                                             |
+| Loot Integrations                           | Not on Modrinth, so I made the part the pack needs. See Loot                      |
+| More structures                             | Towns and Towers, Moog's Voyager Structures                                       |
+| First boss is annoying                      | See Boss changes                                                                  |
+
+## Playtest of version 2.1
+
+I had Claude play it on 2026-12-28 in four new worlds, with commands to jump between places. No one has played it from start to finish yet.
+
+| Found                                                | Fixed in 2.1.1                                                 |
+| ---------------------------------------------------- | -------------------------------------------------------------- |
+| Every quest was called "New Quest"                   | Titles are written the way Odyssey Quests reads them           |
+| Bosses were 1,022 and 2,145 blocks away in one world | They can appear in any biome: 320 to 544 and 735 to 772 blocks |
+| The quest map opened on an empty corner              | It opens on the quests                                         |
+| Callings were all named "Receive Random Loot"        | Each has its own name                                          |
+| The backpack had no Equip button                     | The extra back slot is turned off                              |
+| Controlling hid the visual keyboard                  | Controlling is out                                             |
+| Making a world took about 3 minutes                  | About 1 minute, by planning roads over a smaller area          |
+| The victory text was wider than the screen           | Smaller text                                                   |
+
+**Not tested:** two players together. Odyssey Quests 2.0.3 has a bug that can disconnect players who join someone else's world. Its authors fixed it on 2026-11-23 but haven't released it.
 
 ## Looked for and not found
 

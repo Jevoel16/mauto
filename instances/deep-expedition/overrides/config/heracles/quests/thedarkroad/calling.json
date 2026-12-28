@@ -53,70 +53,70 @@
       "amount": 1,
       "rewards": {
         "warrior": {
-          "type": "heracles:loottable",
-          "title": "Warrior",
+          "type": "heracles:command",
+          "title": "Warrior: heavy axe, high damage",
           "icon": {
             "type": "heracles:item",
             "item": {
               "id": "rogues:stone_double_axe"
             }
           },
-          "loot_table": "deep_expedition:calling/warrior"
+          "command": "loot give @s loot deep_expedition:calling/warrior"
         },
         "rogue": {
-          "type": "heracles:loottable",
-          "title": "Rogue",
+          "type": "heracles:command",
+          "title": "Rogue: two fast daggers",
           "icon": {
             "type": "heracles:item",
             "item": {
               "id": "rogues:flint_dagger"
             }
           },
-          "loot_table": "deep_expedition:calling/rogue"
+          "command": "loot give @s loot deep_expedition:calling/rogue"
         },
         "archer": {
-          "type": "heracles:loottable",
-          "title": "Archer",
+          "type": "heracles:command",
+          "title": "Archer: bow and arrow skills",
           "icon": {
             "type": "heracles:item",
             "item": {
               "id": "minecraft:bow"
             }
           },
-          "loot_table": "deep_expedition:calling/archer"
+          "command": "loot give @s loot deep_expedition:calling/archer"
         },
         "wizard": {
-          "type": "heracles:loottable",
-          "title": "Wizard",
+          "type": "heracles:command",
+          "title": "Wizard: arcane magic",
           "icon": {
             "type": "heracles:item",
             "item": {
               "id": "wizards:wand_arcane"
             }
           },
-          "loot_table": "deep_expedition:calling/wizard"
+          "command": "loot give @s loot deep_expedition:calling/wizard"
         },
         "paladin": {
-          "type": "heracles:loottable",
-          "title": "Paladin",
+          "type": "heracles:command",
+          "title": "Paladin: mace, shield, healing",
           "icon": {
             "type": "heracles:item",
             "item": {
               "id": "paladins:iron_mace"
             }
           },
-          "loot_table": "deep_expedition:calling/paladin"
+          "command": "loot give @s loot deep_expedition:calling/paladin"
         },
         "priest": {
-          "type": "heracles:loottable",
-          "title": "Priest",
+          "type": "heracles:command",
+          "title": "Priest: holy beam, heals friends",
           "icon": {
             "type": "heracles:item",
             "item": {
               "id": "paladins:acolyte_wand"
             }
           },
-          "loot_table": "deep_expedition:calling/priest"
+          "command": "loot give @s loot deep_expedition:calling/priest"
         }
       }
     }

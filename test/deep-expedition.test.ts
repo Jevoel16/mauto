@@ -77,19 +77,22 @@ test('every quest is in a listed chapter, with no two in the same place', async 
   assert.equal(new Set(places).size, places.length);
 });
 
-test('every quest has a title the game can read, and a task it can detect', () => {
-  for (const [id, { display, tasks }] of allQuests) {
+test('every quest has a title the game can read', () => {
+  for (const [id, { display }] of allQuests) {
     // Anything but text written as JSON shows up as "New Quest".
     for (const text of [display.title, display.subtitle]) assert.ok(JSON.parse(text).text, id);
-    // The mod's own check button did nothing in the game.
-    assert.ok(!valuesOf(tasks, 'type').includes('heracles:check'), id);
   }
 });
 
 test('quests point at loot, goals and places that exist', async () => {
   for (const quest of allQuests.values()) {
     const ids = [
-      ...valuesOf(quest, 'loot_table').map((id) => ['loot_table', id]),
+      ...valuesOf(quest, 'command').map((command) => [
+        'loot_table',
+        /^(?:execute in minecraft:overworld run )?loot give @s loot (\S+)$/.exec(
+          String(command),
+        )?.[1],
+      ]),
       ...valuesOf(quest, 'advancements')
         .flat()
         .map((id) => ['advancement', id]),
@@ -161,4 +164,10 @@ test('extra loot goes to dungeon chests, better loot to treasure', async () => {
   ]) {
     assert.deepEqual(lootOf(table), [], table);
   }
+});
+
+test('no quest can finish while the player is still joining', () => {
+  // The game gets the quest list after joining. A quest that is done before that disconnects it.
+  const first = [...allQuests.values()].filter(({ dependencies }) => dependencies.length === 0);
+  for (const { tasks } of first) assert.deepEqual(valuesOf(tasks, 'type'), ['heracles:check']);
 });

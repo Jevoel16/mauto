@@ -42,7 +42,6 @@
       "ambientsounds",
       "lambdynamiclights",
       "emi",
-      "controlling",
       "keyvision"
     ],
     "resourcePacks": [],
@@ -66,15 +65,6 @@
       "size": 2679483,
       "sha1": "98d20fba57e2ecbf309e15285449cb91eee19bda",
       "sha512": "64e434b0841d594857191eeed066927f3ade0cd71e39e458fffe3208096398123745de57d1e9fce24842496559cb4614e58f34f85201df093647e20dc41dff8f"
-    },
-    {
-      "slug": "controlling",
-      "version": "19.0.7",
-      "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
-      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar",
-      "size": 83680,
-      "sha1": "6026fe05c3d550bd21e3e7e3a298942bf9bb2fb1",
-      "sha512": "6394e12a42c12d161d8a2bce6c91b94e499df93ef601072083bc72b8002a02c4dc36d598e8b63eed3fcdcc8c44762ca03c3d5f28059b0d0fd721355bf9b52d7e"
     },
     {
       "slug": "creativecore",
@@ -140,16 +130,6 @@
       "size": 861256,
       "sha1": "693eb5235ccbcef67569bd62d6c5dd34c4d73459",
       "sha512": "a757d9a4db93ad7b7349ba0f4bec476202a988de05a03fa679f9b92ec9e3a7961e793bcd7c0ddfb7fe2239993d230fff812cf949ffad180a5cc4e31ce4dcc7a8"
-    },
-    {
-      "slug": "searchables",
-      "version": "1.0.2",
-      "path": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
-      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar",
-      "size": 79531,
-      "sha1": "2777db0b967e80e0659053154f32f14a0e99a7a7",
-      "sha512": "1d57bd196a1122953a4f80d18af660be7ad791b9264e46666b273172c448df4de9acf2630fae7d196a4da8168c829fad18756c86b2cd3dd1068a0b453d8ec222",
-      "neededBy": "controlling"
     },
     {
       "slug": "simply-tooltips",
