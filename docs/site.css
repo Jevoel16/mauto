@@ -10,6 +10,7 @@
   --dungeon: light-dark(#d9d9d4, #18181e);
   --deep: light-dark(#ddd5e8, #150f1f);
   --nether: light-dark(#f2d3c5, #260d0d);
+  --frost: light-dark(#d5dfee, #0c1526);
   --end: light-dark(#eeebc4, #0b0912);
   --night: #101626;
   --rock: #14121c;
@@ -265,9 +266,15 @@ a {
 }
 .nether {
   --bg: var(--nether);
-  --next: var(--end);
+  --next: var(--frost);
   --ink: light-dark(#2c130e, #f7e4dc);
   --accent: light-dark(#952115, #ff9562);
+}
+.frost {
+  --bg: var(--frost);
+  --next: var(--end);
+  --ink: light-dark(#16202f, #e3ebf7);
+  --accent: light-dark(#24508f, #9cc4ff);
 }
 .end {
   --bg: var(--end);

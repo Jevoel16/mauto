@@ -10,12 +10,12 @@
     <title>Deep Expedition: what to do in the game</title>
     <meta
       name="description"
-      content="A guide to the Deep Expedition Minecraft modpack: your first day, the dungeons, all 12 goals and how to beat the four bosses."
+      content="A guide to the Deep Expedition Minecraft modpack: the six callings, all 21 quests and how to beat the four bosses."
     />
     <meta property="og:title" content="Deep Expedition: what to do in the game" />
     <meta
       property="og:description"
-      content="A guide to the Deep Expedition Minecraft modpack: your first day, the dungeons, all 12 goals and how to beat the four bosses."
+      content="A guide to the Deep Expedition Minecraft modpack: the six callings, all 21 quests and how to beat the four bosses."
     />
     <link rel="icon" href="sprites/night-lich.png" />
     <link rel="preload" href="fonts/Silkscreen-Regular.ttf" as="font" type="font/ttf" crossorigin />
@@ -62,11 +62,11 @@
         <div class="hero-text">
           <h1>Deep Expedition</h1>
           <p>
-            Cross a wild new world, clear its dungeons and beat four bosses. Here is what to do, in
-            order.
+            Four bosses took the flames that lit every road. You are the last lamplighter. Here is
+            how to win them back, in order.
           </p>
           <div class="actions">
-            <a class="button" href="#surface">Start your first day</a
+            <a class="button" href="#surface">Start on the road</a
             ><a
               href="https://github.com/Jevoel16/mauto/blob/main/docs/deep-expedition-guide.md#install"
               >Install the pack</a
@@ -82,42 +82,50 @@
         />
         <nav class="stages" aria-label="Stages">
           <ul>
-            <li><a href="#surface">First day</a></li>
+            <li><a href="#surface">The road</a></li>
             <li><a href="#dungeons">Dungeons</a></li>
-            <li><a href="#bosses">First bosses</a></li>
-            <li><a href="#nether">Nether</a></li>
-            <li><a href="#end">The End</a></li>
+            <li><a href="#root">Root Flame</a></li>
+            <li><a href="#nether">Forge Flame</a></li>
+            <li><a href="#night">Night Flame</a></li>
+            <li><a href="#end">Last Flame</a></li>
             <li><a href="#help">When things go wrong</a></li>
           </ul>
         </nav>
       </div>
 
       <section class="zone surface" id="surface" aria-labelledby="h-surface">
-        <h2 id="h-surface">Your first day</h2>
+        <h2 id="h-surface">Take the dark road</h2>
         <p>
-          You wake up with a guidebook, a backpack, an Explorer's Compass, a stone sword, 16 bread
-          and 32 torches.
+          You wake up with a quest book, a field guide, a backpack, a lantern, a stone pickaxe, 16
+          bread and 32 torches.
         </p>
         <div class="columns">
           <div>
             <h3>Do this first</h3>
             <ol class="steps">
+              <li>Press <kbd>U</kbd> and double-click the lantern to read your first quest.</li>
+              <li>Pick one of six callings. You get its weapon and spell book.</li>
               <li>Hold the backpack, right-click and press Equip.</li>
-              <li>Get wood and stone. Make a pickaxe, a shield and a bed.</li>
-              <li>Right-click the compass and choose Small Dungeon.</li>
-              <li>Walk there and go in. You get 16 steak and 12 iron ingots.</li>
-              <li>Turn the iron into armor before you try a harder place.</li>
+              <li>Press <kbd>H</kbd>, find the nearest road and follow its lamps to a village.</li>
+              <li>
+                Touch the waystone if the village has one. You can come back from any other
+                waystone.
+              </li>
             </ol>
           </div>
           <div>
             <h3>Keys to know</h3>
             <dl class="keys">
-              <dt><kbd>L</kbd></dt>
-              <dd>See your goals</dd>
+              <dt><kbd>U</kbd></dt>
+              <dd>Quests</dd>
+              <dt><kbd>K</kbd></dt>
+              <dd>Skill tree</dd>
               <dt><kbd>B</kbd></dt>
-              <dd>Open your backpack</dd>
+              <dd>Backpack</dd>
               <dt><kbd>R</kbd></dt>
               <dd>Roll away from an attack</dd>
+              <dt><kbd>H</kbd></dt>
+              <dd>Road map</dd>
               <dt><kbd>M</kbd></dt>
               <dd>World map</dd>
               <dt><kbd>N</kbd></dt>
@@ -125,27 +133,87 @@
             </dl>
           </div>
         </div>
+        <table>
+          <caption>
+            Pick a calling
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Calling</th>
+              <th scope="col">What you start with</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Warrior</th>
+              <td>A heavy axe. High damage</td>
+            </tr>
+            <tr>
+              <th scope="row">Rogue</th>
+              <td>Two fast daggers</td>
+            </tr>
+            <tr>
+              <th scope="row">Archer</th>
+              <td>A bow and 64 arrows</td>
+            </tr>
+            <tr>
+              <th scope="row">Wizard</th>
+              <td>A wand and 64 arcane runes</td>
+            </tr>
+            <tr>
+              <th scope="row">Paladin</th>
+              <td>A mace, a shield and 32 healing runes</td>
+            </tr>
+            <tr>
+              <th scope="row">Priest</th>
+              <td>A wand and 64 healing runes. Heals friends</td>
+            </tr>
+          </tbody>
+        </table>
         <p>
-          The compass is free to use and searches up to 10,000 blocks away, but only in the
-          dimension you're in. Smelt rotten flesh if you need leather.
+          Put the spell book in its slot in your inventory and hold the weapon to cast. You don't
+          need a bed: press <kbd>B</kbd>, click the three dots, then the red sleeping bag.
         </p>
         <div class="goal-list">
-          <h3>Goals</h3>
+          <h3>Quests</h3>
           <ul class="goals">
             <li>
               <label
-                ><input type="checkbox" value="first_dungeon" autocomplete="off" /><span
-                  ><b>First Descent</b><span>Enter any dungeon</span
-                  ><span class="reward">16 steak, 12 iron ingots, 50 XP</span></span
+                ><input type="checkbox" value="wake" autocomplete="off" /><span
+                  ><b>The Last Lamplighter</b><span>Read this first</span
+                  ><span class="reward">30 XP</span></span
                 ></label
               >
             </li>
             <li>
               <label
-                ><input type="checkbox" value="backpack" autocomplete="off" /><span
-                  ><b>Room for One More</b
-                  ><span>Upgrade a backpack to netherite. This one takes most of the game.</span
-                  ><span class="reward">300 XP</span></span
+                ><input type="checkbox" value="calling" autocomplete="off" /><span
+                  ><b>Choose a Calling</b><span>Pick one of six</span
+                  ><span class="reward">A weapon and a spell book</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="camp" autocomplete="off" /><span
+                  ><b>Sleep Anywhere</b><span>Your backpack has a sleeping bag</span
+                  ><span class="reward">4 lanterns, 20 XP</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="road" autocomplete="off" /><span
+                  ><b>Follow the Road</b><span>Reach a village</span
+                  ><span class="reward">2 warp scrolls, 8 emeralds, 50 XP</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="tavern" autocomplete="off" /><span
+                  ><b>A Warm Room</b><span>Optional: find a tavern</span
+                  ><span class="reward">12 emeralds, 8 golden carrots, 50 XP</span></span
                 ></label
               >
             </li>
@@ -157,8 +225,9 @@
       <section class="zone dungeon" id="dungeons" aria-labelledby="h-dungeons">
         <h2 id="h-dungeons">Clear the dungeons</h2>
         <p>
-          Bring a shield, torches, food, spare blocks and a water bucket. Light each room before you
-          open its chests, and break the spawners. The best weapons can't be crafted, only found.
+          Light each room before you open its chests, and break the spawners. Everyone gets their
+          own loot from a chest. Fighting gives skill points, so press <kbd>K</kbd> and spend them
+          before the first boss.
         </p>
         <div class="columns">
           <table>
@@ -167,7 +236,7 @@
             </caption>
             <thead>
               <tr>
-                <th scope="col">On the compass</th>
+                <th scope="col">Dungeon</th>
                 <th scope="col">Where</th>
               </tr>
             </thead>
@@ -196,7 +265,7 @@
             </caption>
             <thead>
               <tr>
-                <th scope="col">On the compass</th>
+                <th scope="col">Dungeon</th>
                 <th scope="col">Where</th>
               </tr>
             </thead>
@@ -229,85 +298,46 @@
           </table>
         </div>
         <div class="goal-list">
-          <h3>Goals</h3>
+          <h3>Quests</h3>
           <ul class="goals">
             <li>
               <label
-                ><input type="checkbox" value="crypt" autocomplete="off" /><span
-                  ><b>Rest Disturbed</b><span>Enter a crypt</span
-                  ><span class="reward">1 soul star, 100 XP</span></span
+                ><input type="checkbox" value="first_dungeon" autocomplete="off" /><span
+                  ><b>First Descent</b><span>Enter any dungeon</span
+                  ><span class="reward">16 steak, 12 iron ingots, 50 XP</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="skills" autocomplete="off" /><span
+                  ><b>Learn Your Calling</b
+                  ><span>Defeat a monster, then spend your first skill point</span
+                  ><span class="reward">16 bottles of enchanting</span></span
                 ></label
               >
             </li>
             <li>
               <label
                 ><input type="checkbox" value="great_dungeon" autocomplete="off" /><span
-                  ><b>Uninvited Guest</b><span>Enter a great dungeon</span
-                  ><span class="reward"
-                    >1 soul star, 24 golden carrots, 3 diamonds, 150 XP</span
-                  ></span
-                ></label
-              >
-            </li>
-            <li>
-              <label
-                ><input type="checkbox" value="airship" autocomplete="off" /><span
-                  ><b>Permission to Board</b><span>Climb aboard an airship</span
-                  ><span class="reward">1 soul star, 150 XP</span></span
+                  ><b>Uninvited Guest</b
+                  ><span>Enter a great dungeon in full iron armor or better</span
+                  ><span class="reward">24 golden carrots, 3 diamonds, 150 XP</span></span
                 ></label
               >
             </li>
           </ul>
         </div>
-        <p>Keep the soul stars. You need four of them for the Night Lich.</p>
         <div class="fade" aria-hidden="true"></div>
       </section>
 
-      <section class="zone deep" id="bosses" aria-labelledby="h-bosses">
-        <h2 id="h-bosses">Beat the first two bosses</h2>
+      <section class="zone deep" id="root" aria-labelledby="h-root">
+        <h2 id="h-root">Win back the Root Flame</h2>
         <p>
-          Take either one first. Wear diamond armor, bring a bow with two stacks of arrows and some
-          golden apples, and place a bed nearby. Bosses heal when you leave, so finish the fight in
-          one go.
+          Your first boss never leaves its spot, so you choose when to step in. Bosses heal when you
+          leave, so finish each fight in one go.
         </p>
         <article class="boss">
-          <img
-            src="sprites/night-lich.png"
-            width="48"
-            height="48"
-            alt="The Night Lich: a crowned skull in a blue robe, holding two balls of cold light"
-            loading="lazy"
-          />
-          <div class="boss-text">
-            <h3>Night Lich</h3>
-            <dl class="facts">
-              <dt>Health</dt>
-              <dd>300 (you have 20)</dd>
-              <dt>Find</dt>
-              <dd>Lich Tower, in snowy land</dd>
-              <dt>Bring</dt>
-              <dd>4 soul stars</dd>
-              <dt>Drops</dt>
-              <dd>2 Ancient Anima, 5 to 7 diamonds, 5 enchanted books</dd>
-            </dl>
-            <div>
-              <h4>Start the fight</h4>
-              <ol class="steps">
-                <li>Get three soul stars from the crypt, great dungeon and airship goals.</li>
-                <li>Kill undead monsters for the fourth. Every 50th one drops a star.</li>
-                <li>Use one star on each of the four altars at the tower.</li>
-              </ol>
-            </div>
-            <div>
-              <h4>Win it</h4>
-              <ul class="notes">
-                <li>Use your bow and keep moving. It often teleports when you get close.</li>
-                <li>Kill the monsters it summons before they surround you.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-        <article class="boss flip">
           <img
             src="sprites/void-blossom.png"
             width="48"
@@ -319,18 +349,19 @@
             <h3>Void Blossom</h3>
             <dl class="facts">
               <dt>Health</dt>
-              <dd>350</dd>
+              <dd>220 (you have 20)</dd>
               <dt>Find</dt>
-              <dd>Void Blossom, at the bottom of the world</dd>
+              <dd>A cave at the bottom of the world. Your map marks it with a red X</dd>
               <dt>Bring</dt>
-              <dd>An axe</dd>
-              <dt>Drops</dt>
-              <dd>2 Void Thorns, 2 or 3 Crystal Fruit</dd>
+              <dd>An axe, a water bucket and golden apples</dd>
+              <dt>Flame power</dt>
+              <dd>+2 hearts, and you can fall 5 blocks farther</dd>
             </dl>
             <div>
               <h4>Start the fight</h4>
               <ol class="steps">
-                <li>Follow the compass, then dig down in steps, never straight down.</li>
+                <li>Finish Before the Root to get the map.</li>
+                <li>Dig down in steps, never straight down.</li>
                 <li>Get ready early. It wakes when you're 40 blocks away, even through rock.</li>
               </ol>
             </div>
@@ -338,30 +369,29 @@
               <h4>Win it</h4>
               <ul class="notes">
                 <li>Break the flowers around it first. They heal it.</li>
-                <li>
-                  Below half health it walls some flowers in with brambles. Cut them with the axe.
-                </li>
                 <li>Move when the ground shows a warning. Spikes come next.</li>
+                <li>Cut the brambles with the axe.</li>
               </ul>
             </div>
           </div>
         </article>
         <div class="goal-list">
-          <h3>Goals</h3>
+          <h3>Quests</h3>
           <ul class="goals">
             <li>
               <label
-                ><input type="checkbox" value="night_lich" autocomplete="off" /><span
-                  ><b>Lights Out</b><span>Defeat the Night Lich</span
-                  ><span class="reward">+2 hearts, 300 XP</span></span
+                ><input type="checkbox" value="blossom_ready" autocomplete="off" /><span
+                  ><b>Before the Root</b
+                  ><span>Carry an iron chestplate, an axe and a water bucket</span
+                  ><span class="reward">A map to the Void Blossom, 4 golden apples</span></span
                 ></label
               >
             </li>
             <li>
               <label
                 ><input type="checkbox" value="void_blossom" autocomplete="off" /><span
-                  ><b>Pulled by the Root</b><span>Defeat the Void Blossom</span
-                  ><span class="reward">+2 hearts, 5 blocks safer falls, 300 XP</span></span
+                  ><b>The Root Flame</b><span>Defeat the Void Blossom</span
+                  ><span class="reward">6 diamonds, 2 warp scrolls, 300 XP</span></span
                 ></label
               >
             </li>
@@ -371,13 +401,14 @@
       </section>
 
       <section class="zone nether" id="nether" aria-labelledby="h-nether">
-        <h2 id="h-nether">Go down to the Nether</h2>
+        <h2 id="h-nether">Take the Forge Flame from the Nether</h2>
         <p>
           Wear one piece of gold armor so piglins leave you alone, and mark your portal with a
-          waypoint. Beds explode here. Find a fortress and keep the blaze rods, because you need
-          eyes of ender for the End.
+          waypoint. Beds and sleeping bags aren't safe here. There are no roads either, so the first
+          quest gives you an Explorer's Compass. Keep the blaze rods, because you need eyes of ender
+          for the End.
         </p>
-        <article class="boss">
+        <article class="boss flip">
           <img
             src="sprites/nether-gauntlet.png"
             width="48"
@@ -391,11 +422,11 @@
               <dt>Health</dt>
               <dd>250, with some armor</dd>
               <dt>Find</dt>
-              <dd>Gauntlet Arena, low in the Nether</dd>
+              <dd>Search the compass for Gauntlet Arena</dd>
               <dt>Bring</dt>
               <dd>A diamond pickaxe and fire resistance</dd>
-              <dt>Drops</dt>
-              <dd>A Blazing Eye, and ancient debris in the ground</dd>
+              <dt>Flame power</dt>
+              <dd>+2 hearts, and hits push you back 30% less</dd>
             </dl>
             <div>
               <h4>Start the fight</h4>
@@ -415,22 +446,117 @@
           </div>
         </article>
         <div class="goal-list">
-          <h3>Goals</h3>
+          <h3>Quests</h3>
           <ul class="goals">
             <li>
               <label
                 ><input type="checkbox" value="nether" autocomplete="off" /><span
-                  ><b>Below the Below</b
-                  ><span>Enter a fortress, bastion or other Nether stronghold</span
-                  ><span class="reward">24 golden carrots, 2 golden apples, 150 XP</span></span
+                  ><b>Below the Below</b><span>Enter the Nether</span
+                  ><span class="reward">An Explorer's Compass, a golden helmet, 100 XP</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="nether_stronghold" autocomplete="off" /><span
+                  ><b>Hot Stone</b><span>Enter a fortress, bastion or other Nether stronghold</span
+                  ><span class="reward">24 golden carrots, 4 golden apples, 150 XP</span></span
                 ></label
               >
             </li>
             <li>
               <label
                 ><input type="checkbox" value="gauntlet" autocomplete="off" /><span
-                  ><b>Stop Hitting Yourself</b><span>Defeat the Nether Gauntlet</span
-                  ><span class="reward">+2 hearts, 30% less knockback, 300 XP</span></span
+                  ><b>The Forge Flame</b><span>Defeat the Nether Gauntlet</span
+                  ><span class="reward">4 netherite scrap, 300 XP</span></span
+                ></label
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="fade" aria-hidden="true"></div>
+      </section>
+
+      <section class="zone frost" id="night" aria-labelledby="h-night">
+        <h2 id="h-night">Bring the Night Flame home</h2>
+        <p>
+          The Lich sleeps until someone lights its four altars, and each altar takes one soul star.
+          A crypt gives you two and so does an airship. You can also hunt undead: every 20th one
+          drops a star.
+        </p>
+        <article class="boss">
+          <img
+            src="sprites/night-lich.png"
+            width="48"
+            height="48"
+            alt="The Night Lich: a crowned skull in a blue robe, holding two balls of cold light"
+            loading="lazy"
+          />
+          <div class="boss-text">
+            <h3>Night Lich</h3>
+            <dl class="facts">
+              <dt>Health</dt>
+              <dd>240</dd>
+              <dt>Find</dt>
+              <dd>The Lich Tower. Your map marks it with a red X</dd>
+              <dt>Bring</dt>
+              <dd>4 soul stars, and a bow or spells</dd>
+              <dt>Flame power</dt>
+              <dd>+2 hearts</dd>
+            </dl>
+            <div>
+              <h4>Start the fight</h4>
+              <ol class="steps">
+                <li>Gather four soul stars to get the map.</li>
+                <li>
+                  Use one star on each altar at the tower. It appears when the fourth one lights.
+                </li>
+              </ol>
+            </div>
+            <div>
+              <h4>Win it</h4>
+              <ul class="notes">
+                <li>Fight from range. It teleports away when you get close.</li>
+                <li>Defeat the undead it calls before they surround you.</li>
+                <li>Keep moving. Hiding makes it teleport.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <div class="goal-list">
+          <h3>Quests</h3>
+          <ul class="goals">
+            <li>
+              <label
+                ><input type="checkbox" value="crypt" autocomplete="off" /><span
+                  ><b>Rest Disturbed</b><span>Optional: enter a crypt</span
+                  ><span class="reward">2 soul stars, 100 XP</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="airship" autocomplete="off" /><span
+                  ><b>Permission to Board</b><span>Optional: climb aboard an airship</span
+                  ><span class="reward">2 soul stars, 150 XP</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="soul_stars" autocomplete="off" /><span
+                  ><b>Four Cold Stars</b><span>Gather four soul stars</span
+                  ><span class="reward"
+                    >A map to the Lich Tower, 64 arrows, 4 golden apples</span
+                  ></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="night_lich" autocomplete="off" /><span
+                  ><b>The Night Flame</b><span>Defeat the Night Lich</span
+                  ><span class="reward">12 ender pearls, 12 blaze powder, 300 XP</span></span
                 ></label
               >
             </li>
@@ -440,10 +566,10 @@
       </section>
 
       <section class="zone end" id="end" aria-labelledby="h-end">
-        <h2 id="h-end">Finish it in the End</h2>
+        <h2 id="h-end">Light the Last Flame in the End</h2>
         <p>
           Beat the Ender Dragon, then throw an ender pearl into the small gateway to reach the outer
-          islands. If you fall into the void here, your items are gone for good.
+          islands. If you fall into the void here, your items may be gone for good.
         </p>
         <article class="boss flip">
           <img
@@ -459,11 +585,11 @@
               <dt>Health</dt>
               <dd>300, with heavy armor</dd>
               <dt>Find</dt>
-              <dd>Obsidilith Arena, on the outer islands</dd>
+              <dd>Search the compass for Obsidilith Arena, on the outer islands</dd>
               <dt>Bring</dt>
               <dd>1 eye of ender and a diamond pickaxe</dd>
-              <dt>Drops</dt>
-              <dd>An Obsidian Heart and End city loot</dd>
+              <dt>Flame power</dt>
+              <dd>+2 hearts, and +2 attack damage</dd>
             </dl>
             <div>
               <h4>Start the fight</h4>
@@ -482,30 +608,38 @@
           </div>
         </article>
         <div class="goal-list">
-          <h3>Goals</h3>
+          <h3>Quests</h3>
           <ul class="goals">
             <li>
               <label
                 ><input type="checkbox" value="dragon" autocomplete="off" /><span
                   ><b>Clear Skies</b><span>Defeat the Ender Dragon</span
-                  ><span class="reward">2 eyes of ender, 300 XP</span></span
+                  ><span class="reward">2 eyes of ender, 8 ender pearls, 300 XP</span></span
+                ></label
+              >
+            </li>
+            <li>
+              <label
+                ><input type="checkbox" value="end_castle" autocomplete="off" /><span
+                  ><b>The Empty Throne</b><span>Optional: enter the End castle</span
+                  ><span class="reward">8 golden apples, 300 XP</span></span
                 ></label
               >
             </li>
             <li>
               <label
                 ><input type="checkbox" value="obsidilith" autocomplete="off" /><span
-                  ><b>Last Monument</b><span>Defeat the Obsidilith</span
-                  ><span class="reward">+2 hearts, +2 attack damage, 300 XP</span></span
+                  ><b>The Last Flame</b><span>Defeat the Obsidilith</span
+                  ><span class="reward">2 netherite ingots, 300 XP</span></span
                 ></label
               >
             </li>
             <li>
               <label
-                ><input type="checkbox" value="champion" autocomplete="off" /><span
-                  ><b>Expedition Complete</b><span>Defeat all four bosses</span
+                ><input type="checkbox" value="relit" autocomplete="off" /><span
+                  ><b>Every Lamp Lit</b><span>Win back all four flames</span
                   ><span class="reward"
-                    >2 enchanted golden apples, 4 netherite ingots, 1,000 XP</span
+                    >A beacon, 2 enchanted golden apples, 4 netherite ingots, 1,000 XP</span
                   ></span
                 ></label
               >
@@ -521,22 +655,28 @@
           <div>
             <h3>You died</h3>
             <p>
-              Your items and XP wait in a grave, and you get a compass that points to it. Sneak and
-              right-click the grave with an empty hand to take everything back.
+              Your items and XP wait in a gravestone where you died. Right-click it to get
+              everything back in the same slots. It never decays.
             </p>
           </div>
           <div>
-            <h3>The compass finds nothing</h3>
+            <h3>A reward didn't arrive</h3>
             <p>
-              Check that you're in the right dimension. Then travel about 2,000 blocks and search
-              again.
+              Open the quest with <kbd>U</kbd> and claim it there. Rewards don't come by themselves.
             </p>
           </div>
           <div>
-            <h3>The game is slow</h3>
+            <h3>The first load is slow</h3>
             <p>
-              Lower render distance to 8 and simulation distance to 5. Give the instance 4 GB of
-              memory.
+              A new world takes a minute or more while the roads are planned. If it stays slow, set
+              render distance to 8 and give the game 4 GB of memory.
+            </p>
+          </div>
+          <div>
+            <h3>A friend gets disconnected</h3>
+            <p>
+              The quest mod has a bug that can disconnect players who join your world, and I haven't
+              tested multiplayer. Play alone until the mod is updated.
             </p>
           </div>
           <div>
@@ -552,8 +692,9 @@
           <a href="https://github.com/Jevoel16/mauto/blob/main/docs/deep-expedition-guide.md"
             >full player guide</a
           >
-          has every dungeon, what the boss drops make and how to play with friends. This page is for
-          pack version <span id="pack-version">1.2.0</span>.
+          has every dungeon and what the boss drops make. This page is for pack version
+          <span id="pack-version">2.1.1</span>, a beta that nobody has played from start to finish
+          yet.
         </p>
       </section>
     </main>
@@ -562,10 +703,11 @@
         <a href="https://github.com/Jevoel16/mauto/blob/main/docs/deep-expedition-guide.md"
           >Full player guide</a
         >
+        <a href="https://modrinth.com/modpack/deep-expedition">Modrinth page</a>
         <a href="https://github.com/Jevoel16/mauto">Source code</a>
         <a href="privacy.html">Privacy</a>
       </nav>
-      <p>Your theme and ticked goals are saved only in this browser.</p>
+      <p>Your theme and ticked quests are saved only in this browser.</p>
       <p>
         Built by <a href="https://github.com/Jevoel16">Sprucetrap</a>.
         <a href="https://github.com/Jevoel16/mauto/blob/main/LICENSE">License</a>. Not an official

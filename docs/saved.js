@@ -17,5 +17,5 @@ export function parseGoals(value, known) {
 }
 
 export function progressText(done, total) {
-  return done === total ? 'Expedition complete' : `${done} of ${total} goals`;
+  return done === total ? 'Every lamp lit' : `${done} of ${total} quests`;
 }
