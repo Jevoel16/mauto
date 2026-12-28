@@ -6,7 +6,7 @@ For pack version 2.1.1 on Minecraft 1.21.1, a beta. Four bosses took the flames 
 
 ## Install
 
-1. Open the [Deep Expedition page on Modrinth](https://modrinth.com/modpack/deep-expedition) and install version 2.1.1 with the Modrinth App. Modrinth is still reviewing the pack, so the page may not open yet.
+1. Download [deep-expedition.mrpack](https://github.com/Jevoel16/mauto/releases/latest/download/deep-expedition.mrpack). In the Modrinth App, press **+**, import from file and choose it. The pack also has a [Modrinth page](https://modrinth.com/modpack/deep-expedition), but it's still under review and may not open yet.
 2. In the instance's settings, set the memory to 4 GB.
 3. Start the game once, close it and start it again. Class weapons and armor only turn up in chests from the second start.
 4. Make a new Survival world. Easy or Normal is a good first run. Don't use Peaceful: the dungeons would have no monsters.
