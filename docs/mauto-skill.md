@@ -63,6 +63,10 @@ Lessons from building:
 - To bring a structure closer, add a second `structure_set` in the pack's own namespace instead of replacing the mod's. `concentric_rings` puts the first ring about 64 blocks times `distance` from the middle of the world. Then check the structure's biome tag, because Terralith's biomes are often missing from it.
 - The first boss must be one a melee player can reach. Test it with the gear the quests give, not with the best gear.
 - With Spell Engine in the pack, `overrides/config/rpg_series/loot_misc.json` adds items to any mod's chests by pattern. It is empty by default. Use item IDs there: tags only work from the second start.
+- Play the pack before giving it to anyone. File checks passed while every quest title was wrong. Titles and subtitles in Odyssey Quests are JSON text inside a string, and a wrong one silently shows "New Quest".
+- A quest must not finish while the player is still joining, or the game disconnects. Give the first quest a check button.
+- Measure distances with `/locate` in more than one world. A ring placement skips spots in biomes the structure doesn't allow.
+- When clicks do nothing in a game window, look for another window on top before blaming a mod.
 - A kill goal only counts for the last hit. Give the win to everyone nearby with a reward function.
 
 ## 4. Build and check
