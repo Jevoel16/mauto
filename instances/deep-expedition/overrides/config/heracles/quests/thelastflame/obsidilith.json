@@ -6,8 +6,8 @@
         "id": "bosses_of_mass_destruction:obsidian_heart"
       }
     },
-    "title": "The Last Flame",
-    "subtitle": "Defeat the Obsidilith",
+    "title": "{\"text\":\"The Last Flame\"}",
+    "subtitle": "{\"text\":\"Defeat the Obsidilith\"}",
     "description": [
       "Go through the small gateway, then search the compass for Obsidilith Arena. Bring a pickaxe.",
       "- Use an eye of ender on the altar and step back.",
@@ -17,7 +17,7 @@
     ],
     "groups": {
       "The Last Flame": {
-        "position": [60, 0]
+        "position": [-164, -170]
       }
     }
   },

@@ -6,8 +6,8 @@
         "id": "minecraft:mossy_cobblestone"
       }
     },
-    "title": "First Descent",
-    "subtitle": "Enter any dungeon",
+    "title": "{\"text\":\"First Descent\"}",
+    "subtitle": "{\"text\":\"Enter any dungeon\"}",
     "description": [
       "The dark is thickest underground. Any dungeon counts, and small ones are common in caves.",
       "Light each room before you open its chests, and break the spawners.",
@@ -15,7 +15,7 @@
     ],
     "groups": {
       "The Dark Road": {
-        "position": [180, 0]
+        "position": [-164, -170]
       }
     }
   },

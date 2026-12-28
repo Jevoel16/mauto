@@ -6,15 +6,15 @@
         "id": "minecraft:beacon"
       }
     },
-    "title": "Every Lamp Lit",
-    "subtitle": "Win back all four flames",
+    "title": "{\"text\":\"Every Lamp Lit\"}",
+    "subtitle": "{\"text\":\"Win back all four flames\"}",
     "description": [
       "All four flames are back. The roads are lit from the first village to the end of the world.",
       "You are still the last Lamplighter. You do not have to be: a friend can open this book and start at page one."
     ],
     "groups": {
       "The Last Flame": {
-        "position": [120, 0]
+        "position": [-104, -170]
       }
     }
   },
@@ -25,8 +25,11 @@
   "dependencies": ["void_blossom", "gauntlet", "night_lich", "obsidilith"],
   "tasks": {
     "done": {
-      "type": "heracles:check",
-      "title": "Light the last lamp"
+      "type": "heracles:item",
+      "title": "Bring your quest book",
+      "item": "heracles:quest_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {

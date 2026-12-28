@@ -6,15 +6,15 @@
         "id": "minecraft:iron_sword"
       }
     },
-    "title": "Uninvited Guest",
-    "subtitle": "Enter a great dungeon",
+    "title": "{\"text\":\"Uninvited Guest\"}",
+    "subtitle": "{\"text\":\"Enter a great dungeon\"}",
     "description": [
       "Forts, towers and airships are held by whoever moved in after the lamps went out.",
       "Go in full iron armor or better. They are large, so leave and come back if you need to."
     ],
     "groups": {
       "The Root Flame": {
-        "position": [0, 0]
+        "position": [-224, -110]
       }
     }
   },

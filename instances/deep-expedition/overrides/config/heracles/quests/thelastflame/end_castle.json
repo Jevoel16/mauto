@@ -6,15 +6,15 @@
         "id": "minecraft:trial_key"
       }
     },
-    "title": "The Empty Throne",
-    "subtitle": "Optional: enter the End castle",
+    "title": "{\"text\":\"The Empty Throne\"}",
+    "subtitle": "{\"text\":\"Optional: enter the End castle\"}",
     "description": [
       "A castle stands in the empty part of the outer End. Its rooms work like trial chambers: win the fight, take the key, open the vault.",
       "Search the compass for End Castle."
     ],
     "groups": {
       "The Last Flame": {
-        "position": [60, 60]
+        "position": [-164, -110]
       }
     }
   },

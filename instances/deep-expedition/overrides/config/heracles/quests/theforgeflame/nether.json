@@ -6,15 +6,15 @@
         "id": "minecraft:obsidian"
       }
     },
-    "title": "Below the Below",
-    "subtitle": "Enter the Nether",
+    "title": "{\"text\":\"Below the Below\"}",
+    "subtitle": "{\"text\":\"Enter the Nether\"}",
     "description": [
       "The Forge Flame was carried down into the Nether, where nobody would look for a lamp.",
       "Wear one piece of gold armor so piglins leave you alone. Beds and sleeping bags are not safe here."
     ],
     "groups": {
       "The Forge Flame": {
-        "position": [0, 0]
+        "position": [-224, -110]
       }
     }
   },

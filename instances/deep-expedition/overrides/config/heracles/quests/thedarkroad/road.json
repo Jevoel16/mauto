@@ -6,15 +6,15 @@
         "id": "minecraft:dirt_path"
       }
     },
-    "title": "Follow the Road",
-    "subtitle": "Reach a village",
+    "title": "{\"text\":\"Follow the Road\"}",
+    "subtitle": "{\"text\":\"Reach a village\"}",
     "description": [
       "Old roads join the villages, taverns and towers. Press H to see them on the road map.",
       "Walk one until you reach a village. Many have a waystone. Touch it, and you can come back from any other waystone."
     ],
     "groups": {
       "The Dark Road": {
-        "position": [120, 0]
+        "position": [-224, -170]
       }
     }
   },

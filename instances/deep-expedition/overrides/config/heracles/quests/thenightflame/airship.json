@@ -6,12 +6,12 @@
         "id": "minecraft:feather"
       }
     },
-    "title": "Permission to Board",
-    "subtitle": "Optional: climb aboard an airship",
+    "title": "{\"text\":\"Permission to Board\"}",
+    "subtitle": "{\"text\":\"Optional: climb aboard an airship\"}",
     "description": ["Bring blocks to get up and a water bucket to get down."],
     "groups": {
       "The Night Flame": {
-        "position": [60, 60]
+        "position": [-164, -110]
       }
     }
   },

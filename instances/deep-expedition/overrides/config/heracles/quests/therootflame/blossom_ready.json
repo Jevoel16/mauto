@@ -6,8 +6,8 @@
         "id": "minecraft:iron_chestplate"
       }
     },
-    "title": "Before the Root",
-    "subtitle": "Pack for your first boss",
+    "title": "{\"text\":\"Before the Root\"}",
+    "subtitle": "{\"text\":\"Pack for your first boss\"}",
     "description": [
       "The Root Flame lies in a cave at the bottom of the world. The Void Blossom grew around it.",
       "Have these on you and you are ready to go. The reward is a map to the nearest one.",
@@ -15,7 +15,7 @@
     ],
     "groups": {
       "The Root Flame": {
-        "position": [60, 0]
+        "position": [-164, -110]
       }
     }
   },

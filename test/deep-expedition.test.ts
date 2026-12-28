@@ -77,6 +77,15 @@ test('every quest is in a listed chapter, with no two in the same place', async 
   assert.equal(new Set(places).size, places.length);
 });
 
+test('every quest has a title the game can read, and a task it can detect', () => {
+  for (const [id, { display, tasks }] of allQuests) {
+    // Anything but text written as JSON shows up as "New Quest".
+    for (const text of [display.title, display.subtitle]) assert.ok(JSON.parse(text).text, id);
+    // The mod's own check button did nothing in the game.
+    assert.ok(!valuesOf(tasks, 'type').includes('heracles:check'), id);
+  }
+});
+
 test('quests point at loot, goals and places that exist', async () => {
   for (const quest of allQuests.values()) {
     const ids = [

@@ -6,8 +6,8 @@
         "id": "minecraft:lantern"
       }
     },
-    "title": "The Last Lamplighter",
-    "subtitle": "Read this first",
+    "title": "{\"text\":\"The Last Lamplighter\"}",
+    "subtitle": "{\"text\":\"Read this first\"}",
     "description": [
       "## The roads went dark",
       "The Lamplighters kept four flames. While the flames burned, every road in the land was lit.",
@@ -19,7 +19,7 @@
     ],
     "groups": {
       "The Dark Road": {
-        "position": [0, 0]
+        "position": [-344, -170]
       }
     }
   },
@@ -30,8 +30,11 @@
   "dependencies": [],
   "tasks": {
     "ready": {
-      "type": "heracles:check",
-      "title": "I will light the lamps"
+      "type": "heracles:item",
+      "title": "Have your quest book",
+      "item": "heracles:quest_book",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {

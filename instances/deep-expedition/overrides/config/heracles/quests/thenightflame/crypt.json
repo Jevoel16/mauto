@@ -6,14 +6,14 @@
         "id": "minecraft:bone"
       }
     },
-    "title": "Rest Disturbed",
-    "subtitle": "Optional: enter a crypt",
+    "title": "{\"text\":\"Rest Disturbed\"}",
+    "subtitle": "{\"text\":\"Optional: enter a crypt\"}",
     "description": [
       "Some Lamplighters were buried with their soul stars. A crypt visit saves you a lot of hunting."
     ],
     "groups": {
       "The Night Flame": {
-        "position": [0, 60]
+        "position": [-224, -110]
       }
     }
   },

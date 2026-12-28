@@ -6,15 +6,15 @@
         "id": "minecraft:campfire"
       }
     },
-    "title": "A Warm Room",
-    "subtitle": "Optional: find a tavern",
+    "title": "{\"text\":\"A Warm Room\"}",
+    "subtitle": "{\"text\":\"Optional: find a tavern\"}",
     "description": [
       "Taverns stand beside the roads. The keepers remember the Lamplighters.",
       "Trade with the cartographer for maps to other places."
     ],
     "groups": {
       "The Dark Road": {
-        "position": [180, 60]
+        "position": [-164, -110]
       }
     }
   },

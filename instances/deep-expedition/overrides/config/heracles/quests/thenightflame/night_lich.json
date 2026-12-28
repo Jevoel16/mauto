@@ -6,8 +6,8 @@
         "id": "bosses_of_mass_destruction:ancient_anima"
       }
     },
-    "title": "The Night Flame",
-    "subtitle": "Defeat the Night Lich",
+    "title": "{\"text\":\"The Night Flame\"}",
+    "subtitle": "{\"text\":\"Defeat the Night Lich\"}",
     "description": [
       "It teleports away when you get close, so fight it with a bow or spells.",
       "- Use a soul star on each altar. It appears when the fourth one lights.",
@@ -18,7 +18,7 @@
     ],
     "groups": {
       "The Night Flame": {
-        "position": [120, 0]
+        "position": [-104, -170]
       }
     }
   },

@@ -6,8 +6,8 @@
         "id": "bosses_of_mass_destruction:soul_star"
       }
     },
-    "title": "Four Cold Stars",
-    "subtitle": "Gather four soul stars",
+    "title": "{\"text\":\"Four Cold Stars\"}",
+    "subtitle": "{\"text\":\"Gather four soul stars\"}",
     "description": [
       "The Night Lich sleeps until someone lights its four altars. Each altar takes one soul star.",
       "- Every 20th undead you defeat drops one.",
@@ -16,7 +16,7 @@
     ],
     "groups": {
       "The Night Flame": {
-        "position": [60, 0]
+        "position": [-164, -170]
       }
     }
   },

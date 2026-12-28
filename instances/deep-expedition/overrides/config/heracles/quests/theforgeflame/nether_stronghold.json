@@ -6,15 +6,15 @@
         "id": "minecraft:nether_bricks"
       }
     },
-    "title": "Hot Stone",
-    "subtitle": "Enter a Nether stronghold",
+    "title": "{\"text\":\"Hot Stone\"}",
+    "subtitle": "{\"text\":\"Enter a Nether stronghold\"}",
     "description": [
       "There are no roads here, so use the Explorer's Compass you just got. Look for a Fortress or a Nether Keep.",
       "Keep every blaze rod. You need eyes of ender later."
     ],
     "groups": {
       "The Forge Flame": {
-        "position": [60, 0]
+        "position": [-164, -110]
       }
     }
   },

@@ -6,8 +6,8 @@
         "id": "travelersbackpack:standard"
       }
     },
-    "title": "Sleep Anywhere",
-    "subtitle": "Your backpack has a sleeping bag",
+    "title": "{\"text\":\"Sleep Anywhere\"}",
+    "subtitle": "{\"text\":\"Your backpack has a sleeping bag\"}",
     "description": [
       "You do not need to make a bed. Your backpack has a sleeping bag.",
       "- Hold the backpack, right-click and press Equip.",
@@ -16,7 +16,7 @@
     ],
     "groups": {
       "The Dark Road": {
-        "position": [60, 60]
+        "position": [-284, -110]
       }
     }
   },
@@ -27,8 +27,11 @@
   "dependencies": ["wake"],
   "tasks": {
     "worn": {
-      "type": "heracles:check",
-      "title": "My backpack is on"
+      "type": "heracles:item",
+      "title": "Have your backpack",
+      "item": "travelersbackpack:standard",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {

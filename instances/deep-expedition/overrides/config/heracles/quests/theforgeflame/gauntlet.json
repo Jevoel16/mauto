@@ -6,8 +6,8 @@
         "id": "bosses_of_mass_destruction:blazing_eye"
       }
     },
-    "title": "The Forge Flame",
-    "subtitle": "Defeat the Nether Gauntlet",
+    "title": "{\"text\":\"The Forge Flame\"}",
+    "subtitle": "{\"text\":\"Defeat the Nether Gauntlet\"}",
     "description": [
       "Search the compass for Gauntlet Arena. Bring a diamond pickaxe and drink fire resistance.",
       "- Mine one outer block of the carved blackstone to free the hand.",
@@ -20,7 +20,7 @@
     ],
     "groups": {
       "The Forge Flame": {
-        "position": [120, 0]
+        "position": [-104, -110]
       }
     }
   },
