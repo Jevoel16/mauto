@@ -1,6 +1,6 @@
 # Modrinth listing
 
-**Status:** submitted as a public project on 2026-12-28, under review at https://modrinth.com/modpack/deep-expedition. 2.1.1 and five screenshots were added the same day
+**Status:** submitted as a public project on 2026-12-28, under review at https://modrinth.com/modpack/deep-expedition. 2.1.1, five screenshots, an icon and the guide website link were added the same day
 
 Modrinth's [AI policy](https://support.modrinth.com/en/articles/16551575-disclosure-and-usage-of-ai) doesn't allow a public listing when the human part is only ideas, prompting and testing. The page says what Claude made, and the moderators decide. If they say no, ask whether it can be unlisted.
 
@@ -8,23 +8,24 @@ Modrinth's [AI policy](https://support.modrinth.com/en/articles/16551575-disclos
 
 - [ ] Play 2.1.1 from start to finish without commands
 - [ ] Test two players together once Odyssey Quests is newer than 2.0.3, then change the multiplayer warning on the page
-- [ ] Draw an icon by hand, or leave it empty. Don't use the art from the guide website: AI-made images aren't allowed anywhere on the page
 
 ## Fields
 
-| Field       | Value                                                                                                 |
-| ----------- | ----------------------------------------------------------------------------------------------------- |
-| Type        | Modpack                                                                                               |
-| Name        | Deep Expedition                                                                                       |
-| URL         | deep-expedition                                                                                       |
-| Visibility  | Public                                                                                                |
-| Summary     | You are the last lamplighter. Follow the old roads, choose a calling and win back four stolen flames. |
-| License     | Custom: Sprucetrap Source-Available License 1.1, with a link to LICENSE in the repo                   |
-| Source      | https://github.com/Jevoel16/mauto                                                                     |
-| Issues      | https://github.com/Jevoel16/mauto/issues                                                              |
-| File        | build/deep-expedition.mrpack                                                                          |
-| Version     | 2.1.1, beta channel, Minecraft 1.21.1, Fabric                                                         |
-| Disclosures | AI-generated code, AI-generated text                                                                  |
+| Field       | Value                                                                                                             |
+| ----------- | ----------------------------------------------------------------------------------------------------------------- |
+| Type        | Modpack                                                                                                           |
+| Name        | Deep Expedition                                                                                                   |
+| URL         | deep-expedition                                                                                                   |
+| Visibility  | Public                                                                                                            |
+| Summary     | You are the last lamplighter. Follow the old roads, choose a calling and win back four stolen flames.             |
+| License     | Custom: Sprucetrap Source-Available License 1.1, with a link to LICENSE in the repo                               |
+| Source      | https://github.com/Jevoel16/mauto/tree/main/instances/deep-expedition                                             |
+| Issues      | https://github.com/Jevoel16/mauto/issues                                                                          |
+| Wiki        | https://jevoel16.github.io/mauto/                                                                                 |
+| Icon        | build/gallery/icon.png, a crop of the Lich Tower screenshot. Not AI art, which isn't allowed anywhere on the page |
+| File        | build/deep-expedition.mrpack                                                                                      |
+| Version     | 2.1.1, beta channel, Minecraft 1.21.1, Fabric                                                                     |
+| Disclosures | AI-generated code, AI-generated text                                                                              |
 
 The pack links to every other mod on Modrinth, so no other author's files are inside it. The one jar in `overrides/mods` is the pack's own tweaks mod.
 
