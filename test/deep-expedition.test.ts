@@ -367,3 +367,14 @@ test('a checkpoint lights a lamp that cannot block the respawn', async () => {
     for (const line of blocks) assert.match(line, /minecraft:light\[level=\d+\] keep$/);
   }
 });
+
+test('raider camps are on land and spread over the whole world', async () => {
+  // A ring is measured from the middle of the world, and players can start far from it.
+  const { placement } = await readJson(`${own}worldgen/structure_set/raider_camps.json`);
+  assert.equal(placement.type, 'minecraft:random_spread');
+  assert.ok(placement.spacing * 16 < 400);
+  const camp = await readJson(`${own}worldgen/structure/raider_camp.json`);
+  assert.equal(camp.biomes, '#deep_expedition:old_road_land');
+  const land = await readJson(`${own}tags/worldgen/biome/old_road_land.json`);
+  assert.doesNotMatch(JSON.stringify(land), /ocean|river/);
+});

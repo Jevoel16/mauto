@@ -148,6 +148,14 @@ I had Claude play it on 2026-12-28 in four new worlds, with commands to jump bet
 | Making a world took about 3 minutes                  | About 1 minute, by planning roads over a smaller area          |
 | The victory text was wider than the screen           | Smaller text                                                   |
 
+## Changes in 3.2.1
+
+I had Claude play 3.2.0 and 3.2.1 on 2026-12-31, with commands to move around. The arrow, the pillar of light, the lamps, coming back after a death, the kill count, the reward and the step to stop 2 all worked. Stops 2 to 11 and rebirth haven't been played.
+
+| Found                                                        | Fixed                                                                                                             |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
+| The raider camp stood in the sea, 434 blocks from the player | Camps are only on land, about one in every 384 by 384 blocks, instead of in a ring around the middle of the world |
+
 ## Changes in 3.2.0
 
 A lamp lights up at each checkpoint. It is a display with an invisible light block, so it never blocks the way or the respawn. Lamps stay lit, and a new one isn't placed within 4 blocks of another. Not played yet.
@@ -156,16 +164,16 @@ A lamp lights up at each checkpoint. It is a display with an invisible light blo
 
 I played 3.0.0. These fixes haven't been played yet.
 
-| Found or asked for                          | Now                                                                                           |
-| ------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| The first stop looked reached from anywhere | A missing start value is set. The arrow shows, and comes back if you walk away                |
-| The first camp was 830 blocks away          | A camp 130 to 250 blocks from the middle of the world, with a pillar of light above each stop |
-| Kills didn't count                          | Same cause. Kills within 48 blocks of the stop count too                                      |
-| Hardcore worlds end at the first death      | A player with a checkpoint comes back in survival                                             |
-| Difficulty                                  | Easy: 25% less monster and boss health. Hard: 25% more. Damage was already Minecraft's job    |
-| Changing the difficulty                     | Asks first, then resets everyone. Peaceful is refused                                         |
-| The map showed every animal                 | Only hostile mobs and players                                                                 |
-| No icon in the launcher                     | `icon.png` in the pack. The Modrinth App uses it                                              |
+| Found or asked for                          | Now                                                                                            |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| The first stop looked reached from anywhere | A missing start value is set. The arrow shows, and comes back if you walk away                 |
+| The first camp was 830 blocks away          | A camp near the middle of the world (changed in 3.2.1), with a pillar of light above each stop |
+| Kills didn't count                          | Same cause. Kills within 48 blocks of the stop count too                                       |
+| Hardcore worlds end at the first death      | A player with a checkpoint comes back in survival                                              |
+| Difficulty                                  | Easy: 25% less monster and boss health. Hard: 25% more. Damage was already Minecraft's job     |
+| Changing the difficulty                     | Asks first, then resets everyone. Peaceful is refused                                          |
+| The map showed every animal                 | Only hostile mobs and players                                                                  |
+| No icon in the launcher                     | `icon.png` in the pack. The Modrinth App uses it                                               |
 
 **Lite:** [deep-expedition-lite](../deep-expedition-lite/brief.md) is the same game with 45 files instead of 64.
 
