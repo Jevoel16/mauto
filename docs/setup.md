@@ -19,7 +19,7 @@ The app downloads the mods, Fabric and the right Java version for each instance.
 node src/cli.ts build template
 ```
 
-In the app, press **+**, import from file and choose `build\template.mrpack`. Start it and make a world. In survival, smelting rotten flesh gives leather. That recipe comes from the template's own tweak, so if it works, both halves of mauto do.
+In the app, press **+**, import from file and choose `build\MautoTemplate-v1.0.0.mrpack`. Start it and make a world. In survival, smelting rotten flesh gives leather. That recipe comes from the template's own tweak, so if it works, both halves of mauto do.
 
 ## 4. The skill
 

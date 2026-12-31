@@ -5,7 +5,7 @@ import { parseArgs } from 'node:util';
 import { AppError } from './errors.ts';
 import { checkName, parseInstance, type Instance } from './instance.ts';
 import { api, search, type SearchType } from './modrinth.ts';
-import { buildPack, type Files } from './pack.ts';
+import { buildPack, packFileName, type Files } from './pack.ts';
 import { resolve, type Lock } from './resolve.ts';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -14,7 +14,7 @@ const USAGE = `mauto <command>
   search <words> [--type mod|resourcepack|shader] [--mc 1.21.1] [--limit 10]
   new <name>      copy template/ to instances/<name>/
   lock <name>     pick versions and dependencies on Modrinth
-  build <name>    write build/<name>.mrpack`;
+  build <name>    write build/<Title>-v<version>.mrpack`;
 
 function folderOf(name: string): string {
   const folder = name === 'template' ? join(ROOT, name) : join(ROOT, 'instances', name);
@@ -96,7 +96,7 @@ async function runBuild(name: string): Promise<void> {
     await readFiles(join(folder, 'tweaks')),
   );
   await mkdir(join(ROOT, 'build'), { recursive: true });
-  const output = join(ROOT, 'build', `${name}.mrpack`);
+  const output = join(ROOT, 'build', packFileName(instance));
   await writeFile(output, pack);
   const megabytes = lock.files.reduce((sum, file) => sum + file.size, 0) / 1e6;
   console.log(`Wrote ${output}`);

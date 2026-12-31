@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { strFromU8, strToU8, unzipSync } from 'fflate';
-import { buildPack } from '../src/pack.ts';
+import { buildPack, packFileName } from '../src/pack.ts';
 import { resolve } from '../src/resolve.ts';
 import { fakeApi, instance, version } from './helpers.ts';
 
@@ -53,4 +53,10 @@ test('checks tweaks: folder, JSON and Fabric API', async () => {
   assert.throws(() => build({ 'data/sky/recipe/a.json': strToU8('{') }), /not valid JSON/);
   const { lock: empty } = await resolve(instance(), fakeApi([]));
   assert.throws(() => buildPack('sky', instance(), empty, {}, recipe), /needs Fabric API/);
+});
+
+test('the file name has the title and version, and no characters Windows rejects', () => {
+  assert.equal(packFileName(sky), 'SkyFarm-v1.0.0.mrpack');
+  const odd = instance({ title: "the miner's end: part 2", version: '1.0/beta' });
+  assert.equal(packFileName(odd), 'TheMinersEndPart2-v1.0-beta.mrpack');
 });

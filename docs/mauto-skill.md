@@ -73,7 +73,7 @@ Lessons from building:
 
 ## 4. Build and check
 
-1. Run `build <name>`. It writes `build/<name>.mrpack`.
+1. Run `build <name>`. It writes `build/<Title>-v<version>.mrpack`, e.g. `DeepExpedition-v2.1.2.mrpack`.
 2. Give the user the file: open the Modrinth App, press **+**, then import from file.
 3. Ask them to make a new world and play the first ten minutes from the brief.
 4. If the game crashes, ask for the log from the instance's **Logs** tab. Find the first error, not the last. Fix, `lock`, `build`, and have them import it again.

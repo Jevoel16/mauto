@@ -23,7 +23,7 @@ Modrinth's [AI policy](https://support.modrinth.com/en/articles/16551575-disclos
 | Issues      | https://github.com/Jevoel16/mauto/issues                                                                          |
 | Wiki        | https://jevoel16.github.io/mauto/                                                                                 |
 | Icon        | build/gallery/icon.png, a crop of the Lich Tower screenshot. Not AI art, which isn't allowed anywhere on the page |
-| File        | build/deep-expedition.mrpack                                                                                      |
+| File        | build/DeepExpedition-v<version>.mrpack                                                                            |
 | Version     | 2.1.1, beta channel, Minecraft 1.21.1, Fabric                                                                     |
 | Disclosures | AI-generated code, AI-generated text                                                                              |
 

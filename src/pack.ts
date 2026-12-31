@@ -39,6 +39,13 @@ export function buildTweaks(name: string, instance: Instance, tweaks: Files): Ui
   return zipSync({ 'fabric.mod.json': json(mod), ...tweaks }, ZIP_OPTIONS);
 }
 
+/** The pack's file name, e.g. DeepExpedition-v2.1.2.mrpack. */
+export function packFileName({ title, version }: Instance): string {
+  const words = title.replace(/['’]/g, '').match(/[\p{L}\p{N}]+/gu) ?? ['Pack'];
+  const name = words.map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join('');
+  return `${name}-v${version.replace(/[^\w.+-]/g, '-')}.mrpack`;
+}
+
 /** Builds the .mrpack: links to the Modrinth files, plus our own files under overrides/. */
 export function buildPack(
   name: string,
