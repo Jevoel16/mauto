@@ -148,6 +148,10 @@ I had Claude play it on 2026-12-28 in four new worlds, with commands to jump bet
 | Making a world took about 3 minutes                  | About 1 minute, by planning roads over a smaller area          |
 | The victory text was wider than the screen           | Smaller text                                                   |
 
+## Changes in 3.2.0
+
+A lamp lights up at each checkpoint. It is a display with an invisible light block, so it never blocks the way or the respawn. Lamps stay lit, and a new one isn't placed within 4 blocks of another. Not played yet.
+
 ## Changes in 3.1.0
 
 I played 3.0.0. These fixes haven't been played yet.

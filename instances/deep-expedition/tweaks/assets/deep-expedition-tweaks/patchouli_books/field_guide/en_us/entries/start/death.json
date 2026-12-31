@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "You keep your items and levels when you die, and you come back at your last checkpoint.$(br2)You get a checkpoint near each stop, another inside, and one for every 5 monsters you defeat there."
+      "text": "You keep your items and levels when you die, and you come back at the last lamp you lit.$(br2)A lamp lights up near each stop, inside it, and after every 5 monsters there."
     },
     {
       "type": "patchouli:text",

@@ -357,3 +357,13 @@ test('Lite has the same version and never needs a mod it left out', async () => 
     }
   }
 });
+
+test('a checkpoint lights a lamp that cannot block the respawn', async () => {
+  const save = await readFile(`${own}function/path/save.mcfunction`, 'utf8');
+  assert.match(save, /spawnpoint @s ~ ~ ~\n[^]*function deep_expedition:path\/light_lamp/);
+  for (const name of ['light_lamp', 'place_lamp']) {
+    const lines = await readFile(`${own}function/path/${name}.mcfunction`, 'utf8');
+    const blocks = [...lines.matchAll(/^setblock .+$/gm)].map(([line]) => line);
+    for (const line of blocks) assert.match(line, /minecraft:light\[level=\d+\] keep$/);
+  }
+});
