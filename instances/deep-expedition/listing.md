@@ -1,13 +1,15 @@
 # Modrinth listing
 
-**Status:** submitted as a public project on 2026-12-28, under review at https://modrinth.com/modpack/deep-expedition. 2.1.1, five screenshots, an icon and the guide website link were added the same day. 3.2.0 and a new description were added on 2026-12-31. The five screenshots are still from 2.1.1
+**Status:** submitted as a public project on 2026-12-28, under review at https://modrinth.com/modpack/deep-expedition. 2.1.1, five screenshots, an icon and the guide website link were added the same day. 3.2.0 and a new description were added on 2026-12-31. Five new screenshots, taken by Claude in the game on 3.2.1, were added the same day
 
 Modrinth's [AI policy](https://support.modrinth.com/en/articles/16551575-disclosure-and-usage-of-ai) doesn't allow a public listing when the human part is only ideas, prompting and testing. The page says what Claude made, and the moderators decide. If they say no, ask whether it can be unlisted.
 
 ## Still to do
 
 - [ ] Play 3.2.0 from start to finish without commands, then update the testing note on the page
-- [ ] Replace the screenshots: flame arrow, pillar of light, checkpoint lamp, raider camp and the new quest screen
+- [ ] Remove the old picture "The quest chapters" (moved to the end for now)
+- [ ] Publish 3.2.1, which puts raider camps on land
+- [ ] Submit [Deep Expedition Lite](https://modrinth.com/modpack/deep-expedition-lite) for review. It is a complete draft with 3.2.0
 - [ ] Test two players together once Odyssey Quests is newer than 2.0.3, then change the multiplayer warning on the page
 
 ## Fields
