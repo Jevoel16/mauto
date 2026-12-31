@@ -6,7 +6,7 @@ For pack version 3.2.1 on Minecraft 1.21.1, a beta. Four bosses took the flames 
 
 ## Install
 
-1. Pick a pack. **Deep Expedition** is the full one, for computers that can give the game 4 GB. **Deep Expedition Lite** has the same path and bosses with fewer mods and Minecraft's own terrain. I aim for 2 to 3 GB with it, but haven't measured it.
+1. Pick a pack. **Deep Expedition** is the full one, for computers that can give the game 4 GB. **Deep Expedition Lite** has the same path and bosses with fewer mods and Minecraft's own terrain. It needs 2 GB, and 3 GB gives it some room.
 2. Download its `.mrpack` file from the [latest release](https://github.com/Jevoel16/mauto/releases/latest). In the Modrinth App, press **+**, import from file and choose it. The pack also has a [Modrinth page](https://modrinth.com/modpack/deep-expedition), but it's still under review and may not open yet.
 3. Set the memory in the instance's settings.
 4. Start the game once, close it and start it again. Class weapons and armor only turn up in chests from the second start.

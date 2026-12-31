@@ -7,7 +7,7 @@ Modrinth's [AI policy](https://support.modrinth.com/en/articles/16551575-disclos
 ## Still to do
 
 - [ ] Play 3.2.1 from start to finish without commands, then update the testing note on the page
-- [ ] Measure how much memory Lite needs
+- [x] Measure how much memory Lite needs: 2 GB, see its [brief](../deep-expedition-lite/brief.md#memory)
 - [ ] Test two players together once Odyssey Quests is newer than 2.0.3, then change the multiplayer warning on the page
 
 ## Fields
