@@ -24,7 +24,7 @@ Every player has one path. An arrow of flames on the ground points to the next s
 
 | Stop | Place             | Cleared by  | Reward worth noting             |
 | ---- | ----------------- | ----------- | ------------------------------- |
-| 1    | Raider camp       | 8 monsters  | Iron, shield                    |
+| 1    | Raider camp       | 5 monsters  | Iron, shield                    |
 | 2    | Crypt             | 12 monsters | Axe and bucket for the boss     |
 | 3    | Void Blossom      | The boss    | 6 diamonds                      |
 | 4    | Great dungeon     | 20 monsters | Obsidian and flint for a portal |
@@ -148,9 +148,26 @@ I had Claude play it on 2026-12-28 in four new worlds, with commands to jump bet
 | Making a world took about 3 minutes                  | About 1 minute, by planning roads over a smaller area          |
 | The victory text was wider than the screen           | Smaller text                                                   |
 
+## Changes in 3.1.0
+
+I played 3.0.0. These fixes haven't been played yet.
+
+| Found or asked for                          | Now                                                                                           |
+| ------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| The first stop looked reached from anywhere | A missing start value is set. The arrow shows, and comes back if you walk away                |
+| The first camp was 830 blocks away          | A camp 130 to 250 blocks from the middle of the world, with a pillar of light above each stop |
+| Kills didn't count                          | Same cause. Kills within 48 blocks of the stop count too                                      |
+| Hardcore worlds end at the first death      | A player with a checkpoint comes back in survival                                             |
+| Difficulty                                  | Easy: 25% less monster and boss health. Hard: 25% more. Damage was already Minecraft's job    |
+| Changing the difficulty                     | Asks first, then resets everyone. Peaceful is refused                                         |
+| The map showed every animal                 | Only hostile mobs and players                                                                 |
+| No icon in the launcher                     | `icon.png` in the pack. The Modrinth App uses it                                              |
+
+**Lite:** [deep-expedition-lite](../deep-expedition-lite/brief.md) is the same game with 45 files instead of 64.
+
 ## Changes in 3.0.0
 
-None of this has been played yet.
+Played once, for the first ten minutes.
 
 | Asked for                               | Now                                                              |
 | --------------------------------------- | ---------------------------------------------------------------- |

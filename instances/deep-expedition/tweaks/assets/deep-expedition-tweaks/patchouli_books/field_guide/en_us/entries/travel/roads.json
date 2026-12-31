@@ -8,5 +8,6 @@
       "type": "patchouli:text",
       "text": "Roads join villages, taverns, towers and the larger dungeons. Follow the lamps. Road signs say how far the next place is.$(br2)Roads are built as you explore, so a new one can take a moment to appear."
     }
-  ]
+  ],
+  "flag": "mod:roadweaver"
 }

@@ -12,5 +12,8 @@ execute if score #found de.n matches 0 run return run tellraw @s [{"text":"Nothi
 scoreboard players operation @s de.x = #x de.n
 scoreboard players operation @s de.z = #z de.n
 scoreboard players set @s de.status 1
-tellraw @s [{"text":"Next stop: ","color":"yellow"},{"storage":"deep_expedition:path","nbt":"now.name","color":"gold","bold":true},{"text":". Follow the flame arrow."}]
+tellraw @s [{"text":"Next stop: ","color":"yellow"},{"storage":"deep_expedition:path","nbt":"now.name","color":"gold","bold":true},{"text":" at x "},{"score":{"name":"@s","objective":"de.x"},"color":"gold"},{"text":", z "},{"score":{"name":"@s","objective":"de.z"},"color":"gold"},{"text":". Follow the flame arrow to the pillar of light."}]
+title @s times 10 60 10
+title @s subtitle {"text":"Follow the flame arrow","color":"yellow"}
+title @s title {"storage":"deep_expedition:path","nbt":"now.name","color":"gold"}
 playsound minecraft:block.note_block.bell master @s

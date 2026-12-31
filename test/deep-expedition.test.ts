@@ -254,6 +254,7 @@ test('the path statuses only change where docs/state-machines.md says', async ()
   assert.deepEqual(changes.sort(), [
     'path/arrived 3',
     'path/begin 0',
+    'path/check_lost 1',
     'path/clear_one 0',
     'path/finish 4',
     'path/seek 1',
@@ -272,7 +273,7 @@ test('rebirth is only offered after the last stop, and asks before it resets any
   assert.match(offer, /rebirth matches 1 run function deep_expedition:rebirth\/ask/);
   assert.match(offer, /rebirth matches 2 run return run function deep_expedition:rebirth\/do/);
 
-  const reset = await readFile(`${own}function/rebirth/do.mcfunction`, 'utf8');
+  const reset = await readFile(`${own}function/rebirth/reset.mcfunction`, 'utf8');
   for (const { id, boss } of stops) {
     assert.ok(reset.includes(`only deep_expedition:path/${id}\n`), id);
     if (boss) assert.ok(reset.includes(`only deep_expedition:${boss}\n`), boss);
@@ -284,4 +285,75 @@ test('rebirth is only offered after the last stop, and asks before it resets any
 
 test('players keep their items when they die', async () => {
   assert.match(setup, /^gamerule keepInventory true$/m);
+});
+
+test('a new player starts with every score the path compares', async () => {
+  // A score without a value fails every "matches", which once made each stop look reached.
+  const begin = await readFile(`${own}function/path/begin.mcfunction`, 'utf8');
+  for (const score of ['stage', 'status', 'wait', 'kills', 'here', 'inside', 'save', 'rebirth']) {
+    assert.match(begin, new RegExp(`players set @s de\\.${score} \\d`), score);
+  }
+});
+
+test('changing the difficulty asks first and then resets everyone', async () => {
+  const read = (name: string) => readFile(`${own}function/difficulty/${name}.mcfunction`, 'utf8');
+  const watch = await read('watch');
+  assert.ok(watch.indexOf('difficulty/set') < watch.indexOf('difficulty/ask'));
+  assert.doesNotMatch(watch, /#run/);
+  assert.match(await read('ask'), /Warning: this resets everyone's progress/);
+  assert.match(
+    await read('wait'),
+    /new_difficulty=1\}\] run return run function \S+difficulty\/change/,
+  );
+  assert.match(await read('change'), /players add #run de\.n 1/);
+  assert.match(await read('reset_player'), /function deep_expedition:rebirth\/reset/);
+});
+
+test('the map shows hostile mobs and players, not animals or items', async () => {
+  const radar = await readJson(
+    `${root}overrides/config/xaero/minimap/default_radar_categories_client.json`,
+  );
+  type Category = {
+    name: string;
+    settingOverrides: { displayed?: boolean };
+    subCategories: Category[];
+  };
+  const hidden = (node: Category): string[] => [
+    ...(node.settingOverrides.displayed === false ? [node.name.split('category_')[1]!] : []),
+    ...node.subCategories.flatMap(hidden),
+  ];
+  assert.deepEqual(hidden(radar).sort(), ['friendly', 'items', 'other_entities']);
+});
+
+test('the packs have an icon for the launcher', async () => {
+  const icon = await readFile(`${root}overrides/icon.png`);
+  assert.equal(icon.subarray(1, 4).toString(), 'PNG');
+});
+
+test('Lite has the same version and never needs a mod it left out', async () => {
+  const lite = 'instances/deep-expedition-lite/';
+  const [full, small] = [
+    await readJson(`${root}instance.json`),
+    await readJson(`${lite}instance.json`),
+  ];
+  assert.equal(small.version, full.version);
+  assert.equal(small.base, 'deep-expedition');
+  assert.deepEqual(
+    small.mods.filter((mod: string) => !full.mods.includes(mod)),
+    [],
+  );
+
+  const missing =
+    /"(terralith|tectonic|bettermineshafts|mns|mvs|towns_and_towers|roadweaver|simplyswords):/;
+  const files = async (folder: string) =>
+    (await readdir(folder, { recursive: true })).filter((file) => file.endsWith('.json'));
+  for (const part of ['tweaks/', 'overrides/']) {
+    const own = new Set(await files(lite + part));
+    for (const file of new Set([...own, ...(await files(root + part))])) {
+      // Tags mark each place as optional, so a missing mod is fine there.
+      if (/[\\/]tags[\\/]/.test(file)) continue;
+      const text = await readFile((own.has(file) ? lite : root) + part + file, 'utf8');
+      assert.doesNotMatch(text, missing, file);
+    }
+  }
 });

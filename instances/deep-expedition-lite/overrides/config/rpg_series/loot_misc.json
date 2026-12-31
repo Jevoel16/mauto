@@ -1,0 +1,149 @@
+{
+  "injectors": {},
+  "regex_injectors": {
+    "^(mns:vaults/|mvs:(rare$|crystal$|.*(treasure|_rare)))": {
+      "rolls": 0.5,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "id": "minecraft:diamond_sword",
+          "weight": 30,
+          "enchant": {
+            "min_power": 10,
+            "max_power": 25,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "minecraft:diamond_axe",
+          "weight": 30,
+          "enchant": {
+            "min_power": 10,
+            "max_power": 25,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "waystones:warp_scroll",
+          "weight": 20
+        },
+        {
+          "id": "bosses_of_mass_destruction:soul_star",
+          "weight": 20
+        },
+        {
+          "id": "#rpg_series:loot_tier/tier_2_weapons",
+          "weight": 2
+        },
+        {
+          "id": "#rpg_series:loot_tier/tier_2_armors",
+          "weight": 2
+        }
+      ]
+    },
+    "^mvs:(?!.*(barrel|supply|supplies|food|kitchen|meat|fishing|vegitarian|trash|bookshelf|garden|water|banner|dispenser|empty|bench|stable|flower|cart(s|$)|pond|dirty))": {
+      "rolls": 0.35,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "id": "minecraft:iron_sword",
+          "weight": 30,
+          "enchant": {
+            "min_power": 5,
+            "max_power": 15,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "minecraft:iron_axe",
+          "weight": 30,
+          "enchant": {
+            "min_power": 5,
+            "max_power": 15,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "waystones:warp_scroll",
+          "weight": 20
+        },
+        {
+          "id": "minecraft:lantern",
+          "weight": 20
+        },
+        {
+          "id": "#rpg_series:loot_tier/tier_1_weapons",
+          "weight": 2
+        },
+        {
+          "id": "#rpg_series:loot_tier/tier_1_armors",
+          "weight": 2
+        }
+      ]
+    },
+    "^(dungeons_arise|nova_structures|mns):(?!.*(barrel|supply|supplies|food|kitchen|meat|fishing|vegitarian|trash|bookshelf|garden|water|banner|dispenser|empty|bench|stable|flower|cart(s|$)|pond|dirty))chests/.*(treasure|tresure|vault|greater_loot|heart_loot|elite|epic)": {
+      "rolls": 0.35,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "id": "minecraft:diamond_sword",
+          "weight": 30,
+          "enchant": {
+            "min_power": 10,
+            "max_power": 25,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "minecraft:diamond_axe",
+          "weight": 30,
+          "enchant": {
+            "min_power": 10,
+            "max_power": 25,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "waystones:warp_scroll",
+          "weight": 20
+        },
+        {
+          "id": "bosses_of_mass_destruction:soul_star",
+          "weight": 20
+        }
+      ]
+    },
+    "^(dungeons_arise|nova_structures|mns|betterdungeons):(?!.*(barrel|supply|supplies|food|kitchen|meat|fishing|vegitarian|trash|bookshelf|garden|water|banner|dispenser|empty|bench|stable|flower|cart(s|$)|pond|dirty))(.*/)?chests/": {
+      "rolls": 0.2,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "id": "minecraft:iron_sword",
+          "weight": 30,
+          "enchant": {
+            "min_power": 5,
+            "max_power": 15,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "minecraft:iron_axe",
+          "weight": 30,
+          "enchant": {
+            "min_power": 5,
+            "max_power": 15,
+            "allow_treasure": false
+          }
+        },
+        {
+          "id": "waystones:warp_scroll",
+          "weight": 20
+        },
+        {
+          "id": "minecraft:lantern",
+          "weight": 20
+        }
+      ]
+    }
+  }
+}

@@ -24,6 +24,21 @@ Each player has their own path. The status is the `de.status` score, and `de.sta
 | seeking    | That was stop 11                                      | finished | `path/finish`     |
 | finished   | `/trigger rebirth`, then a yes                        | seeking  | `rebirth/restart` |
 
+A player who is outside the stop and 160 blocks or more from it goes from arrived or raid back to travel (`path/check_lost`), so the arrow returns.
+
 Everything else is ignored. `/trigger rebirth` only works in finished: the game refuses it until `rebirth/offer` turns it on. In the wrong dimension the status stays the same and the player sees where to go.
 
 To change a stop, edit its line in `path/setup.mcfunction`. Its places are in two files that must match: `tags/worldgen/structure/stop/` for the search and `predicate/stop/` for "is the player inside". A test compares them.
+
+## Changing the difficulty
+
+One for the whole world, in `function/difficulty/`. `#chosen` is the difficulty the world is on. `#window` counts down the seconds a question stays open.
+
+| State   | Event                               | To      | What happens                                             |
+| ------- | ----------------------------------- | ------- | -------------------------------------------------------- |
+| settled | Someone picks another difficulty    | asking  | The old one is put back, and everyone sees the warning   |
+| settled | Someone picks Peaceful              | settled | The old one is put back                                  |
+| asking  | A player clicks Change it and reset | settled | The new one is set, and every player's progress is reset |
+| asking  | 60 seconds pass                     | settled | Nothing changes                                          |
+
+Players who are offline are reset when they join: `#run` goes up with each change, and a player whose `de.run` is different gets the reset.

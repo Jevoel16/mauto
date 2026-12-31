@@ -1,6 +1,10 @@
 {
   "values": [
     {
+      "id": "deep_expedition:raider_camp",
+      "required": false
+    },
+    {
       "id": "minecraft:pillager_outpost",
       "required": false
     },

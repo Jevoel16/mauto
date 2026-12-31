@@ -1,0 +1,16 @@
+{
+  "name": "Difficulty",
+  "icon": "minecraft:iron_sword",
+  "category": "deep-expedition-tweaks:start",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l)Easy$(): monsters and bosses have 25% less health and hit softer.$(li)$(l)Normal$(): the usual.$(li)$(l)Hard$(): 25% more health, and they hit harder."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You can change it in the options menu. The game asks first, because a change resets everyone's progress.$(br2)Peaceful is not allowed. It has no monsters to defeat."
+    }
+  ]
+}

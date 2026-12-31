@@ -71,6 +71,10 @@ Lessons from building:
 - Structure tags may not be loaded yet when predicates are, so list the structure IDs in the predicate itself.
 - `trinkets set <group> <slot> 0 <item>` equips an item for the player. Players missed the small Equip button of Traveler's Backpack.
 - A dungeon goal needs a second way to finish, such as a quiet minute inside. Not every dungeon has enough monsters.
+- Give every score a start value. `matches` fails on a score that isn't set, and `unless` or a missing `return` then runs the wrong branch.
+- After a playtest, copy `data/scoreboard.dat` and `logs/latest.log` from the user's instance and read them. The scores show which step is stuck.
+- For a lighter version of a pack, make a second instance with `"base": "<name>"`. It takes the base's `overrides/` and `tweaks/`, and its own files win. Predicates fail when they name a structure of a missing mod, so give Lite its own copies.
+- `overrides/icon.png` becomes the icon in the Modrinth App.
 - Mods can greet the player in chat. Look for a setting that turns it off, then write the pack's own welcome with `tellraw`.
 - When clicks do nothing in a game window, look for another window on top before blaming a mod.
 - A kill goal only counts for the last hit. Give the win to everyone nearby with a reward function.

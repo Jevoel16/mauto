@@ -1,0 +1,12 @@
+{
+  "condition": "minecraft:location_check",
+  "predicate": {
+    "structures": [
+      "deep_expedition:raider_camp",
+      "minecraft:pillager_outpost",
+      "dungeons_arise:illager_campsite",
+      "dungeons_arise:illager_windmill",
+      "nova_structures:illager_camp"
+    ]
+  }
+}

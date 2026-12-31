@@ -2,6 +2,7 @@
   "condition": "minecraft:location_check",
   "predicate": {
     "structures": [
+      "deep_expedition:raider_camp",
       "betterdungeons:skeleton_dungeon",
       "betterdungeons:small_dungeon",
       "betterdungeons:spider_dungeon",

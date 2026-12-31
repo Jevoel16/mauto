@@ -2,6 +2,7 @@
   "condition": "minecraft:location_check",
   "predicate": {
     "structures": [
+      "deep_expedition:raider_camp",
       "minecraft:pillager_outpost",
       "towns_and_towers:exclusives/pillager_outpost_classic",
       "towns_and_towers:exclusives/pillager_outpost_iberian",

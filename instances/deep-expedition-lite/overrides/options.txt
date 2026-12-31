@@ -1,0 +1,13 @@
+version:3955
+key_gui.xaero_new_waypoint:key.keyboard.n
+key_key.travelersbackpack.cycle_tool:key.keyboard.v
+key_key.heracles.open_quests:key.keyboard.u
+key_gui.xaero_waypoints_key:key.keyboard.j
+key_key.puffish_skills.open:key.keyboard.k
+renderDistance:6
+simulationDistance:5
+graphicsMode:0
+mipmapLevels:2
+entityDistanceScaling:0.75
+particles:0
+biomeBlendRadius:1

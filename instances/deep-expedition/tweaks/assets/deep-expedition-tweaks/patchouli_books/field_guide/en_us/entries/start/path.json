@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "There are 11 stops, always in the same order. A flame arrow on the ground points to the next one, and the text above your hotbar shows how far it is.$(br2)Clear a stop to get items and a skill point."
+      "text": "There are 11 stops, always in the same order. A flame arrow points to the next one, and a pillar of light marks it from far away. The text above your hotbar shows the distance.$(br2)Clear a stop to get items and a skill point."
     },
     {
       "type": "patchouli:text",

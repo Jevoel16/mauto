@@ -1,0 +1,11 @@
+{
+  "condition": "minecraft:location_check",
+  "predicate": {
+    "structures": [
+      "nova_structures:nether_keep",
+      "nova_structures:piglin_donjon",
+      "minecraft:fortress",
+      "minecraft:bastion_remnant"
+    ]
+  }
+}

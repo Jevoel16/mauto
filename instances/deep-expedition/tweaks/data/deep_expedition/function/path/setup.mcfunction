@@ -14,13 +14,16 @@ scoreboard objectives add de.home_x dummy
 scoreboard objectives add de.home_y dummy
 scoreboard objectives add de.home_z dummy
 scoreboard objectives add de.n dummy
+scoreboard objectives add de.run dummy
 scoreboard objectives add de.rebirth dummy
 scoreboard objectives add de.deaths deathCount
 scoreboard objectives add rebirth trigger
+scoreboard objectives add new_difficulty trigger
+execute unless score #run de.n matches 0.. run scoreboard players set #run de.n 0
 gamerule keepInventory true
 
 data modify storage deep_expedition:path arrows set value {0:"↑",1:"↗",2:"→",3:"↘",4:"↓",5:"↙",6:"←",7:"↖"}
-data modify storage deep_expedition:path stops.1 set value {"id":"raiders","name":"the Raider Camp","dimension":"minecraft:overworld","kills":8,"hint":"Go back to the Overworld"}
+data modify storage deep_expedition:path stops.1 set value {"id":"raiders","name":"the Raider Camp","dimension":"minecraft:overworld","kills":5,"hint":"Go back to the Overworld"}
 data modify storage deep_expedition:path stops.2 set value {"id":"crypt","name":"the Crypt","dimension":"minecraft:overworld","kills":12,"hint":"Go back to the Overworld"}
 data modify storage deep_expedition:path stops.3 set value {"id":"void_blossom","name":"the Void Blossom","dimension":"minecraft:overworld","boss":"void_blossom","hint":"Go back to the Overworld"}
 data modify storage deep_expedition:path stops.4 set value {"id":"great_dungeon","name":"the Great Dungeon","dimension":"minecraft:overworld","kills":20,"hint":"Go back to the Overworld"}
