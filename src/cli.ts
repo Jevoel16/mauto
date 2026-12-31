@@ -88,12 +88,17 @@ async function runBuild(name: string): Promise<void> {
   if (!existsSync(lockPath)) throw new AppError(`Nothing locked yet. Run: lock ${name}`);
   const instance = await readInstance(folder);
   const lock = JSON.parse(await readFile(lockPath, 'utf8')) as Lock;
+  // Files of the instance itself win over the same files in its base.
+  const readBoth = async (part: string): Promise<Files> => ({
+    ...(instance.base ? await readFiles(join(folderOf(instance.base), part)) : {}),
+    ...(await readFiles(join(folder, part))),
+  });
   const pack = buildPack(
     name,
     instance,
     lock,
-    await readFiles(join(folder, 'overrides')),
-    await readFiles(join(folder, 'tweaks')),
+    await readBoth('overrides'),
+    await readBoth('tweaks'),
   );
   await mkdir(join(ROOT, 'build'), { recursive: true });
   const output = join(ROOT, 'build', packFileName(instance));

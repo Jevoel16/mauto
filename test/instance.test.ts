@@ -21,3 +21,9 @@ test('rejects names that could leave the instances folder', () => {
     assert.throws(() => checkName(name), /instance name/);
   }
 });
+
+test('an instance can start from the files of another one', () => {
+  const lite = instance({ base: 'sky-farm' });
+  assert.deepEqual(parseInstance(JSON.stringify(lite)), lite);
+  assert.throws(() => parseInstance(JSON.stringify({ ...lite, base: '../x' })), /instance name/);
+});

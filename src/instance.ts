@@ -8,6 +8,8 @@ export type Instance = {
   version: string;
   summary: string;
   minecraft: string;
+  /** Another instance whose overrides/ and tweaks/ this one starts from. */
+  base?: string;
 } & Record<Kind, string[]>;
 
 const NAME = /^[a-z][a-z0-9-]{1,40}$/;
@@ -43,7 +45,9 @@ export function parseInstance(json: string): Instance {
     }
     return value;
   };
+  if (data.base !== undefined) checkName(text('base'));
   return {
+    ...(data.base === undefined ? {} : { base: text('base') }),
     title: text('title'),
     version: text('version'),
     summary: text('summary'),

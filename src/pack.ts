@@ -82,7 +82,9 @@ export function buildPack(
     if (!lock.files.some((file) => file.slug === 'fabric-api')) {
       throw new AppError('tweaks/ needs Fabric API. Add "fabric-api" to mods in instance.json.');
     }
-    zip[`overrides/mods/${name}-tweaks.jar`] = buildTweaks(name, instance, tweaks);
+    // The base's name stays, because guide books are tied to the ID of the tweaks mod.
+    const id = instance.base ?? name;
+    zip[`overrides/mods/${id}-tweaks.jar`] = buildTweaks(id, instance, tweaks);
   }
   return zipSync(zip, ZIP_OPTIONS);
 }
