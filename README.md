@@ -64,7 +64,7 @@ node src/cli.ts build template
 
 In Claude, describe the game: "make a cozy farming world with seasons and a small village to rebuild". Claude writes the brief, picks the mods, adds what's missing and builds `build/<name>.mrpack`. Import that file in the Modrinth App and press Play.
 
-Playing Deep Expedition, the first pack? The [guide website](https://jevoel16.github.io/mauto/) shows what to do in order and lets you tick off goals. The [full player guide](docs/deep-expedition-guide.md) has every detail. Both cover version 3.2.0, a beta that Modrinth is still reviewing. To play it now, build it with `node src/cli.ts build deep-expedition`. The [brief](instances/deep-expedition/brief.md) explains how the pack was designed.
+Playing Deep Expedition, the first pack? The [guide website](https://jevoel16.github.io/mauto/) shows what to do in order and lets you tick off goals. The [full player guide](docs/deep-expedition-guide.md) has every detail. Both cover version 3.2.1, a beta that Modrinth is still reviewing. To play it now, build it with `node src/cli.ts build deep-expedition`. The [brief](instances/deep-expedition/brief.md) explains how the pack was designed.
 
 <details>
 <summary>Commands</summary>

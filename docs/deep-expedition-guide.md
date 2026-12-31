@@ -1,6 +1,6 @@
 # Deep Expedition: player guide
 
-For pack version 3.2.0 on Minecraft 1.21.1, a beta. Four bosses took the flames that lit every road. You are the last lamplighter: follow the path, clear 11 dungeons and bosses, and win the flames back.
+For pack version 3.2.1 on Minecraft 1.21.1, a beta. Four bosses took the flames that lit every road. You are the last lamplighter: follow the path, clear 11 dungeons and bosses, and win the flames back.
 
 **Contents:** [Install](#install) · [Controls](#controls) · [First ten minutes](#first-ten-minutes) · [The path](#the-path) · [Checkpoints](#checkpoints) · [Difficulty](#difficulty) · [Rebirth](#rebirth) · [Callings and skills](#callings-and-skills) · [Finding places](#finding-places) · [Fighting](#fighting) · [Gear, food and backpack](#gear-food-and-backpack) · [Bosses](#bosses) · [Playing with friends](#playing-with-friends) · [Common problems](#common-problems)
 
@@ -259,4 +259,4 @@ The pack is set up for groups once that works. Each player has their own path, s
 | No start items                            | Install the pack again and make a new world                                                                        |
 | The game crashes                          | [Open an issue](https://github.com/Jevoel16/mauto/issues/new/choose) with the log from the instance's **Logs** tab |
 
-The numbers here come from the pack's and the mods' own files for version 3.2.0. If something in the game is different, open an issue.
+The numbers here come from the pack's and the mods' own files for version 3.2.1. If something in the game is different, open an issue.
