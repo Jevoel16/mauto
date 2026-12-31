@@ -1,0 +1,1 @@
+tellraw @s [{"text":"\nYou finished the path. You can rebirth now. ","color":"yellow"},{"text":"[See what you gain and lose]","color":"gold","bold":true,"clickEvent":{"action":"run_command","value":"/trigger rebirth set 1"}},{"text":"\n"}]

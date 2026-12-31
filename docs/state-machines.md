@@ -1,0 +1,29 @@
+# State machines
+
+## The path in Deep Expedition
+
+Each player has their own path. The status is the `de.status` score, and `de.stage` is the stop from 1 to 11. The functions are in `instances/deep-expedition/tweaks/data/deep_expedition/function/path/`. `second.mcfunction` runs once a second for each player and picks the next step.
+
+| Status | Name     | What the player sees                        |
+| ------ | -------- | ------------------------------------------- |
+| 0      | seeking  | The name of the next stop, once it is found |
+| 1      | travel   | A flame arrow, a direction and the distance |
+| 2      | arrived  | The same, plus whether to go up or down     |
+| 3      | raid     | Monsters defeated, or which boss to defeat  |
+| 4      | finished | How to rebirth                              |
+
+| From       | Event                                                 | To       | Function          |
+| ---------- | ----------------------------------------------------- | -------- | ----------------- |
+| none       | A player's first second in the world                  | seeking  | `path/begin`      |
+| seeking    | A place is found, or a friend already has one         | travel   | `path/seek`       |
+| travel     | Within 40 blocks, or inside. Saves a checkpoint       | arrived  | `path/travel`     |
+| arrived    | Inside the place. Saves a checkpoint                  | raid     | `path/arrived`    |
+| raid       | Enough monsters defeated, or 90 quiet seconds inside  | seeking  | `path/clear_one`  |
+| any of 0-3 | The stop's boss is defeated                           | seeking  | `path/clear_one`  |
+| any of 0-3 | A friend at the same stop within 100 blocks clears it | seeking  | `path/clear_one`  |
+| seeking    | That was stop 11                                      | finished | `path/finish`     |
+| finished   | `/trigger rebirth`, then a yes                        | seeking  | `rebirth/restart` |
+
+Everything else is ignored. `/trigger rebirth` only works in finished: the game refuses it until `rebirth/offer` turns it on. In the wrong dimension the status stays the same and the player sees where to go.
+
+To change a stop, edit its line in `path/setup.mcfunction`. Its places are in two files that must match: `tags/worldgen/structure/stop/` for the search and `predicate/stop/` for "is the player inside". A test compares them.

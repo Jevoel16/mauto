@@ -1,0 +1,2 @@
+execute if data storage deep_expedition:path now.boss run return run title @s actionbar [{"text":"Defeat ","color":"white"},{"storage":"deep_expedition:path","nbt":"now.name","color":"yellow"}]
+title @s actionbar [{"storage":"deep_expedition:path","nbt":"now.name","color":"yellow"},{"text":"  Monsters defeated: ","color":"white"},{"score":{"name":"@s","objective":"de.kills"},"color":"gold"},{"text":" of ","color":"white"},{"storage":"deep_expedition:path","nbt":"now.kills","color":"gold"}]

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(li)Bosses heal if you leave.$(li)Bring golden apples and food.$(li)Camp close by, except in the Nether and the End.$(li)Spend your skill points first.$(li)Everyone within 100 blocks gets the win."
+      "text": "$(li)Bosses heal if you leave.$(li)Bring golden apples and food.$(li)You come back near the boss if you die.$(li)Spend your skill points first.$(li)Everyone within 100 blocks gets the win."
     },
     {
       "type": "patchouli:text",

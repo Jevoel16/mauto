@@ -1,3 +1,7 @@
 {
-  "values": ["deep_expedition:boss_powers", "deep_expedition:start/setup"]
+  "values": [
+    "deep_expedition:path/setup",
+    "deep_expedition:start/setup",
+    "deep_expedition:boss_powers"
+  ]
 }

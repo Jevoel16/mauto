@@ -12,18 +12,43 @@ A mod or a change belongs in the pack when it helps the player do one of these. 
 2. Bring light into the dark.
 3. Get strong enough to win back a flame.
 
-**First ten minutes:** you start with a quest book, a field guide, a backpack with a sleeping bag, a lantern, food and torches. Read the first quest, pick one of six callings, then follow a road to a village.
+**First ten minutes:** you start with a backpack on your back, a quest book, a field guide, a lantern, food and torches. Pick one of six callings, then follow the flame arrow to the first dungeon.
 
-**Main loop:** take a quest, follow the road, clear the place, spend skill points, win a flame.
+**Main loop:** follow the arrow, clear the stop, get items and a skill point, go to the next one.
 
-**Goal:** Void Blossom, Nether Gauntlet, Night Lich, then Obsidilith. Press U for the quests.
+**Goal:** clear all 11 stops, then rebirth: lose your items and levels, keep better base stats and start the path again.
+
+## The path
+
+Every player has one path. An arrow of flames on the ground points to the next stop, and the text above the hotbar shows the direction and distance.
+
+| Stop | Place             | Cleared by  | Reward worth noting             |
+| ---- | ----------------- | ----------- | ------------------------------- |
+| 1    | Raider camp       | 8 monsters  | Iron, shield                    |
+| 2    | Crypt             | 12 monsters | Axe and bucket for the boss     |
+| 3    | Void Blossom      | The boss    | 6 diamonds                      |
+| 4    | Great dungeon     | 20 monsters | Obsidian and flint for a portal |
+| 5    | Nether stronghold | 20 monsters | Fire resistance                 |
+| 6    | Nether Gauntlet   | The boss    | Netherite scrap                 |
+| 7    | Dark keep         | 25 monsters | 4 soul stars for the Lich       |
+| 8    | Night Lich        | The boss    | 16 eyes of ender                |
+| 9    | Stronghold        | 20 monsters | Arrows, golden apples           |
+| 10   | Ender Dragon      | The boss    | Pearls for the gateway          |
+| 11   | Obsidilith        | The boss    | Beacon, netherite               |
+
+- Each stop gives a class skill point. Bosses also give a weapon skill point.
+- A dungeon also counts as cleared after 90 seconds inside with no monster within 32 blocks, so nobody gets stuck.
+- Checkpoints: one near each stop, one inside, and one every 5 monsters. Items and levels are always kept.
+- Rebirth: 2 hearts, 10% damage and 2 XP per monster each time, with no limit. Items in placed chests are not removed.
+
+How it works is in [state-machines.md](../../docs/state-machines.md).
 
 ## What's in it
 
 | Part              | From Modrinth, or a tweak                                                        | Why                                                    |
 | ----------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| Quests            | Odyssey Quests, with 21 quests in 5 chapters written for the pack                | Tells the story and says what to do next               |
-| Field guide       | Patchouli, with 13 entries written for the pack                                  | A book with menus in place of the signed book          |
+| Quests            | Odyssey Quests, with 14 quests in one line, written for the pack                 | Tells the story and says what to do next               |
+| Field guide       | Patchouli, with 15 entries written for the pack                                  | A book with menus in place of the signed book          |
 | Roads             | RoadWeaver, set to join villages, taverns, towers and large dungeons             | The world feels connected, and roads have lamps        |
 | Fast travel       | Waystones                                                                        | No long walk home                                      |
 | Callings          | Wizards, Paladins & Priests, Rogues & Warriors, Archers                          | Magic and a play style from the first minute           |
@@ -35,13 +60,14 @@ A mod or a change belongs in the pack when it helps the player do one of these. 
 | Bosses            | Bosses of Mass Destruction                                                       | Holds the four flames                                  |
 | Boss distance     | Tweak: extra placements for three bosses                                         | See Distances                                          |
 | Boss difficulty   | Override: bosses_of_mass_destruction.json5                                       | See Boss changes                                       |
-| Boss maps         | Tweak: two quest rewards                                                         | A red X on the nearest boss, from any dimension        |
+| The path          | Tweak: functions that find each stop, point to it and hand out the reward        | One clear way forward                                  |
+| Rebirth           | Tweak: functions and permanent attribute bonuses                                 | A reason to play again                                 |
 | Flame powers      | Tweak: a function gives +2 hearts and a bonus per boss                           | Each flame makes the next fight easier                 |
 | Shared wins       | Tweak: five functions                                                            | Everyone within 100 blocks gets the win                |
 | Loot per player   | Lootr                                                                            | Friends don't race for chests                          |
 | Shared loot       | Override: rpg_series/loot_misc.json                                              | See Loot                                               |
 | Light             | LambDynamicLights                                                                | A lantern in your hand lights the way                  |
-| Death             | Gravestones, set not to decay                                                    | Your items wait for you, in the same slots             |
+| Death             | Tweak: keepInventory and checkpoints                                             | You lose nothing and come back at the dungeon          |
 | Backpack and maps | Traveler's Backpack, Xaero's Minimap and World Map, Explorer's Compass           | The compass is now a Nether reward                     |
 | Keys              | KeyVision, options.txt                                                           | Search, a visual keyboard, and no clashes on U, B or Z |
 | Tooltips          | Override: Simply Tooltips turned off                                             | Simply Swords now uses Minecraft's own tooltips        |
@@ -121,6 +147,17 @@ I had Claude play it on 2026-12-28 in four new worlds, with commands to jump bet
 | Controlling hid the visual keyboard                  | Controlling is out                                             |
 | Making a world took about 3 minutes                  | About 1 minute, by planning roads over a smaller area          |
 | The victory text was wider than the screen           | Smaller text                                                   |
+
+## Changes in 3.0.0
+
+None of this has been played yet.
+
+| Asked for                               | Now                                                              |
+| --------------------------------------- | ---------------------------------------------------------------- |
+| The backpack couldn't be equipped       | You start with it on. It uses the back slot in the inventory     |
+| Checkpoints in dungeons and boss fights | See The path. Gravestones is out, because nothing drops any more |
+| One straight path with arrows           | See The path. The 21 quests became 14 in one line                |
+| Rebirth                                 | After stop 11                                                    |
 
 ## Changes in 2.1.2
 

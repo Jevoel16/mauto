@@ -1,0 +1,6 @@
+{
+  "condition": "minecraft:location_check",
+  "predicate": {
+    "structures": ["bosses_of_mass_destruction:gauntlet_arena"]
+  }
+}

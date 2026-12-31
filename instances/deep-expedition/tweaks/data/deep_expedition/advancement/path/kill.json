@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#deep_expedition:monsters"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "deep_expedition:path/kill"
+  }
+}

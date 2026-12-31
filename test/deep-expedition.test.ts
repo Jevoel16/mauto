@@ -23,6 +23,16 @@ const allQuests = new Map(
   ),
 );
 
+type Stop = { id: string; name: string; dimension: string; hint: string } & Partial<{
+  kills: number;
+  boss: string;
+  spot: { x: number; z: number };
+}>;
+const setup = await readFile(`${own}function/path/setup.mcfunction`, 'utf8');
+const stops = [...setup.matchAll(/ stops\.\d+ set value (.+)$/gm)].map(
+  ([, stop]) => JSON.parse(String(stop)) as Stop,
+);
+
 /** Every value of a key, at any depth. */
 function valuesOf(node: unknown, key: string): unknown[] {
   if (typeof node !== 'object' || node === null) return [];
@@ -181,14 +191,19 @@ test('a new player only stays where no dungeon is near', async () => {
   assert.match(check, /unless loaded[^]*start\/move[^]*tag @s remove/);
 
   const { predicate } = await readJson(`${own}predicate/dungeon_here.json`);
-  const dungeons = await readJson(`${own}tags/worldgen/structure/dungeons.json`);
-  for (const { id } of dungeons.values) assert.ok(predicate.structures.includes(id), id);
+  for (const { id, boss, dimension } of stops) {
+    if (boss || dimension !== 'minecraft:overworld' || id === 'stronghold') continue;
+    const { values } = await readJson(`${own}tags/worldgen/structure/stop/${id}.json`);
+    for (const place of values) assert.ok(predicate.structures.includes(place.id), place.id);
+  }
 });
 
-test('start functions only call functions that exist', async () => {
-  const start = `${own}function/start/`;
-  for (const file of await readdir(start)) {
-    const lines = await readFile(`${start}${file}`, 'utf8');
+test('functions only call functions that exist', async () => {
+  const files = (await readdir(`${own}function`, { recursive: true })).filter((file) =>
+    file.endsWith('.mcfunction'),
+  );
+  for (const file of files) {
+    const lines = await readFile(`${own}function/${file}`, 'utf8');
     for (const [, path] of lines.matchAll(/function deep_expedition:([\w/]+)/g)) {
       await access(`${own}function/${path}.mcfunction`);
     }
@@ -201,4 +216,72 @@ test("the pack's welcome replaces Terralith's", async () => {
   const welcome = await readFile(`${own}function/start/welcome.mcfunction`, 'utf8');
   for (const [, text] of welcome.matchAll(/^tellraw @s (.+)$/gm)) JSON.parse(String(text));
   assert.match(welcome, /"selector":"@s"/);
+});
+
+test('the path has 11 stops, each with a way to finish it, a reward and a quest', async () => {
+  assert.equal(stops.length, 11);
+  let before = 'calling';
+  for (const { id, kills, boss, spot, hint } of stops) {
+    // A dungeon ends after enough monsters, a boss stop with the boss. Never both, never neither.
+    assert.notEqual(kills === undefined, boss === undefined, id);
+    assert.ok(hint, id);
+    if (boss) await access(`${own}advancement/${boss}.json`);
+    await access(`${own}loot_table/reward/${id}.json`);
+    await access(`${own}advancement/path/${id}.json`);
+    assert.deepEqual(allQuests.get(id).dependencies, [before]);
+    before = id;
+    if (spot) continue;
+
+    const { values } = await readJson(`${own}tags/worldgen/structure/stop/${id}.json`);
+    const { predicate } = await readJson(`${own}predicate/stop/${id}.json`);
+    const places = values.map((value: { id: string }) => value.id);
+    assert.deepEqual(predicate.structures, places, id);
+    const find = await readJson(`${own}loot_table/find/${id}.json`);
+    assert.deepEqual(valuesOf(find, 'destination'), [`deep_expedition:stop/${id}`]);
+  }
+});
+
+test('the path statuses only change where docs/state-machines.md says', async () => {
+  const changes: string[] = [];
+  for (const folder of ['path', 'rebirth', 'start']) {
+    for (const file of await readdir(`${own}function/${folder}`)) {
+      const lines = await readFile(`${own}function/${folder}/${file}`, 'utf8');
+      for (const [, status] of lines.matchAll(/players set @s de\.status (\d)/g)) {
+        changes.push(`${folder}/${basename(file, '.mcfunction')} ${status}`);
+      }
+    }
+  }
+  assert.deepEqual(changes.sort(), [
+    'path/arrived 3',
+    'path/begin 0',
+    'path/clear_one 0',
+    'path/finish 4',
+    'path/seek 1',
+    'path/travel 2',
+    'rebirth/restart 0',
+  ]);
+});
+
+test('rebirth is only offered after the last stop, and asks before it resets anything', async () => {
+  const second = await readFile(`${own}function/path/second.mcfunction`, 'utf8');
+  assert.match(
+    second,
+    /de\.status matches 4 run return run function deep_expedition:rebirth\/offer/,
+  );
+  const offer = await readFile(`${own}function/rebirth/offer.mcfunction`, 'utf8');
+  assert.match(offer, /rebirth matches 1 run function deep_expedition:rebirth\/ask/);
+  assert.match(offer, /rebirth matches 2 run return run function deep_expedition:rebirth\/do/);
+
+  const reset = await readFile(`${own}function/rebirth/do.mcfunction`, 'utf8');
+  for (const { id, boss } of stops) {
+    assert.ok(reset.includes(`only deep_expedition:path/${id}\n`), id);
+    if (boss) assert.ok(reset.includes(`only deep_expedition:${boss}\n`), boss);
+  }
+  for (const [, attribute, id] of powers.matchAll(/attribute @s (\S+) modifier add (\S+)/g)) {
+    assert.ok(reset.includes(`attribute @s ${attribute} modifier remove ${id}\n`), id);
+  }
+});
+
+test('players keep their items when they die', async () => {
+  assert.match(setup, /^gamerule keepInventory true$/m);
 });

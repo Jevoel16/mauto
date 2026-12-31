@@ -1,0 +1,16 @@
+{
+  "name": "Rebirth",
+  "icon": "minecraft:totem_of_undying",
+  "category": "deep-expedition-tweaks:start",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "After the last boss, type /trigger rebirth in the chat.$(br2)You lose your items, levels, skill points and flame powers. The path starts again with new dungeons."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each rebirth gives you, for good:$(li)2 more hearts$(li)10% more damage$(li)2 more XP from every monster"
+    }
+  ]
+}

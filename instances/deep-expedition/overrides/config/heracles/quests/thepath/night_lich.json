@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bosses_of_mass_destruction:ancient_anima"
+      }
+    },
+    "title": "{\"text\":\"The Night Flame\"}",
+    "subtitle": "{\"text\":\"Defeat the Night Lich\"}",
+    "description": [
+      "Use one soul star on each of the four altars. It appears when the fourth lights up.",
+      "- Fight from range and keep moving.",
+      "- Defeat its undead before they surround you.",
+      "---",
+      "**Flame power:** 2 more hearts."
+    ],
+    "groups": {
+      "The Path": {
+        "position": [-104, -110]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["keep"],
+  "tasks": {
+    "clear": {
+      "type": "heracles:advancement",
+      "title": "Defeat the Night Lich",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "bosses_of_mass_destruction:ancient_anima"
+        }
+      },
+      "advancements": ["deep_expedition:path/night_lich"]
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 225
+    }
+  }
+}

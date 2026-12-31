@@ -67,6 +67,10 @@ Lessons from building:
 - A quest must not finish while the player is still joining, or the game disconnects. Give the first quest a check button.
 - Measure distances with `/locate` in more than one world. A ring placement skips spots in biomes the structure doesn't allow.
 - Minecraft doesn't check for structures when it picks the spawn. With dungeon mods, test the area around a new player with a `location_check` predicate and move them with `spreadplayers`. Wait for `execute if loaded` first: land that isn't loaded looks empty. Copy `function/start/` from `instances/deep-expedition`.
+- A command can't read where a structure is, but a map can. Put an `exploration_map` loot table into a short-lived `item_display` and read its `minecraft:map_decorations`. `skip_existing_chunks: true` gives a new place every time. `instances/deep-expedition` uses this for an arrow to the next dungeon.
+- Structure tags may not be loaded yet when predicates are, so list the structure IDs in the predicate itself.
+- `trinkets set <group> <slot> 0 <item>` equips an item for the player. Players missed the small Equip button of Traveler's Backpack.
+- A dungeon goal needs a second way to finish, such as a quiet minute inside. Not every dungeon has enough monsters.
 - Mods can greet the player in chat. Look for a setting that turns it off, then write the pack's own welcome with `tellraw`.
 - When clicks do nothing in a game window, look for another window on top before blaming a mod.
 - A kill goal only counts for the last hit. Give the win to everyone nearby with a reward function.

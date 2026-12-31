@@ -1,12 +1,16 @@
 {
-  "name": "If You Die",
-  "icon": "gravestones:gravestone",
+  "name": "Checkpoints",
+  "icon": "minecraft:respawn_anchor",
   "category": "deep-expedition-tweaks:start",
-  "sortnum": 3,
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Your items and experience wait in a gravestone where you died. Right-click it to get everything back in the same slots.$(br2)Gravestones do not decay in this pack, and only you can open yours."
+      "text": "You keep your items and levels when you die, and you come back at your last checkpoint.$(br2)You get a checkpoint near each stop, another inside, and one for every 5 monsters you defeat there."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A bed or sleeping bag can move your spawn too. The next checkpoint moves it back to the path."
     }
   ]
 }

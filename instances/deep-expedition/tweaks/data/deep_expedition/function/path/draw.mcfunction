@@ -1,0 +1,11 @@
+# The flame arrow on the ground. Only this player sees it.
+particle minecraft:small_flame ^ ^ ^2 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^ ^ ^2.5 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^ ^ ^3 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^ ^ ^3.5 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^ ^ ^4 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^ ^ ^4.5 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^0.35 ^ ^4.1 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^-0.35 ^ ^4.1 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^0.7 ^ ^3.7 0 0 0 0 1 normal @s
+particle minecraft:small_flame ^-0.7 ^ ^3.7 0 0 0 0 1 normal @s

@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lantern"
+      }
+    },
+    "title": "{\"text\":\"The Last Lamplighter\"}",
+    "subtitle": "{\"text\":\"Read this first\"}",
+    "description": [
+      "## The roads went dark",
+      "The Lamplighters kept four flames. While the flames burned, every road in the land was lit.",
+      "Four bosses took them. The lamps went out, and the Lamplighters did not come back.",
+      "You are the last one. Win the four flames back.",
+      "---",
+      "- There is one path with 11 stops. A flame arrow on the ground points to the next one.",
+      "- Clear a stop and you get items and a skill point.",
+      "- You never lose items when you die. You come back at your last checkpoint."
+    ],
+    "groups": {
+      "The Path": {
+        "position": [-344, -170]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "ready": {
+      "type": "heracles:check",
+      "title": "I will light the lamps"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    }
+  }
+}

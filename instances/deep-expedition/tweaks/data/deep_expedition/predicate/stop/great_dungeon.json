@@ -1,0 +1,22 @@
+{
+  "condition": "minecraft:location_check",
+  "predicate": {
+    "structures": [
+      "dungeons_arise:abandoned_temple",
+      "dungeons_arise:aviary",
+      "dungeons_arise:bandit_towers",
+      "dungeons_arise:coliseum",
+      "dungeons_arise:foundry",
+      "dungeons_arise:illager_fort",
+      "dungeons_arise:infested_temple",
+      "dungeons_arise:kisegi_sanctuary",
+      "dungeons_arise:mechanical_nest",
+      "dungeons_arise:mining_system",
+      "dungeons_arise:monastery",
+      "dungeons_arise:mushroom_mines",
+      "dungeons_arise:plague_asylum",
+      "dungeons_arise:scorched_mines",
+      "dungeons_arise:thornborn_towers"
+    ]
+  }
+}

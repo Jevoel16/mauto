@@ -1,0 +1,10 @@
+{
+  "condition": "minecraft:location_check",
+  "predicate": {
+    "structures": [
+      "nova_structures:undead_crypt",
+      "nova_structures:creeping_crypt",
+      "betterdungeons:zombie_dungeon"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "condition": "minecraft:location_check",
+  "predicate": {
+    "structures": [
+      "dungeons_arise:keep_kayra",
+      "dungeons_arise:shiraz_palace",
+      "nova_structures:illager_manor",
+      "nova_structures:lone_citadel",
+      "nova_structures:stray_fort",
+      "nova_structures:toxic_lair",
+      "minecraft:mansion"
+    ]
+  }
+}

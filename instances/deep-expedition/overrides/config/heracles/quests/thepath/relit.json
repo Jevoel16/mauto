@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:beacon"
+      }
+    },
+    "title": "{\"text\":\"Every Lamp Lit\"}",
+    "subtitle": "{\"text\":\"Rebirth, or stay\"}",
+    "description": [
+      "All four flames are back, and every road is lit.",
+      "You can stay in this world as long as you like, or start again as a new Lamplighter.",
+      "- You lose your items, levels, skill points and flame powers.",
+      "- You keep 2 more hearts, 10% more damage and more XP from every monster, each time.",
+      "- The path starts again with new dungeons.",
+      "---",
+      "Type **/trigger rebirth** in the chat. It asks you once more before anything happens."
+    ],
+    "groups": {
+      "The Path": {
+        "position": [-344, -110]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["obsidilith"],
+  "tasks": {
+    "ready": {
+      "type": "heracles:check",
+      "title": "I lit every lamp"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 500
+    }
+  }
+}

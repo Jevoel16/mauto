@@ -1,12 +1,12 @@
 {
-  "name": "Maps and the Compass",
+  "name": "The Compass",
   "icon": "explorerscompass:explorerscompass",
   "category": "deep-expedition-tweaks:travel",
   "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Two quests give you a map with a red X on the nearest boss.$(br2)You get the Explorer's Compass in the Nether, where there are no roads. It only searches the dimension you are in."
+      "text": "The great dungeon gives you the Explorer's Compass. You do not need it for the path, but it finds any other place. It only searches the dimension you are in."
     }
   ]
 }

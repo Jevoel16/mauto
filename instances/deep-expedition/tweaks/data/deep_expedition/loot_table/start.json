@@ -31,15 +31,6 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "travelersbackpack:standard"
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
           "name": "minecraft:lantern"
         }
       ]

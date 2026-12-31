@@ -1,0 +1,16 @@
+{
+  "name": "The Path",
+  "icon": "minecraft:torch",
+  "category": "deep-expedition-tweaks:start",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There are 11 stops, always in the same order. A flame arrow on the ground points to the next one, and the text above your hotbar shows how far it is.$(br2)Clear a stop to get items and a skill point."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A dungeon is clear when you have defeated enough monsters inside it, or when none come near you for 90 seconds.$(br2)A boss stop is clear when the boss is defeated. Friends within 100 blocks clear it with you."
+    }
+  ]
+}
