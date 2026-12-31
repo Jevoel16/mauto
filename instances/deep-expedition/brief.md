@@ -122,6 +122,16 @@ I had Claude play it on 2026-12-28 in four new worlds, with commands to jump bet
 | Making a world took about 3 minutes                  | About 1 minute, by planning roads over a smaller area          |
 | The victory text was wider than the screen           | Smaller text                                                   |
 
+## Changes in 2.1.2
+
+I played 2.1.1 and started inside a dungeon. These fixes haven't been played yet.
+
+| Found                                           | Fixed in 2.1.2                                                                                        |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| The first spawn was inside a dungeon            | A new player is moved, with the world spawn, until no dangerous place is within 48 blocks             |
+| The first message was Terralith's               | Terralith's message is off in its config. The pack greets the player by name and points to the quests |
+| The start items announced backpack advancements | Chat announcements are off for the 3 seconds it takes to hand the items out                           |
+
 **Not tested:** two players together. Odyssey Quests 2.0.3 has a bug that can disconnect players who join someone else's world. Its authors fixed it on 2026-11-23 but haven't released it.
 
 ## Looked for and not found

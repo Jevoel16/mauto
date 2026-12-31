@@ -66,6 +66,8 @@ Lessons from building:
 - Play the pack before giving it to anyone. File checks passed while every quest title was wrong. Titles and subtitles in Odyssey Quests are JSON text inside a string, and a wrong one silently shows "New Quest".
 - A quest must not finish while the player is still joining, or the game disconnects. Give the first quest a check button.
 - Measure distances with `/locate` in more than one world. A ring placement skips spots in biomes the structure doesn't allow.
+- Minecraft doesn't check for structures when it picks the spawn. With dungeon mods, test the area around a new player with a `location_check` predicate and move them with `spreadplayers`. Wait for `execute if loaded` first: land that isn't loaded looks empty. Copy `function/start/` from `instances/deep-expedition`.
+- Mods can greet the player in chat. Look for a setting that turns it off, then write the pack's own welcome with `tellraw`.
 - When clicks do nothing in a game window, look for another window on top before blaming a mod.
 - A kill goal only counts for the last hit. Give the win to everyone nearby with a reward function.
 

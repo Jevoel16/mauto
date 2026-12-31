@@ -41,7 +41,7 @@ test('every boss gives 2 hearts', () => {
 
 test('the powers start with the world and keep running', async () => {
   const load = await readJson(`${data}minecraft/tags/function/load.json`);
-  assert.deepEqual(load.values, ['deep_expedition:boss_powers']);
+  assert.ok(load.values.includes('deep_expedition:boss_powers'));
   assert.match(powers, /^schedule function deep_expedition:boss_powers 1s replace$/m);
 });
 
@@ -170,4 +170,35 @@ test('no quest can finish while the player is still joining', () => {
   // The game gets the quest list after joining. A quest that is done before that disconnects it.
   const first = [...allQuests.values()].filter(({ dependencies }) => dependencies.length === 0);
   for (const { tasks } of first) assert.deepEqual(valuesOf(tasks, 'type'), ['heracles:check']);
+});
+
+test('a new player only stays where no dungeon is near', async () => {
+  const start = `${own}function/start/`;
+  const load = await readJson(`${data}minecraft/tags/function/load.json`);
+  assert.ok(load.values.includes('deep_expedition:start/setup'));
+
+  const check = await readFile(`${start}check.mcfunction`, 'utf8');
+  assert.match(check, /unless loaded[^]*start\/move[^]*tag @s remove/);
+
+  const { predicate } = await readJson(`${own}predicate/dungeon_here.json`);
+  const dungeons = await readJson(`${own}tags/worldgen/structure/dungeons.json`);
+  for (const { id } of dungeons.values) assert.ok(predicate.structures.includes(id), id);
+});
+
+test('start functions only call functions that exist', async () => {
+  const start = `${own}function/start/`;
+  for (const file of await readdir(start)) {
+    const lines = await readFile(`${start}${file}`, 'utf8');
+    for (const [, path] of lines.matchAll(/function deep_expedition:([\w/]+)/g)) {
+      await access(`${own}function/${path}.mcfunction`);
+    }
+  }
+});
+
+test("the pack's welcome replaces Terralith's", async () => {
+  const { modules } = await readJson(`${root}overrides/config/terralith.json`);
+  assert.equal(modules.intro_message, false);
+  const welcome = await readFile(`${own}function/start/welcome.mcfunction`, 'utf8');
+  for (const [, text] of welcome.matchAll(/^tellraw @s (.+)$/gm)) JSON.parse(String(text));
+  assert.match(welcome, /"selector":"@s"/);
 });

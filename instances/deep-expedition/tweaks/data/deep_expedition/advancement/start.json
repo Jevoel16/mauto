@@ -5,6 +5,6 @@
     }
   },
   "rewards": {
-    "loot": ["deep_expedition:start"]
+    "function": "deep_expedition:start/begin"
   }
 }
