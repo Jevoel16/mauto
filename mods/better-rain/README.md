@@ -15,7 +15,7 @@ Eight kinds of rain for Minecraft 1.21.1 on Fabric. It needs [Particle Rain](htt
 
 ## Turn a kind off
 
-Open **Mods → Particle Rain → settings** (this needs Mod Menu). Every kind starts with "Better Rain:" and has its own on/off button.
+Open **Mods → Particle Rain → settings** (this needs Mod Menu). Every kind starts with "Better", such as "Better drizzle", and has its own on/off button.
 
 Used without Better Flow, the normal rain keeps falling along with these. Better Flow turns the normal rain off where another kind takes over.
 

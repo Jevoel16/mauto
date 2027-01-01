@@ -168,7 +168,9 @@ save(
 );
 save(
   join(FILES, 'assets/particlerain/lang/en_us.json'),
-  Object.fromEntries(entries.map(([id, name]) => [`particlerain.${id}`, `Better Rain: ${name}`])),
+  Object.fromEntries(
+    entries.map(([id, name]) => [`particlerain.${id}`, `Better ${name.toLowerCase()}`]),
+  ),
 );
 
 // In Better Flow, normal rain steps aside where a Better Rain kind takes over.

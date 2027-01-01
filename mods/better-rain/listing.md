@@ -27,7 +27,7 @@
 > - **Storm sheets** everywhere in thunderstorms
 > - **Dripping leaves** under trees while it rains
 >
-> **Turn a kind off:** with Mod Menu installed, open Mods, Particle Rain, settings. Each kind starts with "Better Rain:" and has its own button.
+> **Turn a kind off:** with Mod Menu installed, open Mods, Particle Rain, settings. Each kind starts with "Better", such as "Better drizzle", and has its own button.
 >
 > It only changes what you see, so it also works on servers that don't have it. Particle Rain's normal rain keeps falling with these kinds, and you can turn that off in the same menu.
 >
