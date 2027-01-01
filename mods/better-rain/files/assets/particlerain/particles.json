@@ -129,7 +129,7 @@
       "better_rain:sun_shower_3"
     ],
     "tintType": "CUSTOM",
-    "customTint": "#FFE08A",
+    "customTint": "#DCEEFF",
     "rotationType": "RELATIVE_VELOCITY"
   },
   "better_petals": {

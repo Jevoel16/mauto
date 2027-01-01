@@ -8,7 +8,7 @@ Eight kinds of rain for Minecraft 1.21.1 on Fabric. It needs [Particle Rain](htt
 | Downpour        | Jungles and dark forests                     | Thick, fast rain                  |
 | Sideways rain   | Windswept hills, beaches and cool oceans     | Rain blown by strong wind         |
 | Misty rain      | Swamps                                       | Small drops that hang in the air  |
-| Sun shower      | Plains, meadows and warm oceans, normal rain | A few golden drops                |
+| Sun shower      | Plains, meadows and warm oceans, normal rain | A few bright, clear drops         |
 | Petal rain      | Cherry groves                                | Pink petals falling with the rain |
 | Storm sheets    | Everywhere, in thunderstorms                 | Wide sheets of driven rain        |
 | Dripping leaves | Under leaves, while it rains                 | Drops falling from the trees      |

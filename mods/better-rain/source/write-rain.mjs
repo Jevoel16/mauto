@@ -111,7 +111,7 @@ const kinds = {
     size: 0.7,
     spriteLocations: sprites('sun_shower', 4),
     tintType: 'CUSTOM',
-    customTint: '#FFE08A',
+    customTint: '#DCEEFF',
     rotationType: 'RELATIVE_VELOCITY',
   },
   petals: {

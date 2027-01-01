@@ -49,3 +49,12 @@ test('one of our own mods keeps its fabric.mod.json and needs one', () => {
     /not valid JSON/,
   );
 });
+
+test('no rain is tinted yellow', () => {
+  for (const [id, kind] of Object.entries(kinds)) {
+    const { customTint } = kind as { customTint?: string };
+    if (!customTint) continue;
+    const [red, , blue] = [1, 3, 5].map((at) => parseInt(customTint.slice(at, at + 2), 16));
+    assert.ok(blue! >= red!, `${id} is ${customTint}`);
+  }
+});
