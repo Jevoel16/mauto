@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "better_rain",
+  "version": "1.0.0",
+  "name": "Better Rain",
+  "description": "Eight kinds of rain: drizzle, downpours, sideways rain, misty rain, sun showers, petal rain, storm sheets and dripping leaves. Turn each one on or off in the Particle Rain menu.",
+  "authors": ["Sprucetrap"],
+  "contact": { "sources": "https://github.com/Jevoel16/mauto" },
+  "license": "LicenseRef-Sprucetrap-Source-Available-1.1",
+  "icon": "assets/better_rain/icon.png",
+  "environment": "client",
+  "depends": {
+    "minecraft": "~1.21.1",
+    "fabric-resource-loader-v0": "*",
+    "particlerain": ">=4.0.5"
+  }
+}

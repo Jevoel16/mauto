@@ -5,7 +5,7 @@ import { parseArgs } from 'node:util';
 import { AppError } from './errors.ts';
 import { checkName, parseInstance, type Instance } from './instance.ts';
 import { api, search, type SearchType } from './modrinth.ts';
-import { buildPack, packFileName, type Files } from './pack.ts';
+import { buildOwnMod, buildPack, packFileName, type Files } from './pack.ts';
 import { resolve, type Lock } from './resolve.ts';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -14,7 +14,8 @@ const USAGE = `mauto <command>
   search <words> [--type mod|resourcepack|shader] [--mc 1.21.1] [--limit 10]
   new <name>      copy template/ to instances/<name>/
   lock <name>     pick versions and dependencies on Modrinth
-  build <name>    write build/<Title>-v<version>.mrpack`;
+  build <name>    write build/<Title>-v<version>.mrpack
+  mod <name>      write build/<name>-<version>.jar from mods/<name>/files/`;
 
 function folderOf(name: string): string {
   const folder = name === 'template' ? join(ROOT, name) : join(ROOT, 'instances', name);
@@ -82,6 +83,19 @@ async function runLock(name: string): Promise<void> {
   console.log(`Locked ${lock.files.length} files for Minecraft ${lock.minecraft}.`);
 }
 
+async function readOwnMod(name: string): Promise<Files> {
+  const folder = join(ROOT, 'mods', name, 'files');
+  if (!existsSync(folder)) throw new AppError(`No mod called ${name} in mods/.`);
+  return readFiles(folder);
+}
+
+async function runMod(name: string): Promise<void> {
+  const { file, jar } = buildOwnMod(name, await readOwnMod(name));
+  await mkdir(join(ROOT, 'build'), { recursive: true });
+  await writeFile(join(ROOT, 'build', file), jar);
+  console.log(`Wrote ${join(ROOT, 'build', file)}`);
+}
+
 async function runBuild(name: string): Promise<void> {
   const folder = folderOf(name);
   const lockPath = join(folder, 'instance.lock.json');
@@ -99,6 +113,11 @@ async function runBuild(name: string): Promise<void> {
     lock,
     await readBoth('overrides'),
     await readBoth('tweaks'),
+    Object.fromEntries(
+      await Promise.all(
+        (instance.ownMods ?? []).map(async (id) => [id, await readOwnMod(id)] as const),
+      ),
+    ),
   );
   await mkdir(join(ROOT, 'build'), { recursive: true });
   const output = join(ROOT, 'build', packFileName(instance));
@@ -125,6 +144,8 @@ async function main(): Promise<void> {
       return runLock(checkName(rest[0]));
     case 'build':
       return runBuild(checkName(rest[0]));
+    case 'mod':
+      return runMod(checkName(rest[0]));
     default:
       throw new AppError(USAGE);
   }

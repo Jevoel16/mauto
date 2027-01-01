@@ -11,21 +11,34 @@ export type Files = Record<string, Uint8Array>;
 const ZIP_OPTIONS = { mtime: new Date(2020, 0, 1) };
 const json = (value: unknown): Uint8Array => strToU8(JSON.stringify(value, null, 2) + '\n');
 
-/** Zips tweaks/ into a Fabric mod with no Java code: only data and assets. */
-export function buildTweaks(name: string, instance: Instance, tweaks: Files): Uint8Array {
-  for (const [path, content] of Object.entries(tweaks)) {
+function checkFiles(folder: string, files: Files): void {
+  for (const [path, content] of Object.entries(files)) {
     if (!/^(data|assets)\/[a-z0-9_.-]+\/./.test(path)) {
       throw new AppError(
-        `tweaks/${path}: put it in data/<namespace>/ or assets/<namespace>/, in lowercase.`,
+        `${folder}/${path}: put it in data/<namespace>/ or assets/<namespace>/, in lowercase.`,
       );
     }
     if (!/\.(json|mcmeta)$/.test(path)) continue;
     try {
       JSON.parse(strFromU8(content));
     } catch (error) {
-      throw new AppError(`tweaks/${path} is not valid JSON: ${(error as Error).message}`);
+      throw new AppError(`${folder}/${path} is not valid JSON: ${(error as Error).message}`);
     }
   }
+}
+
+/** Zips one of our own mods. Like the tweaks it has no Java code, but it brings its own fabric.mod.json. */
+export function buildOwnMod(name: string, files: Files): { file: string; jar: Uint8Array } {
+  const { 'fabric.mod.json': about, ...rest } = files;
+  if (!about) throw new AppError(`mods/${name}/files/ needs a fabric.mod.json.`);
+  checkFiles(`mods/${name}/files`, rest);
+  const { version } = JSON.parse(strFromU8(about)) as { version: string };
+  return { file: `${name}-${version}.jar`, jar: zipSync(files, ZIP_OPTIONS) };
+}
+
+/** Zips tweaks/ into a Fabric mod with no Java code: only data and assets. */
+export function buildTweaks(name: string, instance: Instance, tweaks: Files): Uint8Array {
+  checkFiles('tweaks', tweaks);
   const mod = {
     schemaVersion: 1,
     id: `${name}-tweaks`,
@@ -53,6 +66,7 @@ export function buildPack(
   lock: Lock,
   overrides: Files,
   tweaks: Files,
+  ownMods: Record<string, Files> = {},
 ): Uint8Array {
   if (
     lock.minecraft !== instance.minecraft ||
@@ -78,6 +92,10 @@ export function buildPack(
     }),
   };
   for (const [path, content] of Object.entries(overrides)) zip[`overrides/${path}`] = content;
+  for (const [id, files] of Object.entries(ownMods)) {
+    const { file, jar } = buildOwnMod(id, files);
+    zip[`overrides/mods/${file}`] = jar;
+  }
   if (Object.keys(tweaks).length > 0) {
     if (!lock.files.some((file) => file.slug === 'fabric-api')) {
       throw new AppError('tweaks/ needs Fabric API. Add "fabric-api" to mods in instance.json.');

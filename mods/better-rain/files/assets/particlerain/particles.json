@@ -1,0 +1,185 @@
+{
+  "better_drizzle": {
+    "density": 0.7,
+    "weather": "ONLY_DURING_NORMAL_WEATHER",
+    "biomeList": {
+      "entries": [
+        "minecraft:forest",
+        "minecraft:birch_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:taiga",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:old_growth_spruce_taiga"
+      ],
+      "isWhitelist": true
+    },
+    "gravity": 0.45,
+    "windStrength": 0.25,
+    "stormWindStrength": 0.4,
+    "size": 0.6,
+    "opacity": 0.8,
+    "spriteLocations": [
+      "better_rain:drizzle_0",
+      "better_rain:drizzle_1",
+      "better_rain:drizzle_2",
+      "better_rain:drizzle_3"
+    ],
+    "tintType": "WATER",
+    "rotationType": "RELATIVE_VELOCITY"
+  },
+  "better_downpour": {
+    "density": 1,
+    "weather": "DURING_WEATHER",
+    "biomeList": {
+      "entries": [
+        "minecraft:jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:dark_forest"
+      ],
+      "isWhitelist": true
+    },
+    "gravity": 1.3,
+    "windStrength": 0.15,
+    "stormWindStrength": 0.4,
+    "size": 1,
+    "spriteLocations": [
+      "better_rain:downpour_0",
+      "better_rain:downpour_1",
+      "better_rain:downpour_2",
+      "better_rain:downpour_3"
+    ],
+    "tintType": "WATER",
+    "rotationType": "RELATIVE_VELOCITY"
+  },
+  "better_sideways": {
+    "density": 0.9,
+    "weather": "DURING_WEATHER",
+    "biomeList": {
+      "entries": [
+        "minecraft:windswept_hills",
+        "minecraft:windswept_forest",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:stony_shore",
+        "minecraft:beach",
+        "minecraft:ocean",
+        "minecraft:deep_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean"
+      ],
+      "isWhitelist": true
+    },
+    "gravity": 0.7,
+    "windStrength": 1.2,
+    "stormWindStrength": 1.8,
+    "size": 0.8,
+    "spriteLocations": [
+      "better_rain:sideways_0",
+      "better_rain:sideways_1",
+      "better_rain:sideways_2",
+      "better_rain:sideways_3"
+    ],
+    "tintType": "WATER",
+    "rotationType": "RELATIVE_VELOCITY"
+  },
+  "better_mist": {
+    "density": 0.9,
+    "weather": "DURING_WEATHER",
+    "biomeList": {
+      "entries": ["minecraft:swamp", "minecraft:mangrove_swamp"],
+      "isWhitelist": true
+    },
+    "gravity": 0.12,
+    "windStrength": 0.2,
+    "stormWindStrength": 0.5,
+    "size": 0.9,
+    "opacity": 0.7,
+    "spriteLocations": [
+      "better_rain:mist_0",
+      "better_rain:mist_1",
+      "better_rain:mist_2",
+      "better_rain:mist_3"
+    ],
+    "tintType": "WATER",
+    "rotationType": "COPY_CAMERA"
+  },
+  "better_sun_shower": {
+    "density": 0.5,
+    "weather": "ONLY_DURING_NORMAL_WEATHER",
+    "biomeList": {
+      "entries": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:flower_forest",
+        "minecraft:meadow",
+        "minecraft:warm_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:deep_lukewarm_ocean"
+      ],
+      "isWhitelist": true
+    },
+    "gravity": 0.8,
+    "windStrength": 0.1,
+    "stormWindStrength": 0.3,
+    "size": 0.7,
+    "spriteLocations": [
+      "better_rain:sun_shower_0",
+      "better_rain:sun_shower_1",
+      "better_rain:sun_shower_2",
+      "better_rain:sun_shower_3"
+    ],
+    "tintType": "CUSTOM",
+    "customTint": "#FFE08A",
+    "rotationType": "RELATIVE_VELOCITY"
+  },
+  "better_petals": {
+    "density": 0.25,
+    "weather": "DURING_WEATHER",
+    "biomeList": {
+      "entries": ["minecraft:cherry_grove"],
+      "isWhitelist": true
+    },
+    "gravity": 0.08,
+    "windStrength": 0.3,
+    "stormWindStrength": 0.7,
+    "rotationAmount": 0.3,
+    "size": 0.4,
+    "spriteLocations": ["better_rain:petal_0", "better_rain:petal_1", "better_rain:petal_2"],
+    "tintType": "NONE",
+    "rotationType": "COPY_CAMERA"
+  },
+  "better_storm_sheet": {
+    "density": 0.45,
+    "weather": "ONLY_DURING_STORMY_WEATHER",
+    "gravity": 1.1,
+    "windStrength": 0.8,
+    "stormWindStrength": 1.4,
+    "size": 1.3,
+    "opacity": 0.8,
+    "spriteLocations": [
+      "better_rain:storm_sheet_0",
+      "better_rain:storm_sheet_1",
+      "better_rain:storm_sheet_2",
+      "better_rain:storm_sheet_3"
+    ],
+    "tintType": "WATER",
+    "rotationType": "RELATIVE_VELOCITY"
+  },
+  "better_leaf_drips": {
+    "density": 0.08,
+    "weather": "DURING_WEATHER",
+    "spawnPos": "BLOCK_BOTTOM",
+    "needsSkyAccess": false,
+    "blockList": {
+      "entries": ["#minecraft:leaves"],
+      "isWhitelist": true
+    },
+    "gravity": 0.5,
+    "windStrength": 0,
+    "stormWindStrength": 0.1,
+    "size": 0.25,
+    "spriteLocations": ["better_rain:drop_0", "better_rain:drop_1"],
+    "tintType": "WATER",
+    "rotationType": "VERTICAL"
+  }
+}
