@@ -32,7 +32,9 @@ The pack links to every other mod on Modrinth, so no other author's files are in
 
 ## Disclosure text
 
-> I came up with the pack and directed it, and other players tested version 1. Claude, an AI model, chose the mods and wrote the quests, field guide, settings, loot and data files. All other mods are made by their own authors and download from their own Modrinth pages.
+One small line, last on the page. Keep both AI boxes under Disclosures ticked. Not on Modrinth yet.
+
+> <sub>Made with AI: Claude chose the mods and wrote the quests, guide, data files and this page. Idea and direction by me.</sub>
 
 ## If it is rejected
 
