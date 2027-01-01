@@ -66,6 +66,14 @@ In Claude, describe the game: "make a cozy farming world with seasons and a smal
 
 Playing Deep Expedition, the first pack? The [guide website](https://jevoel16.github.io/mauto/) shows what to do in order and lets you tick off goals. The [full player guide](docs/deep-expedition-guide.md) has every detail. Both cover version 3.2.1, a beta that Modrinth is still reviewing. To play it now, build it with `node src/cli.ts build deep-expedition`. The [brief](instances/deep-expedition/brief.md) explains how the pack was designed.
 
+### Better Flow
+
+A water modpack for Minecraft 1.21.1. A bucket of water dries up, lakes and rivers refill, and two buckets in a closed three-block trench never run out. Version 1.2.2 is a beta, and its [Modrinth page](https://modrinth.com/modpack/better-flow) is under review, so the link opens once it's approved. Until then, build it with `node src/cli.ts build better-flow`. The [brief](instances/better-flow/brief.md) lists the mods and the water rules.
+
+### Better Rain
+
+Eight kinds of rain that change with the biome, each with its own on/off switch. It's an add-on for [Particle Rain](https://modrinth.com/mod/particle-rain) and comes with Better Flow. Version 1.0.2 is a beta, and its [Modrinth page](https://modrinth.com/mod/better-rain) is under review too. To use it on its own, run `node src/cli.ts mod better-rain`. What each kind looks like is in its [README](mods/better-rain/README.md).
+
 <details>
 <summary>Commands</summary>
 
