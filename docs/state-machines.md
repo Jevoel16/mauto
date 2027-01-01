@@ -74,11 +74,12 @@ One per place where a player poured a bucket, kept as a marker. The functions ar
 | spring | `better_flow.spring` | Three full blocks that refill after a second |
 | gone   | no marker            | No water from that bucket                    |
 
-| From   | Event                                                  | To     | Function       |
-| ------ | ------------------------------------------------------ | ------ | -------------- |
-| none   | A player pours a bucket                                | drying | `bucket/mark`  |
-| drying | Two pours are in one closed three-block trench         | spring | `trench/ready` |
-| drying | The water is gone                                      | gone   | `bucket/dry`   |
-| spring | A side, the floor or one of the three cells is changed | gone   | `trench/keep`  |
+| From   | Event                                                  | To     | Function        |
+| ------ | ------------------------------------------------------ | ------ | --------------- |
+| none   | A player pours a bucket                                | drying | `bucket/mark`   |
+| drying | Two pours are in one closed three-block trench         | spring | `trench/ready`  |
+| drying | The water is gone                                      | gone   | `bucket/dry`    |
+| spring | A side, the floor or one of the three cells is changed | drying | `trench/keep`   |
+| drying | The water runs off to a block next to it               | drying | `bucket/follow` |
 
-Water left behind by a broken spring follows the normal rules of Flowing Fluids.
+A broken spring leaves one drying marker in each of its cells, so closing the border again in time brings the spring back.

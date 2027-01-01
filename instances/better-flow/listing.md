@@ -30,7 +30,7 @@ Not submitted. I publish it myself.
 >
 > There are no quests, machines or new items. It is normal survival with better water.
 >
-> The rivers come from Dynamic Waters, the limited water from Flowing Fluids, the splashes and waterfall clouds from Effective, the boat trails from Wakes, and Particle Rain draws the weather. Each one downloads from its own Modrinth page.
+> The rivers come from Dynamic Waters, the limited water from Flowing Fluids, the splashes from Effective, the boat trails from Wakes, and Particle Rain draws the weather. Each one downloads from its own Modrinth page.
 >
 > <sub>Made with AI: Claude chose the mods and made the water texture, the Better Rain mod, the settings and this page. Idea and direction by me.</sub>
 

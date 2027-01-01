@@ -104,3 +104,37 @@ test('the falling water texture is not hidden', async () => {
   );
   assert.equal(config.hideFlowingTexture, false);
 });
+
+test('a broken spring dries up instead of staying forever', async () => {
+  const keep = await lines('trench/keep');
+  assert.equal(keep.at(-1), 'kill @s');
+  for (const axis of ['x', 'z']) {
+    assert.ok(keep.some((line) => line.endsWith(`better_flow:trench/release_${axis}`)));
+    assert.equal((await lines(`trench/release_${axis}`)).length, 3);
+  }
+});
+
+test('water that ran off is found, the nearest first', async () => {
+  const spots = (await lines('bucket/follow')).map((line) => {
+    const [, look, go] = /^execute if block (.+) minecraft:water run return run tp @s (.+)$/.exec(
+      line,
+    )!;
+    assert.equal(look, go);
+    return look!.split(' ').map((part) => Number(part.slice(1)));
+  });
+  const has = (spot: number[]) => spots.some((other) => String(other) === String(spot));
+  for (const spot of [
+    [1, -1, 1],
+    [-3, 0, 3],
+    [0, -2, 0],
+  ])
+    assert.ok(has(spot), String(spot));
+  assert.ok(spots.slice(0, 5).every(([x, , z]) => Math.abs(x!) + Math.abs(z!) <= 1));
+});
+
+test('a natural lake is topped up around the bucket, not only under it', async () => {
+  const refill = await lines('natural/refill');
+  for (const level of [1, 2]) {
+    assert.ok(refill.some((line) => line.endsWith(`replace minecraft:water[level=${level}]`)));
+  }
+});

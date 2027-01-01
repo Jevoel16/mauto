@@ -11,7 +11,7 @@ There are no machines and no quests. It is normal survival in a world where the 
 | Part            | From Modrinth, or made here                                | Why                                                          |
 | --------------- | ---------------------------------------------------------- | ------------------------------------------------------------ |
 | Flowing rivers  | Dynamic Waters                                             | Currents, rapids, pools and waterfalls, with mist            |
-| Falling water   | Effective                                                  | Waterfall clouds, splashes, droplets and ripples             |
+| Splashes        | Effective                                                  | Splashes, droplets and ripples                               |
 | Moving in water | Wakes                                                      | Trails behind swimmers and boats                             |
 | Rain            | Particle Rain                                              | Better rain and weather                                      |
 | Kinds of rain   | Made here: [Better Rain](../../mods/better-rain/README.md) | Drizzle, downpours, sun showers and more, each with a switch |
@@ -45,14 +45,15 @@ It is original, drawn by `texture/draw-water.mjs`. Nothing is copied from Minecr
 
 ## Settings
 
-| Setting                              | Value            | Why                                                |
-| ------------------------------------ | ---------------- | -------------------------------------------------- |
-| Effective: waterfall mist            | 0                | Dynamic Waters already puts mist at each waterfall |
-| Effective: waterfall sounds          | 0                | Dynamic Waters already has them                    |
-| Flowing Fluids: hide flowing texture | Off              | It would hide the falling water texture            |
-| Flowing Fluids: river currents       | Off              | Dynamic Waters has its own                         |
-| Graphics                             | Fancy            | Effective says water breaks with Fabulous          |
-| Sodium                               | Pinned to 0.6.13 | See below                                          |
+| Setting                              | Value            | Why                                                                |
+| ------------------------------------ | ---------------- | ------------------------------------------------------------------ |
+| Effective: waterfall clouds          | Off              | They show as solid white lumps, and Dynamic Waters has softer mist |
+| Effective: waterfall sounds          | 0                | Dynamic Waters already has them                                    |
+| Flowing Fluids: hide flowing texture | Off              | It would hide the falling water texture                            |
+| Dynamic Waters: long greeting        | Off              | It filled the chat in every new world                              |
+| Flowing Fluids: river currents       | Off              | Dynamic Waters has its own                                         |
+| Graphics                             | Fancy            | Effective says water breaks with Fabulous                          |
+| Sodium                               | Pinned to 0.6.13 | See below                                                          |
 
 Effective has Veil 1.0.0 inside it. Sodium 0.8 needs Veil 4.1.2 or newer, so the newest Sodium doesn't start with Effective. Don't raise Sodium until Effective updates Veil.
 

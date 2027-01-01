@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { crc32, deflateSync } from 'node:zlib';
 
 const ASSETS = join(import.meta.dirname, '../files/assets/better_rain');
-const SIZE = 16;
+const SIZE = 32;
 const CLEAR = [0, 0, 0, 0];
 
 // The same seed gives the same drops every time.
@@ -22,18 +22,18 @@ const dot = (image, x, y, colour) => {
   if (image[y]?.[x]) image[y][x] = colour;
 };
 
-/** Falling lines that fade towards the top. Lean moves the top of the line sideways. */
-function streaks({ count, length, width = 1, alpha, lean = 0 }) {
+/** Falling lines. The bright end is at the top, because the game turns the picture upside down as it falls. */
+function streaks({ count, length, width = 1, alpha }) {
   const image = blank(SIZE);
+  const lane = SIZE / count;
   for (let i = 0; i < count; i++) {
-    const x = pick(1, SIZE - 1 - width);
+    const x = Math.min(SIZE - width, Math.floor(i * lane + random() * lane));
     const size = pick(length[0], length[1]);
-    const bottom = pick(size, SIZE - 1);
+    const top = pick(0, SIZE - size);
     for (let step = 0; step < size; step++) {
-      const fade = 1 - step / size;
+      const fade = (1 - step / size) ** 0.8;
       for (let w = 0; w < width; w++) {
-        const at = x + w + Math.round(step * lean);
-        dot(image, at, bottom - step, grey(step ? 215 : 255, Math.round(alpha * fade)));
+        dot(image, x + w, top + step, grey(step < 2 ? 255 : 220, Math.round(alpha * fade)));
       }
     }
   }
@@ -42,15 +42,17 @@ function streaks({ count, length, width = 1, alpha, lean = 0 }) {
 
 function specks(count, alpha) {
   const image = blank(SIZE);
-  for (let i = 0; i < count; i++) dot(image, pick(1, 14), pick(1, 14), grey(240, alpha));
+  for (let i = 0; i < count; i++)
+    dot(image, pick(1, SIZE - 2), pick(1, SIZE - 2), grey(240, alpha));
   return image;
 }
 
 const shape = (rows, colours) => rows.map((row) => [...row].map((key) => colours[key] ?? CLEAR));
-const centre = (small) => {
-  const image = blank(SIZE);
-  const x = (SIZE - small[0].length) >> 1;
-  const y = (SIZE - small.length) >> 1;
+/** A small picture in the middle of a square. */
+const centre = (small, size) => {
+  const image = blank(size);
+  const x = (size - small[0].length) >> 1;
+  const y = (size - small.length) >> 1;
   small.forEach((row, dy) => row.forEach((colour, dx) => dot(image, x + dx, y + dy, colour)));
   return image;
 };
@@ -58,12 +60,12 @@ const PINK = { a: [246, 176, 200, 235], b: [255, 214, 226, 245], c: [219, 126, 1
 const DROP = { a: grey(190, 200), b: grey(225, 225), c: grey(255, 245) };
 
 const sprites = {
-  drizzle: () => streaks({ count: 5, length: [2, 3], alpha: 150 }),
-  downpour: () => streaks({ count: 7, length: [8, 14], width: 2, alpha: 205 }),
-  sideways: () => streaks({ count: 6, length: [7, 12], alpha: 190 }),
-  mist: () => specks(9, 120),
-  sun_shower: () => streaks({ count: 3, length: [4, 7], alpha: 230 }),
-  storm_sheet: () => streaks({ count: 15, length: [10, 15], alpha: 130 }),
+  drizzle: () => streaks({ count: 4, length: [4, 7], alpha: 215 }),
+  downpour: () => streaks({ count: 6, length: [16, 26], alpha: 225 }),
+  sideways: () => streaks({ count: 3, length: [14, 24], alpha: 220 }),
+  mist: () => specks(16, 170),
+  sun_shower: () => streaks({ count: 2, length: [8, 14], alpha: 235 }),
+  storm_sheet: () => streaks({ count: 5, length: [14, 28], alpha: 165 }),
 };
 const petals = [
   ['.ab.', 'abba', 'cabb', '.ca.'],
@@ -103,8 +105,8 @@ const save = (name, image) => writeFileSync(join(folder, `${name}.png`), png(ima
 for (const [name, draw] of Object.entries(sprites)) {
   for (let i = 0; i < 4; i++) save(`${name}_${i}`, draw());
 }
-petals.forEach((rows, i) => save(`petal_${i}`, centre(shape(rows, PINK))));
-drops.forEach((rows, i) => save(`drop_${i}`, centre(shape(rows, DROP))));
+petals.forEach((rows, i) => save(`petal_${i}`, centre(shape(rows, PINK), 6)));
+drops.forEach((rows, i) => save(`drop_${i}`, centre(shape(rows, DROP), 16)));
 
 // ---- icon: one cloud, with a different rain under each part of it ----
 const icon = Array.from({ length: 32 }, (_, y) =>

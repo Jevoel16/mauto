@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "better_rain",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "Better Rain",
   "description": "Eight kinds of rain: drizzle, downpours, sideways rain, misty rain, sun showers, petal rain, storm sheets and dripping leaves. Turn each one on or off in the Particle Rain menu.",
   "authors": ["Sprucetrap"],
