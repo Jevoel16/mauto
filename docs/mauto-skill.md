@@ -9,6 +9,10 @@ Work in `C:\Users\Admin\Desktop\minecraft-auto`. Read its `CLAUDE.md` first. The
 
 Every command is `node src/cli.ts <command>`: `search`, `new`, `lock` and `build`.
 
+## 0. Does it already exist?
+
+Before `new` or any design, search Modrinth for the whole idea: the theme's own words, the name of whatever inspired it, and the main feature. Look at mods and modpacks, for any loader and version (`search` only covers one version and no modpacks, so use the Modrinth API without filters). Tell the user what exists, with its loader, version, state and license, and let them choose: use it, add to it, or build something new. Searching only for parts missed two mods once.
+
 ## 1. Brief
 
 1. Pick a short lowercase-hyphen name and run `new <name>`.
@@ -30,6 +34,8 @@ Split the brief into parts: mobs, dimensions, structures, machines, textures, so
 Add slugs to `instance.json`, then run `lock <name>`. It picks the newest release for that Minecraft version and adds required dependencies. Pin a version with `slug@version` when the newest one breaks.
 
 Read the notes `lock` prints. A mod asking for an exact version of a rendering mod usually means it: Iris only runs with the Sodium versions it was made for, so pin the one it asks for. An exact Fabric API version is usually just old, and the newest one is fine.
+
+`lock` prefers releases, so it can pick a library that is too old for a beta mod. Compare each `depends` in the jars' `fabric.mod.json` with the lock, and pin the library when it doesn't fit.
 
 Never put someone else's jar or files in `overrides/`. The pack links to Modrinth, so each author keeps their downloads and license. If a mod is only on another site, find an alternative or tell the user.
 
