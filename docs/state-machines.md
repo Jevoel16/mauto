@@ -63,3 +63,22 @@ One for the whole world, in `instances/quillrain/tweaks/data/quillrain/function/
 | sun     | The same. The timer is cleared             | ended   | `rain/end`    |
 
 Ended is final: each function stops there, so a friend who finishes a page later doesn't bring the rain back.
+
+## Poured water in Better Flow
+
+One per place where a player poured a bucket, kept as a marker. The functions are in `instances/better-flow/tweaks/data/better_flow/function/`.
+
+| State  | Marker tag           | What the player sees                         |
+| ------ | -------------------- | -------------------------------------------- |
+| drying | `better_flow.bucket` | The water gets lower every 20 seconds        |
+| spring | `better_flow.spring` | Three full blocks that refill after a second |
+| gone   | no marker            | No water from that bucket                    |
+
+| From   | Event                                                  | To     | Function       |
+| ------ | ------------------------------------------------------ | ------ | -------------- |
+| none   | A player pours a bucket                                | drying | `bucket/mark`  |
+| drying | Two pours are in one closed three-block trench         | spring | `trench/ready` |
+| drying | The water is gone                                      | gone   | `bucket/dry`   |
+| spring | A side, the floor or one of the three cells is changed | gone   | `trench/keep`  |
+
+Water left behind by a broken spring follows the normal rules of Flowing Fluids.

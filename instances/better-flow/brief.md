@@ -1,6 +1,6 @@
 # Better Flow
 
-**The pack in one line:** flowing rivers, full waterfalls with running droplets, splashes and eight kinds of rain, in a light modpack.
+**The pack in one line:** water that obeys physics, with limited buckets, flowing rivers, full waterfalls with running droplets, splashes and eight kinds of rain, in a light modpack.
 
 There are no machines and no quests. It is normal survival in a world where the water is worth looking at.
 
@@ -18,6 +18,21 @@ There are no machines and no quests. It is normal survival in a world where the 
 | Water texture   | Made here, in `overrides/resourcepacks/better-flow-water`  | Full streams with running drops, and calm still water        |
 | Speed           | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling    | Runs better on 8 GB of memory                                |
 
+## The water rules
+
+| Water                                       | What happens                                                     | Made by                        |
+| ------------------------------------------- | ---------------------------------------------------------------- | ------------------------------ |
+| One bucket                                  | Spreads out, and loses a level every 20 seconds until it is gone | Flowing Fluids, and `bucket/`  |
+| A player's pool                             | Stays while full water is next to it                             | `bucket/dry`                   |
+| Sea, rivers and swamps                      | Refill on their own                                              | Flowing Fluids, Dynamic Waters |
+| Springs, lakes and other natural water      | A full block taken with a bucket comes back after a second       | `natural/`                     |
+| Two buckets in a closed three-block trench  | Never runs out                                                   | `trench/`                      |
+| The same trench with a side or floor opened | Can run out again                                                | `trench/keep`                  |
+
+The functions are in `tweaks/data/better_flow/function/`. "Closed" means a solid block on all eight sides and under all three cells. Slabs, stairs, fences, doors, leaves and glass panes don't count, because water gets through them. The top can be open.
+
+Water within 6 blocks of a poured bucket doesn't count as natural, so a player can't make an endless pool that way.
+
 ## The water texture
 
 It is original, drawn by `texture/draw-water.mjs`. Nothing is copied from Minecraft or another pack. To change it, edit the script and run it again:
@@ -30,12 +45,14 @@ It is original, drawn by `texture/draw-water.mjs`. Nothing is copied from Minecr
 
 ## Settings
 
-| Setting                     | Value            | Why                                                |
-| --------------------------- | ---------------- | -------------------------------------------------- |
-| Effective: waterfall mist   | 0                | Dynamic Waters already puts mist at each waterfall |
-| Effective: waterfall sounds | 0                | Dynamic Waters already has them                    |
-| Graphics                    | Fancy            | Effective says water breaks with Fabulous          |
-| Sodium                      | Pinned to 0.6.13 | See below                                          |
+| Setting                              | Value            | Why                                                |
+| ------------------------------------ | ---------------- | -------------------------------------------------- |
+| Effective: waterfall mist            | 0                | Dynamic Waters already puts mist at each waterfall |
+| Effective: waterfall sounds          | 0                | Dynamic Waters already has them                    |
+| Flowing Fluids: hide flowing texture | Off              | It would hide the falling water texture            |
+| Flowing Fluids: river currents       | Off              | Dynamic Waters has its own                         |
+| Graphics                             | Fancy            | Effective says water breaks with Fabulous          |
+| Sodium                               | Pinned to 0.6.13 | See below                                          |
 
 Effective has Veil 1.0.0 inside it. Sodium 0.8 needs Veil 4.1.2 or newer, so the newest Sodium doesn't start with Effective. Don't raise Sodium until Effective updates Veil.
 
@@ -53,5 +70,4 @@ Searched on 2027-01-01:
 
 ## Leave out for now
 
-- Flowing Fluids: water that runs out would fight with the rivers of Dynamic Waters
 - Shaders, because of memory

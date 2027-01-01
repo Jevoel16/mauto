@@ -1,7 +1,7 @@
 {
   "title": "Better Flow",
-  "version": "1.1.0",
-  "summary": "A light water modpack: flowing rivers, full waterfalls with running droplets, splashes and eight kinds of rain.",
+  "version": "1.2.0",
+  "summary": "Water that obeys physics: limited buckets, rivers and waterfalls that really flow, splashes and eight kinds of rain.",
   "minecraft": "1.21.1",
   "mods": [
     "fabric-api",
@@ -12,6 +12,7 @@
     "entityculling",
     "modmenu",
     "dynamic-waters-realistic-flowing-rivers",
+    "flowing-fluids",
     "effective",
     "wakes",
     "particle-rain"
