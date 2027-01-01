@@ -1,0 +1,33 @@
+{
+  "parent": "quillrain:page/broom",
+  "display": {
+    "icon": {
+      "id": "hexalia:air_node"
+    },
+    "title": "Four Quiet Things",
+    "description": "Make an elemental node",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hexalia:air_node",
+              "hexalia:water_node",
+              "hexalia:earth_node",
+              "hexalia:fire_node"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "quillrain:page/turn"
+  }
+}

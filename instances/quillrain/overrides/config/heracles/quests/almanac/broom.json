@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "brooms:broom_magic"
+      }
+    },
+    "title": "{\"text\":\"The wind page\"}",
+    "subtitle": "{\"text\":\"Ride a broom\"}",
+    "description": [
+      "Every apprentice falls off at least once.",
+      "- Build a broom on the **Broom Assembly Bench**: any wood, then a hay bale, then take it with an empty hand.",
+      "- Place the broom and get on."
+    ],
+    "groups": {
+      "The Almanac": {
+        "position": [-284, -110]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "done": {
+      "type": "heracles:advancement",
+      "title": "Off the Ground",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "brooms:broom_magic"
+        }
+      },
+      "advancements": ["quillrain:page/broom"]
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 150
+    },
+    "items": {
+      "type": "heracles:command",
+      "title": "Supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "hexalia:salt"
+        }
+      },
+      "command": "loot give @s loot quillrain:reward/broom"
+    }
+  }
+}

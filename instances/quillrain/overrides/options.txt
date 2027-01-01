@@ -1,0 +1,2 @@
+version:3955
+key_key.heracles.open_quests:key.keyboard.u

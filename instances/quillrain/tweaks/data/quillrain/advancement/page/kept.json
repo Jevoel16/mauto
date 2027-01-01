@@ -1,0 +1,21 @@
+{
+  "parent": "quillrain:page/stroke",
+  "display": {
+    "icon": {
+      "id": "trickster:wand"
+    },
+    "title": "A Spell Kept",
+    "description": "Write a spell onto an item",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "trickster:inscribe_spell"
+    }
+  },
+  "rewards": {
+    "function": "quillrain:page/turn"
+  }
+}

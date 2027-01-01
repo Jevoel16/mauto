@@ -42,3 +42,24 @@ One for the whole world, in `function/difficulty/`. `#chosen` is the difficulty 
 | asking  | 60 seconds pass                     | settled | Nothing changes                                          |
 
 Players who are offline are reset when they join: `#run` goes up with each change, and a player whose `de.run` is different gets the reset.
+
+## The rain in Quillrain
+
+One for the whole world, in `instances/quillrain/tweaks/data/quillrain/function/rain/`. The status is the score `#rain` in the objective `quillrain`.
+
+| Status | Name    | What the players see                              |
+| ------ | ------- | ------------------------------------------------- |
+| 1      | raining | Rain that doesn't stop, because weather is frozen |
+| 2      | sun     | Clear weather for 24,000 ticks                    |
+| 3      | ended   | Normal Minecraft weather                          |
+
+| From    | Event                                      | To      | Function      |
+| ------- | ------------------------------------------ | ------- | ------------- |
+| none    | The first player joins                     | raining | `rain/begin`  |
+| raining | A player finishes a page                   | sun     | `rain/pause`  |
+| sun     | A player finishes a page; the day restarts | sun     | `rain/pause`  |
+| sun     | 24,000 ticks pass                          | raining | `rain/return` |
+| raining | A player finishes the last page            | ended   | `rain/end`    |
+| sun     | The same. The timer is cleared             | ended   | `rain/end`    |
+
+Ended is final: each function stops there, so a friend who finishes a page later doesn't bring the rain back.

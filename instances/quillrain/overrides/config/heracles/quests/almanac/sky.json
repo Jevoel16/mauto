@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:sunflower"
+      }
+    },
+    "title": "{\"text\":\"The last page\"}",
+    "subtitle": "{\"text\":\"Fly above the rain\"}",
+    "description": [
+      "One page is left, and nobody ever drew it. It shows the sky above the clouds.",
+      "- Finish the other six pages.",
+      "- Take your broom up past height 200. Press F3 to see your height: it is the middle number of XYZ.",
+      "- The rain ends for everyone in this world."
+    ],
+    "groups": {
+      "The Almanac": {
+        "position": [-164, -110]
+      }
+    }
+  },
+  "settings": {
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": ["moon", "stroke", "kept", "leaf", "broom", "element"],
+  "tasks": {
+    "done": {
+      "type": "heracles:advancement",
+      "title": "Above the Rain",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:sunflower"
+        }
+      },
+      "advancements": ["quillrain:page/sky"]
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 500
+    }
+  }
+}

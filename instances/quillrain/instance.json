@@ -1,0 +1,29 @@
+{
+  "title": "Quillrain",
+  "version": "1.0.0",
+  "summary": "Draw your own spells, gather herbs and fly a broom to end a rain that washed the magic out of the valley.",
+  "minecraft": "1.21.1",
+  "mods": [
+    "fabric-api",
+    "sodium",
+    "lithium",
+    "ferrite-core",
+    "modernfix",
+    "entityculling",
+    "modmenu",
+    "owo-lib@0.13.0-alpha.15.1+1.21",
+    "trickster",
+    "hexalia",
+    "magic-brooms",
+    "another-furniture",
+    "terralith",
+    "ct-overhaul-village",
+    "yungs-better-witch-huts",
+    "odyssey-quests",
+    "patchouli",
+    "emi",
+    "lambdynamiclights"
+  ],
+  "resourcePacks": [],
+  "shaderPacks": []
+}
