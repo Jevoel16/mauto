@@ -1,6 +1,6 @@
 # Modrinth listing
 
-Not submitted. I publish it myself.
+**Status:** 1.2.2 was submitted as a public project on 2027-01-01 and is under review at https://modrinth.com/modpack/better-flow. Claude filled in the page at my request. Each new version is withheld until its own two jars get a "My project" entry on the Permissions page.
 
 ## Fields
 

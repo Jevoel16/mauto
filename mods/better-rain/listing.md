@@ -1,5 +1,7 @@
 # Modrinth listing
 
+**Status:** 1.0.2 was submitted as a public project on 2027-01-01 and is under review at https://modrinth.com/mod/better-rain.
+
 ## Fields
 
 | Field       | Value                                                                                  |
