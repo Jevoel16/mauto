@@ -1,0 +1,21 @@
+{
+  "title": "Better Flow",
+  "version": "1.0.0",
+  "summary": "A light water modpack: flowing rivers, full waterfalls with running droplets, splashes and prettier rain.",
+  "minecraft": "1.21.1",
+  "mods": [
+    "fabric-api",
+    "sodium@mc1.21.1-0.6.13-fabric",
+    "lithium",
+    "ferrite-core",
+    "modernfix",
+    "entityculling",
+    "modmenu",
+    "dynamic-waters-realistic-flowing-rivers",
+    "effective",
+    "wakes",
+    "particle-rain"
+  ],
+  "resourcePacks": [],
+  "shaderPacks": []
+}

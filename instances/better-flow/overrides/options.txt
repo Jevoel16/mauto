@@ -1,0 +1,4 @@
+version:3955
+graphicsMode:1
+renderDistance:10
+resourcePacks:["vanilla","fabric","file/better-flow-water"]
