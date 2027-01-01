@@ -1,0 +1,26 @@
+{
+  "parent": "spillway:repair/weir",
+  "display": {
+    "icon": {
+      "item": "create_new_age:generator_coil"
+    },
+    "title": "The Spark",
+    "description": "Place a generator coil",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "create_new_age:generator_coil"
+          }
+        ]
+      }
+    }
+  }
+}

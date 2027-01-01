@@ -1,0 +1,50 @@
+size = [32, 32]
+
+[palette]
+"n" = "#14252b"
+"k" = "#2b1a12"
+"w" = "#7a4a2a"
+"W" = "#a66c3c"
+"y" = "#d9a04a"
+"b" = "#1f7f8f"
+"B" = "#37aebb"
+"h" = "#c2f3ee"
+"g" = "#6f7f80"
+"l" = "#ffc44d"
+"L" = "#fff0b8"
+
+[[frames]]
+rows = """
+nbhbnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nbBhnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nbBbnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nbBbnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+nbhbnnnnnnnnnnnnnnnnnnnnnnngggnn
+nbBbnnnnnnnnnnwwnnnnnnnnnnllllln
+nbBhnnnnnnnnnnwwnnnnnnnnnnLLLLLn
+nbBbnnnnnnnnnnWWnnnnnnnnnnLLLLLn
+nbhbnnwnnnnWWWWWWWWnnnnwnnllllln
+nbBbnnnwnWWWWWnnWWWWWnwnnnngggnn
+nbBbnnnnWWWnnnnnnnnWWwnnnnnngnnn
+nbBhnnnWWWnnnnnnnnnnwwwnnnnngnnn
+nbhbnnnWWnwnnnnnnnnwnwwnnnnngnnn
+nbBbnnWWnnnwnnnnnnwnnnwwnnnngnnn
+nbBbnnWWnnnnwkkkkwnnnnwwnnnngnnn
+nbBbnnWWnnnnkyyyyknnnnwwnnnngnnn
+nbhhwWWnnnnnkyyyyknnnnnwwwwngnnn
+nbBbwWWnnnnnkyyyyknnnnnwwwwngnnn
+nbBbnnWWnnnnkyyyyknnnnwwnnnngnnn
+nbBbnnWWnnnnwkkkkwnnnnwwnnnngnnn
+nbhbnnWWnnnwnnnnnnwnnnwwnnnngnnn
+nbBhnnnWWnwnnnnnnnnwnwwnnnnngnnn
+nbBbnnnWWwnnnnnnnnnnwwwnnnnngnnn
+nbBbnnnnwwwnnnnnnnnwwwnnnnnngnnn
+nbhbnnnwnwwwwwnnwwwwwnwnnnnngnnn
+nbBbnnwnnnnwwwwwwwwnnnnwnnnngnnn
+hhBBBBhhBBBBhhBBBBhhBBBBhhBBBBhh
+bbbbbbbBbbbbbbbbbbBbbbbbbbbbbBbb
+bbbbBbbbbbbbbbbBbbbbbbbbbbBbbbbb
+bBbbbbbbbbbbBbbbbbbbbbbBbbbbbbbb
+bbbbbbbbbBbbbbbbbbbbBbbbbbbbbbbB
+bbbbbbBbbbbbbbbbbBbbbbbbbbbbBbbb
+"""

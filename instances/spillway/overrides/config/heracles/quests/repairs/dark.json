@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "minecraft:lantern"
+    },
+    "title": {
+      "text": "The Dark Valley"
+    },
+    "subtitle": {
+      "text": "Read this first"
+    },
+    "description": [
+      "## The night the dam broke",
+      "The great dam ran every mill, pump and lamp in the valley. One winter it burst. The water went on to the sea and the lights went out.",
+      "You are the engineer who stayed.",
+      "---",
+      "- **Water is the only power.** There are no windmills, steam engines, solar plates or reactors.",
+      "- Water here really flows, and it runs out. Rivers, swamps and the sea fill up again.",
+      "- Settle near a river, with a cave or low ground close by.",
+      "- Repairs can be done in any order, but left to right is easiest."
+    ],
+    "groups": {
+      "The Repairs": {
+        "position": [-344, -170]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "ready": {
+      "type": "heracles:check",
+      "title": "I will light it again"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    }
+  }
+}

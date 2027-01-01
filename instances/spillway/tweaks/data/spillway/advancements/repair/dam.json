@@ -1,0 +1,21 @@
+{
+  "parent": "spillway:repair/motor",
+  "display": {
+    "icon": {
+      "item": "minecraft:lantern"
+    },
+    "title": "The Great Dam",
+    "description": "Inspect a dam of 9 turning wheels",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "spillway:relit"
+  }
+}

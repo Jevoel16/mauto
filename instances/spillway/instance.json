@@ -1,0 +1,24 @@
+{
+  "title": "Spillway",
+  "version": "1.0.0",
+  "summary": "The great dam broke and the valley went dark. Build water wheels, dams and power lines to light it again.",
+  "minecraft": "1.20.1",
+  "mods": [
+    "fabric-api",
+    "sodium",
+    "indium",
+    "lithium",
+    "ferrite-core",
+    "modernfix",
+    "entityculling",
+    "modmenu",
+    "create-fabric",
+    "flowing-fluids@1.0.6-fabric-1.20.1",
+    "create-nue",
+    "create-new-age",
+    "odyssey-quests",
+    "emi"
+  ],
+  "resourcePacks": [],
+  "shaderPacks": []
+}

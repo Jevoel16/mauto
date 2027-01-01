@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": "create:large_water_wheel"
+    },
+    "title": {
+      "text": "The Weir"
+    },
+    "subtitle": {
+      "text": "Four wheels, one dam"
+    },
+    "description": [
+      "One wheel is a mill. Four wheels are a weir, and a weir makes more than four times the power.",
+      "- Turning wheels within 24 blocks of each other count as **one dam**. Each one makes the others stronger.",
+      "- Height matters too: the further the water falls onto a wheel, the more power it gives.",
+      "- Pumps can empty a hole that has filled up.",
+      "- Look at the middle of any of the wheels with your goggles on."
+    ],
+    "groups": {
+      "The Repairs": {
+        "position": [-104, -170]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": true,
+    "hidden": "LOCKED",
+    "unlockNotification": true
+  },
+  "dependencies": [],
+  "tasks": {
+    "done": {
+      "type": "heracles:advancement",
+      "title": "Inspect a dam of 4 turning wheels",
+      "icon": {
+        "type": "heracles:item",
+        "item": "create:large_water_wheel"
+      },
+      "advancements": ["spillway:repair/weir"]
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 150
+    },
+    "parts": {
+      "type": "heracles:command",
+      "title": "Spare parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": "minecraft:copper_ingot"
+      },
+      "command": "loot give @s loot spillway:reward/weir"
+    }
+  }
+}
