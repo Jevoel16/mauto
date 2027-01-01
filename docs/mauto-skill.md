@@ -86,8 +86,8 @@ Lessons from building:
 - Mods can greet the player in chat. Look for a setting that turns it off, then write the pack's own welcome with `tellraw`.
 - When clicks do nothing in a game window, look for another window on top before blaming a mod.
 - Minecraft 1.20.1 differs from 1.21.1: plural data folders (`recipes`, `advancements`, `functions`, `loot_tables`), `{ "item": ... }` for advancement icons and recipe results, `version:3465` in `options.txt`, and quest titles in Odyssey Quests are objects (`{ "text": "..." }`), not JSON inside a string.
-- An add-on that changes another mod's code only fits the version it was built for. Its `fabric.mod.json` may allow any version, so look in its repo for the real target and pin it. `instances/spillway` does this for Flowing Fluids.
-- To check something a player built, let them look at it: step forward from their eyes and read the block with `data get block`. Copy `functions/inspect/` from `instances/spillway`.
+- An add-on that changes another mod's code only fits the version it was built for. Its `fabric.mod.json` may allow any version, so look in its repo for the real target and pin it.
+- To check something a player built, let them look at it: step forward from their eyes and read the block with `data get block`. A removed pack did this: `git show f87d540:instances/spillway/tweaks/data/spillway/functions/inspect/step.mcfunction`.
 - To notice a poured or filled bucket without Java, use the statistics `minecraft.used:minecraft.water_bucket` and `minecraft.used:minecraft.bucket` as scoreboard objectives. A filled bucket's water is already gone by then, so remember the block the player points at one tick earlier. `instances/better-flow` does both.
 - Check what a new mod hides or doubles. Flowing Fluids hides the flowing water texture and adds its own river current by default.
 - To turn off a recipe, put a file at its path with a `fabric:load_conditions` entry that is never true.
