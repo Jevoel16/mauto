@@ -47,7 +47,8 @@ Use the first option that works:
 
 1. **Config.** Change a mod's own settings with a file in `overrides/config/`. Get the file's name and keys from the mod's documentation or source. Don't guess them.
 2. **Tweaks.** Put data and assets in `tweaks/data/<namespace>/` and `tweaks/assets/<namespace>/`. `build` turns them into a small Fabric mod with no Java code. This covers recipes, loot, tags, advancements, functions, enchantments, structures, world generation, names and textures. Use the `sprite` skill for textures.
-3. **Java mod.** mauto can't build these yet. Say which feature needs one, leave it out and ask the user before adding that support.
+3. **Own mod without Java.** For something that should also work outside the pack, make `mods/<name>/files/` with its own `fabric.mod.json`, list it under `ownMods` in `instance.json`, and run `mod <name>` for a separate jar. Look first for a mod that reads data files: `mods/better-rain` adds weather this way through Particle Rain's `particles.json`.
+4. **Java mod.** mauto can't build these yet. Say which feature needs one, leave it out and ask the user before adding that support.
 
 Before overriding another mod's recipe or loot table, look up its real path and ID. A wrong path does nothing and shows no error. File formats change between Minecraft versions, so check them for the instance's version. In 1.21.1 the folders are singular (`recipe`, `loot_table`, `advancement`), and a recipe ingredient is an object: `{ "item": "minecraft:stone" }`.
 
