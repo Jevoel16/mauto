@@ -4,14 +4,14 @@ Not submitted. I publish it myself.
 
 ## Fields
 
-| Field       | Value                                                                                                     |
-| ----------- | --------------------------------------------------------------------------------------------------------- |
-| Name        | Better Flow                                                                                               |
-| Summary     | A light water modpack: flowing rivers, full waterfalls with running droplets, splashes and prettier rain. |
-| Type        | Modpack, Fabric, Minecraft 1.21.1                                                                         |
-| License     | Sprucetrap Source-Available License 1.1                                                                   |
-| Disclosures | AI-generated code, text and assets (the water texture)                                                    |
-| Icon        | A crop of a real waterfall screenshot. Modrinth doesn't allow AI-made images on the page                  |
+| Field       | Value                                                                                                           |
+| ----------- | --------------------------------------------------------------------------------------------------------------- |
+| Name        | Better Flow                                                                                                     |
+| Summary     | A light water modpack: flowing rivers, full waterfalls with running droplets, splashes and eight kinds of rain. |
+| Type        | Modpack, Fabric, Minecraft 1.21.1                                                                               |
+| License     | Sprucetrap Source-Available License 1.1                                                                         |
+| Disclosures | AI-generated code, text and assets (water and rain art)                                                         |
+| Icon        | A crop of a real waterfall screenshot. Modrinth doesn't allow AI-made images on the page                        |
 
 ## Description
 
@@ -22,14 +22,14 @@ Not submitted. I publish it myself.
 > - Flowing rivers, rapids, pools and waterfalls
 > - A new animated texture for falling and still water
 > - Splashes, ripples and wakes
-> - Better rain
+> - Eight kinds of rain from the included Better Rain mod, each with its own on/off switch
 > - Speed mods, and no shaders needed
 >
 > There are no quests, machines or new items. It is normal survival with better water.
 >
-> The rivers come from Dynamic Waters, the splashes and waterfall clouds from Effective, the boat trails from Wakes and the rain from Particle Rain. Each one downloads from its own Modrinth page.
+> The rivers come from Dynamic Waters, the splashes and waterfall clouds from Effective, the boat trails from Wakes, and Particle Rain draws the weather. Each one downloads from its own Modrinth page.
 >
-> <sub>Made with AI: Claude chose the mods and made the water texture, the settings and this page. Idea and direction by me.</sub>
+> <sub>Made with AI: Claude chose the mods and made the water texture, the Better Rain mod, the settings and this page. Idea and direction by me.</sub>
 
 ## Gallery
 

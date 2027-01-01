@@ -1,6 +1,6 @@
 # Better Flow
 
-**The pack in one line:** flowing rivers, full waterfalls with running droplets, splashes and prettier rain, in a light modpack.
+**The pack in one line:** flowing rivers, full waterfalls with running droplets, splashes and eight kinds of rain, in a light modpack.
 
 There are no machines and no quests. It is normal survival in a world where the water is worth looking at.
 
@@ -8,14 +8,15 @@ There are no machines and no quests. It is normal survival in a world where the 
 
 ## What's in it
 
-| Part            | From Modrinth, or made here                               | Why                                                   |
-| --------------- | --------------------------------------------------------- | ----------------------------------------------------- |
-| Flowing rivers  | Dynamic Waters                                            | Currents, rapids, pools and waterfalls, with mist     |
-| Falling water   | Effective                                                 | Waterfall clouds, splashes, droplets and ripples      |
-| Moving in water | Wakes                                                     | Trails behind swimmers and boats                      |
-| Rain            | Particle Rain                                             | Better rain and weather                               |
-| Water texture   | Made here, in `overrides/resourcepacks/better-flow-water` | Full streams with running drops, and calm still water |
-| Speed           | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling   | Runs better on 8 GB of memory                         |
+| Part            | From Modrinth, or made here                                | Why                                                          |
+| --------------- | ---------------------------------------------------------- | ------------------------------------------------------------ |
+| Flowing rivers  | Dynamic Waters                                             | Currents, rapids, pools and waterfalls, with mist            |
+| Falling water   | Effective                                                  | Waterfall clouds, splashes, droplets and ripples             |
+| Moving in water | Wakes                                                      | Trails behind swimmers and boats                             |
+| Rain            | Particle Rain                                              | Better rain and weather                                      |
+| Kinds of rain   | Made here: [Better Rain](../../mods/better-rain/README.md) | Drizzle, downpours, sun showers and more, each with a switch |
+| Water texture   | Made here, in `overrides/resourcepacks/better-flow-water`  | Full streams with running drops, and calm still water        |
+| Speed           | Sodium, Lithium, FerriteCore, ModernFix, Entity Culling    | Runs better on 8 GB of memory                                |
 
 ## The water texture
 
@@ -38,11 +39,16 @@ It is original, drawn by `texture/draw-water.mjs`. Nothing is copied from Minecr
 
 Effective has Veil 1.0.0 inside it. Sodium 0.8 needs Veil 4.1.2 or newer, so the newest Sodium doesn't start with Effective. Don't raise Sodium until Effective updates Veil.
 
+## Rain
+
+Better Rain adds its kinds to Particle Rain. `overrides/config/particlerain/particles.json` turns the normal rain off in the biomes where another kind takes over, so drizzle doesn't fall on top of full rain. To switch a kind off: **Mods → Particle Rain → settings**.
+
 ## Looked for and not found
 
 Searched on 2027-01-01:
 
 - A modpack about waterfalls or flowing water. None on Modrinth.
+- A mod with different kinds of rain. Squall adds puddles and storms, and the packs called Better Rain & Snow only restyle normal rain.
 - A resource pack for falling water. The ones there make water clearer, darker or another colour.
 
 ## Leave out for now
